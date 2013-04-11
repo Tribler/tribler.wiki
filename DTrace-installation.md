@@ -1,3 +1,6 @@
+Edit: looks like DTrace is not needed. Make sure to 'apt-get install systemtap-sdt-dev' though.
+
+
 1. Download the latest source from ftp://crisp.dyndns-server.com/pub/release/website/dtrace
 (on the Ubuntu VM we are using dtrace-20130317) and unpack in %dtracedir%
 2. Run 'perl %dtracedir%/tools/get-deps.pl' and install the dependencies
