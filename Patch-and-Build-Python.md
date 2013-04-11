@@ -1,0 +1,1 @@
+We need to patch Python so that it knows it should 'send' Systemtap data.
