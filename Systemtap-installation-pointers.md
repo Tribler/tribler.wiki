@@ -1,5 +1,5 @@
 For performance analysis we would like to use Systemtap. Since Systemtap is not trivial to install on newer Debian boxes (it was written for old Fedora distributions), I will try to keep as much of the installation documented here.
 
 [Install DTrace](https://github.com/Tribler/tribler/wiki/DTrace-installation)<br>
-https://github.com/Tribler/tribler/wiki/Install-libdwarf-as-shared-library<br>
+[Build libdwarf as shared library](https://github.com/Tribler/tribler/wiki/Install-libdwarf-as-shared-library)<br>
 [Patch and build Python](https://github.com/Tribler/tribler/wiki/Patch-and-Build-Python)
