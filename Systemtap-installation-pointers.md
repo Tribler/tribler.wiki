@@ -4,3 +4,4 @@ For performance analysis we would like to use Systemtap. Since Systemtap is not 
 [Patch and build Python](https://github.com/Tribler/tribler/wiki/Patch-and-Build-Python)<br>
 [Build libdwarf as shared library](https://github.com/Tribler/tribler/wiki/Install-libdwarf-as-shared-library)<br>
 [Build Dyninst](https://github.com/Tribler/tribler/wiki/Build-Dyninst)<br>
+[Build Systemtap](https://github.com/Tribler/tribler/wiki/Build-systemtap)<br>
