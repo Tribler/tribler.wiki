@@ -14,18 +14,20 @@ By using **smartphones** we aim to even bypass Internet kill switches in the fut
 
 [Overview of Tribler in just 2 pages](http://sigmm.org/records/records1201/featured03.html). Tribler is the first client which continuously tries to improve upon the basic BitTorrent implementation by addressing some of the flaws. It implements, amongst others, remote search, streaming, channels and reputation-management. All these features are implemented in a completely distributed manner, not relying on any centralized component. Still, Tribler manages to remain fully backwards compatible with BitTorrent.
 
-Our [2-year in-depth measurement and analysis of Bittorrent (25 pages)](http://www.pds.ewi.tudelft.nl/pubs/papers/report200407.pdf), largest measurement to date in 2004  
+Our [2-year in-depth measurement and analysis of Bittorrent (25 pages)](http://www.pds.ewi.tudelft.nl/pubs/papers/report200407.pdf), largest measurement to date in 2004.  
 Our study covers eight months of the BitTorrent/Suprnova.org file sharing ecosystem. In particular, we show measurement results of the popularity and the availability of BitTorrent, of its download performance, of the content lifetime, and of the structure of the community responsible for verifying uploaded content. We used 100 nodes of our Distributed ASCI Supercomputer to measure every minute the download bandwidth of more than 100,000 downloads of popular content such as the ”Matrix Revolutions”, ”Lord of the Rings III”, and ”Beyond Good and Evil”, and to obtain the statistics of over 60,000 swarms.
 
 [Private Bittorrent communities and understanding sharing ratio enforcement effects](http://www.usenix.org/event/iptps10/tech/full_papers/Meulpolder.pdf). 
 Measurements of 508,269 peers in 444 swarms of five BitTorrent communities, ranging from public to highly elite. We observe download performance, connectability, seeder/leecher ratios, seeding duration, and statistics regarding the resource supply.
 
-Our [long-term aim is creating censorship-free media](http://www.internetsociety.org/articles/moving-toward-censorship-free-internet), formulated with example scenarios. The onion routing technology in Tor has proved itself over the past 10 years as an effective tool against censorship. The technology’s anonymity, unlinkability, and unobservability have made it quite popular. But onion routing alone cannot overcome the threat of government-imposed Internet shutdown. The challenge is to design a censorship-free Internet sustainable even when an adversary controls the underlying infrastructure.
+Our [aim is creating a censorship-free Internet](http://www.internetsociety.org/articles/moving-toward-censorship-free-internet). The onion routing technology in Tor has proved itself over the past 10 years, however it is [struggling](http://arstechnica.com/information-technology/2013/04/tor-calls-for-help-as-its-supply-of-bridges-falters/) to keep up with demand. Onion routing alone cannot overcome the threat of government-imposed Internet shutdown. The challenge is to design a censorship-free Internet sustainable even when an adversary controls the underlying infrastructure.
+http://torrentfreak.com/researchers-anonymous-bittorrent-client-120601/
 
 [Cybercurrency vision, in collaboration with Harvard](http://news.harvard.edu/gazette/story/2007/08/creating-a-computer-currency/)
 We are working since 2007 on [turning bandwidth into a currency](http://www.tribler.org/trac/wiki/PrivacyMode). We have been working on cybercurrency before Bitcoin appeared and solved the double spending problem. Impressive work, but see [our deep analysis of Bitcoin design flaws](http://www.pds.ewi.tudelft.nl/~victor/bitcoin.html) that need to be fixed such as security and [scalability](https://bitcointalk.org/index.php?topic=161496.msg1721716#msg1721716).
 
 http://torrentfreak.com/researchers-anonymous-bittorrent-client-120601/
+
 http://www.foxnews.com/tech/2012/02/10/forget-megaupload-researchers-call-new-file-sharing-network-invincible/
 100+ anon articles: http://freehaven.net/anonbib/date.html
 http://dx.doi.org/10.1109/HPCC.2012.111
