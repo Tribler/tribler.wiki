@@ -16,6 +16,10 @@ By using **smartphones** we aim to even bypass Internet kill switches in the fut
 
 [Tribler includes a deployed reputation system which we have been enhancing over the years (.pdf 8 pages)](http://www.asci.tudelft.nl/media/proceedings_asci_conference_2010/asci2010_submission_14.pdf). Improving download speed through providing a reward for seeding has been a key quest of the Tribler team since work began in 2005. Our [original BarterCast protocol](http://www.pds.ewi.tudelft.nl/~epema/Papers/2009/HotP2P2009.pdf) was deployed in 2007, it uses a maxflow-based reputation mechanism. It provides peers with a (partial) view of the network in terms of the data transfers that have occurred between peers. The [DropEdge enhancement was proposed to BarterCast by Harvard and Berkeley scientists (.pdf 35 pages)](http://www.eecs.harvard.edu/~seuken/publications/AccountingMechanisms_Seuken10.pdf) which makes the mechanism harder to attack. They also present in this in-depth work a general model of _distributed work systems_, security proofs and simulations. We have studied [reducing the storage cost of our reputation system](http://www.pds.ewi.tudelft.nl/fileadmin/pds/homepages/chiluka/networking2012.pdf). Forthcoming publication: "A Network Science Perspective of a Distributed Reputation Mechanism", from 2013.
 
+Our two foundations:
+  http://www.pds.ewi.tudelft.nl/fileadmin/pds/papers/PerformanceAnalysisOfLibswift.pdf
+  http://www.frayja.com/pub/dispersypaper2012.pdf:donotdistribute
+
 [Cybercurrency vision, in collaboration with Harvard](http://news.harvard.edu/gazette/story/2007/08/creating-a-computer-currency/)
 We are working since 2007 on [turning bandwidth into a currency](http://www.tribler.org/trac/wiki/PrivacyMode). We have been working on cybercurrency before Bitcoin appeared and solved the double spending problem. Impressive work, but see [our deep analysis of Bitcoin design flaws](http://www.pds.ewi.tudelft.nl/~victor/bitcoin.html) that need to be fixed such as security and [scalability](https://bitcointalk.org/index.php?topic=161496.msg1721716#msg1721716).
 
