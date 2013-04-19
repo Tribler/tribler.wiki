@@ -51,3 +51,15 @@ Before the rise of Napster we studied such mechanisms on a small scale. Several 
 ## Technical Tribler Pages
 
 [Systemtap installation pointers](https://github.com/Tribler/tribler/wiki/Systemtap-installation-pointers)
+
+## Tribler history
+
+* 2012: Tribler Mobile live streaming from a phone camera to potentially thousands
+* 2011: Libswift accepted as an upcoming IETF Internet Standard
+* 2010: Wikipedia.org uses our technology for live trial
+* 2009: Large HD streaming trial with BBC
+* 2008: Social network without servers and "easy" invites
+* 2007: Our reputation system launched in the wild
+* 2006: Tribler 1st released
+* 2005: First Tribler code = social Bittorrent
+* 2004: Slashdot for first time with largest Bittorrent study
