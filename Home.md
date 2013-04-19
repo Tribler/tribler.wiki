@@ -14,11 +14,11 @@ By using **smartphones** we aim to even bypass Internet kill switches in the fut
 
 [Overview of Tribler in just 2 pages](http://sigmm.org/records/records1201/featured03.html). Tribler is the first client which continuously tries to improve upon the basic BitTorrent implementation by addressing some of the flaws. It implements, amongst others, remote search, streaming, channels and reputation-management. All these features are implemented in a completely distributed manner, not relying on any centralized component. Still, Tribler manages to remain fully backwards compatible with BitTorrent.
 
-Our [2-year in-depth measurement and analysis of Bittorrent](http://www.pds.ewi.tudelft.nl/pubs/papers/report200407.pdf), largest measurement to date in 2004  
+Our [2-year in-depth measurement and analysis of Bittorrent (25 pages)](http://www.pds.ewi.tudelft.nl/pubs/papers/report200407.pdf), largest measurement to date in 2004  
+Our study covers eight months of the BitTorrent/Suprnova.org file sharing ecosystem. In particular, we show measurement results of the popularity and the availability of BitTorrent, of its download performance, of the content lifetime, and of the structure of the community responsible for verifying uploaded content. We used 100 nodes of our Distributed ASCI Supercomputer to measure every minute the download bandwidth of more than 100,000 downloads of popular content such as the ”Matrix Revolutions”, ”Lord of the Rings III”, and ”Beyond Good and Evil”, and to obtain the statistics of over 60,000 swarms.
 
 [Private Bittorrent communities and understanding sharing ratio enforcement effects](http://www.usenix.org/event/iptps10/tech/full_papers/Meulpolder.pdf). 
-Measurements of 508,269 peers in 444 swarms of five BitTorrent communities, ranging from
-public to highly elite. We observe download performance, connectability, seeder/leecher ratios, seeding duration, and statistics regarding the resource supply.
+Measurements of 508,269 peers in 444 swarms of five BitTorrent communities, ranging from public to highly elite. We observe download performance, connectability, seeder/leecher ratios, seeding duration, and statistics regarding the resource supply.
 
 Our [long-term aim is creating censorship-free media](http://www.internetsociety.org/articles/moving-toward-censorship-free-internet), formulated with example scenarios. The onion routing technology in Tor has proved itself over the past 10 years as an effective tool against censorship. The technology’s anonymity, unlinkability, and unobservability have made it quite popular. But onion routing alone cannot overcome the threat of government-imposed Internet shutdown. The challenge is to design a censorship-free Internet sustainable even when an adversary controls the underlying infrastructure.
 
