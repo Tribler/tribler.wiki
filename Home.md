@@ -12,7 +12,7 @@ By using **smartphones** we aim to even bypass Internet kill switches in the fut
 
 ## Technical documentation pointers and reading list
 
-[Overview of Tribler in just 2 pages](http://sigmm.org/records/records1201/featured03.html)  
+[Overview of Tribler in just 2 pages](http://sigmm.org/records/records1201/featured03.html). Tribler is the first client which continuously tries to improve upon the basic BitTorrent implementation by addressing some of the flaws. It implements, amongst others, remote search, streaming, channels and reputation-management. All these features are implemented in a completely distributed manner, not relying on any centralized component. Still, Tribler manages to remain fully backwards compatible with BitTorrent.
 
 Our [2-year in-depth measurement and analysis of Bittorrent](http://www.pds.ewi.tudelft.nl/pubs/papers/report200407.pdf), largest measurement to date in 2004  
 
