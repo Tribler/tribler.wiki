@@ -4,7 +4,9 @@ Bits moving across the Internet are vulnerable to surveillance and censorship on
 
 Internet kill switches seem to exist, governments have demonstrated their ability to disable communications networks in times of crisis. During the 2011 Arab Spring, Egyptian authorities demanded that telecommunication companies sever their broadband connections and mobile networks—both local and European operators were forced to comply, and, as a result, digital Egypt vanished. Despite the country’s decentralized infrastructure, an Internet blackout was relatively easy to carry out. We aim to end such blackouts with fully self-organizing systems. By removing all servers (HTTP, DNS, Bittorrent trackers and video portals) we can create a unique rich media landscape. Today Tribler is robust: "the only way to take Tribler down is to take The Internet down".
 
-By using **smartphones** we aim to even bypass Internet kill switches in the future. [Today we have a fully operational app on Android market](https://play.google.com/store/apps/details?id=org.tribler.mobile) which is our proof-of-principle defense against Internet kill switches, note that it is stable but far away from being usable.
+By using **smartphones** we aim to even bypass Internet kill switches in the future. Today we have a [fully operational app on Android market](https://play.google.com/store/apps/details?id=org.tribler.mobile) which is our proof-of-principle defense against Internet kill switches, note that it is stable but far away from being usable.
+
+**[Our grand vision in a 1+ hour Stanford lecture, via Youtube](www.youtube.com/watch?v=JQiLaKdzD0E)**. Our grand vision is liberating both media and money. See the talk [Abstract](www.stanford.edu/class/ee380/Abstracts/120530.html) and [slides (.pdf 78 pages)](http://www.tribler.org/trac/raw-attachment/wiki/P2P-Collective/EE380_Tribler_talk_Stanford__Pouwelse_Delft_University.pdf).
 
 **Scientific aim:**  Push the boundaries of self-organising systems, robust reputation systems and craft collaborative systems with millions of active participants under continuous attack from spammers and other adversarial entities.
 
