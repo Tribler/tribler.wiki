@@ -19,7 +19,7 @@ virtualenv -p $PWD/inst/bin/python --system-site-packages --clear venv
 ```
 cd src
 sudo apt-get source libboost-python1.49-dev
-sudo apt-get build-deps libboost-python1.49-dev
+sudo apt-get build-dep libboost-python1.49-dev
 cd boost*
 ./bootstrap.sh
 ./b2 -j$(grep process /proc/cpuinfo | wc -l) --prefix=$PWD/../../inst install
@@ -28,7 +28,7 @@ cd boost*
 ```
 cd src
 sudo apt-get source python-libtorrent
-sudo apt-get build-deps python-libtorrent
+sudo apt-get build-dep python-libtorrent
 cd libtorrent-rasterbar*
 ./configure --with-boost-python --with-boost=$PWD/../../inst/include/boost --with-boost-libdir=$PWD/../../inst/lib --with-boost-system=boost_system --prefix=$PWD/../../inst --enable-python-binding
 make -j$(grep process /proc/cpuinfo | wc -l)
