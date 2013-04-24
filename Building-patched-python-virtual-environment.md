@@ -53,3 +53,8 @@ cd ../..
 #Test that it actually works
 python -c "import M2Crypto"
 ```
+
+## Other deps
+```
+easy_install netifaces nose
+```
