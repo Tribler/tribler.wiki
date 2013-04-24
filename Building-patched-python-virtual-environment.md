@@ -1,5 +1,13 @@
 ### WIP!
-
+## libboost
+```
+cd src
+sudo apt-get source libboost-python1.49-dev
+sudo apt-get build-deps libboost-python1.49-dev
+cd boost*
+./bootstrap.sh
+./b2 --prefix=$PWD/../../inst install
+```
 ## Libtorrent and bindings
 ```
 cd src
