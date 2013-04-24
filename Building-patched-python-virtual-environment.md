@@ -33,4 +33,23 @@ cd libtorrent-rasterbar*
 ./configure --with-boost-python --with-boost=$PWD/../../inst/include/boost --with-boost-libdir=$PWD/../../inst/lib --with-boost-system=boost_system --prefix=$PWD/../../inst --enable-python-binding
 make -j$(grep process /proc/cpuinfo | wc -l)
 make install
+cd ../../inst/lib
+ln -s libboost_python.so libboost_python-py27.so.1.49.0
+cd ../..
+export LD_LIBRARY_PATH=$PWD/inst/lib
+#Test that it actually works:
+python -c "import libtorrent"
+```
+
+## M2Crypto
+```
+cd src
+apt-get source python-m2crypto
+sudo apt-get build-dep python-m2crypto
+cd m2crypto*
+python setup.py build
+python setup.py install
+cd ../..
+#Test that it actually works
+python -c "import M2Crypto"
 ```
