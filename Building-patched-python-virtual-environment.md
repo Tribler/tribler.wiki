@@ -1,4 +1,20 @@
 ### WIP!
+##
+Python
+```
+hg clone http://hg.jcea.es/cpython-2011
+cd cpython-2011
+hg checkout dtrace-issue13405_2.7
+./configure --with-dtrace  --prefix=$PWD/../inst
+cp Modules/Setup.dist Modules/Setup
+make -j$(grep process /proc/cpuinfo | wc -l)
+make install
+```
+## virtualenv
+```
+virtualenv -p $PWD/inst/bin/python --system-site-packages --clear venv
+. venv/bin/activate
+```
 ## libboost
 ```
 cd src
@@ -6,7 +22,7 @@ sudo apt-get source libboost-python1.49-dev
 sudo apt-get build-deps libboost-python1.49-dev
 cd boost*
 ./bootstrap.sh
-./b2 --prefix=$PWD/../../inst install
+./b2 -j$(grep process /proc/cpuinfo | wc -l) --prefix=$PWD/../../inst install
 ```
 ## Libtorrent and bindings
 ```
