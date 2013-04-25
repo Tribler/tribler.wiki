@@ -67,5 +67,5 @@ sudo apt-get install libwxgtk2.8-dev
 
 ## Other deps
 ```
-easy_install netifaces nose
+easy_install netifaces nose wxpython
 ```
