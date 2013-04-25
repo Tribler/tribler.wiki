@@ -1,5 +1,4 @@
-##
-Python
+## Python
 ```
 hg clone http://hg.jcea.es/cpython-2011
 cd cpython-2011
