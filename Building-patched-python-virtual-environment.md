@@ -36,7 +36,7 @@ make install
 cd ../../inst/lib
 ln -s libboost_python.so libboost_python-py27.so.1.49.0
 cd ../..
-export LD_LIBRARY_PATH=$PWD/inst/lib
+export LD_LIBRARY_PATH=$PWD/inst/lib #This may no longer be necessary
 #Test that it actually works:
 python -c "import libtorrent"
 ```
