@@ -53,17 +53,6 @@ cd ../..
 python -c "import M2Crypto"
 ```
 
-## WX
-```
-cd src
-apt-get source python-wxgtk2.8
-apt-get build-dep python-wxgtk2.8
-cd wxwindows*/wxPython
-sudo apt-get install libwxgtk2.8-dev
-./setup.py build
-./setup.py install
-```
-
 ## Other deps
 ```
 easy_install netifaces nose wxpython
