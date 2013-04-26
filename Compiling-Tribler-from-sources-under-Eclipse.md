@@ -1,8 +1,8 @@
 This page will go over the steps of compiling and running Tribler from the source code using the Eclipse IDE with the PyDev IDE package added on.
 
-* [Compile and run under Linux](#linux)
-* [Compile and run under Windows](#windows)
-* [Compile and run under Mac OS/X](#mac-osx)
+* [Compile and run under Linux](https://github.com/Tribler/tribler/wiki/Compiling-Tribler-from-sources-under-Eclipse#linux)
+* [Compile and run under Windows](https://github.com/Tribler/tribler/wiki/Compiling-Tribler-from-sources-under-Eclipse#windows)
+* [Compile and run under Mac OS/X](https://github.com/Tribler/tribler/wiki/Compiling-Tribler-from-sources-under-Eclipse#mac-osx)
 
 #Linux
 This section will take you through running Tribler from scratch under Linux.
