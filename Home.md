@@ -54,6 +54,8 @@ Before the rise of Napster we studied such mechanisms on a small scale. Several 
 
 ## Technical Tribler Pages
 
+[Running Tribler from sources in Eclipse](https://github.com/Tribler/tribler/wiki/Eclipse-from-sources)
+
 [Systemtap installation pointers](https://github.com/Tribler/tribler/wiki/Systemtap-installation-pointers)
 
 ## Tribler history
