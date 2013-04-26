@@ -3,6 +3,7 @@
 hg clone http://hg.jcea.es/cpython-2011
 cd cpython-2011
 hg checkout dtrace-issue13405_2.7
+sudo apt-get install libncurses-dev
 ./configure --with-dtrace  --prefix=$PWD/../inst --enable-shared
 cp Modules/Setup.dist Modules/Setup
 make -j$(grep process /proc/cpuinfo | wc -l)
