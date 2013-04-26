@@ -31,4 +31,4 @@ download the version appropriate for your system (32- or 64-bit). You will need 
 14. Change the Name to "RunTribler", the Project to your name from step 2 and the Main Module to `${workspace_loc:Tribler/Main/tribler.py}` .
 15. Now click the "Arguments" tab.
 16. Change your Working Directory in the "Other" entry to point to your top folder (the folder that contains the `debian/` and `Tribler/` folders).
-17. Press the "Run" button to save and run Tribler.
+17. Press the "Run" button to save your configuration and run Tribler.
