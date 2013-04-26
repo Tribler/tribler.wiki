@@ -29,7 +29,7 @@ download the version appropriate for your system (32- or 64-bit). You will need 
 7. Navigate to the Tribler top folder (the folder that contains the `debian/` and `Tribler/` folders) and click the OK button.
 8. Click OK to close the interpreters dialog (you should be back at your create a PyDev Project wizard screen). 
 9. Finally check the "Don't configure PYTHONPATH (to be done manually later on)" box and hit the "Finish" button.
-10. In the Project Browser on the left size of your screen a folder with the name you chose in step 2 should pop up.
+10. In the Project Browser on the left side of your screen a folder with the name you chose in step 2 should pop up.
 11. Right-click this folder and choose `Run As>Run Configurations...` .
 12. Double click "Python Run" in the list on the left side of the dialog, this should create a new entry with the name "New_configuration".
 13. (Single) click "New_configuration".
