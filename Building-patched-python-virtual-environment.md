@@ -51,7 +51,16 @@ cd ../..
 #Test that it actually works
 python -c "import M2Crypto"
 ```
-
+## APSW
+```
+cd src
+apt-get source python-apsw
+cd python-apsw*
+python setup.py install --prefix=../../inst/
+cd ../..
+#Test that it actually works
+python -c "import apsw" 
+```
 ## Other deps
 ```
 easy_install netifaces nose wxpython
