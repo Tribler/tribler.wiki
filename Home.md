@@ -54,6 +54,8 @@ Before the rise of Napster we studied such mechanisms on a small scale. Several 
 
 ## Technical Tribler Pages
 
+[We use Jenkins for continuous integration, unit tests, installer builders and performance testing](http://jenkins.tribler.org/jenkins/). You will find a lot of automatic running scripts there for things like correctness, NAT puncture performance and GUI tests.
+
 [Running Tribler from sources in Eclipse](https://github.com/Tribler/tribler/wiki/Compiling-Tribler-from-sources-under-Eclipse)
 
 [Systemtap installation pointers](https://github.com/Tribler/tribler/wiki/Systemtap-installation-pointers)
