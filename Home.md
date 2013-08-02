@@ -38,7 +38,7 @@ http://dx.doi.org/10.1109/HPCC.2012.111
 thesis work on rewarding seeding/goodness/anon-proxy:
 https://github.com/Tribler/tribler/issues/5
 NAT puncturing in Dispersy:
-http://jenkins.tribler.org/jenkins/job/Experiment_NAT_1H/2/
+http://jenkins.tribler.org/job/Experiment_NAT_1H/2/
 
 [Our aim is creating a censorship-free Internet](http://www.internetsociety.org/articles/moving-toward-censorship-free-internet). Tor has proved itself over the past 10 years, however it is [struggling](http://arstechnica.com/information-technology/2013/04/tor-calls-for-help-as-its-supply-of-bridges-falters/) to keep up with demand. Onion routing alone cannot overcome the threat of government-imposed Internet shutdown. The challenge is to design a censorship-free Internet sustainable even when an adversary controls the underlying infrastructure. [In 2012 we announced our new aim](http://torrentfreak.com/researchers-anonymous-bittorrent-client-120601/) and many news organisations, [like Fox](http://www.foxnews.com/tech/2012/02/10/forget-megaupload-researchers-call-new-file-sharing-network-invincible/) and Russian Today called us the [the new weapon in the battle for Internet liberty](http://rt.com/usa/internet-war-new-tribler-941/).
 
@@ -54,7 +54,7 @@ Before the rise of Napster we studied such mechanisms on a small scale. Several 
 
 ## Technical Tribler Pages
 
-[We use Jenkins for continuous integration, unit tests, installer builders and performance testing](http://jenkins.tribler.org/jenkins/). You will find a lot of automatic running scripts there for things like correctness, NAT puncture performance and GUI tests.
+[We use Jenkins for continuous integration, unit tests, installer builders and performance testing](http://jenkins.tribler.org/). You will find a lot of automatic running scripts there for things like correctness, NAT puncture performance and GUI tests.
 
 [Running Tribler from sources in Eclipse](https://github.com/Tribler/tribler/wiki/Compiling-Tribler-from-sources-under-Eclipse)
 
