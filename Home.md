@@ -28,7 +28,7 @@ Our P2P streaming engine supports both pre-recorded (on-demand) and live audio/v
 It has been designed to provide short time-till-playback for the end user, and to prevent disruption of the streams by malicious peers. It can use different mechanisms to optimize peer uploading, prevent freeriding, and work with different peer discovery schemes (trackers or DHT). 
 It supports multiple methods for content integrity protection and chunk addressing. 
 Libswift, is our LGPL reference implementation of this upcoming Internet Standard.
-We evaluated Libswift extensively to establish the overall 
+It uses an intricate and [highly efficient data structure called Binmaps (.pdf 11 pages)](www.pds.ewi.tudelft.nl/fileadmin/pds/reports/2011/PDS-2011-005.pdf‎) we devised specifically for this application. We evaluated Libswift extensively to establish the overall 
 [performance and specifically the power consumption on mobile devices (.pdf 12 pages)](http://www.pds.ewi.tudelft.nl/fileadmin/pds/papers/PerformanceAnalysisOfLibswift.pdf) when streaming.
 Furthermore, we implemented extensions to seed over [1 TeraByte of content and a mechanism to reward good seeders with priority (.pdf 54 pages)]
 (http://repository.tudelft.nl/assets/uuid:d2a72d3f-d28b-4d9d-998a-b030c2f28aed/thesis.pdf).
