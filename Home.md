@@ -27,8 +27,8 @@ Currently operational on PCs, tablets and smartphones.
 Our P2P streaming engine supports both pre-recorded (on-demand) and live audio/video content.
 It has been designed to provide short time-till-playback for the end user, and to prevent disruption of the streams by malicious peers. It can use different mechanisms to optimize peer uploading, prevent freeriding, and work with different peer discovery schemes (trackers or DHT). 
 It supports multiple methods for content integrity protection and chunk addressing. 
-[Libswift, is our LGPL reference implementation of this upcoming Internet Standard
-We conducted extensive experiments to establish the overall performance and specifically the power consumption on mobile devices when streaming]http://www.pds.ewi.tudelft.nl/fileadmin/pds/papers/PerformanceAnalysisOfLibswift.pdf).
+Libswift, is our LGPL reference implementation of this upcoming Internet Standard.
+We evaluated Libswift extensively to establish the overall performance and specifically the power consumption on mobile devices when streaming]http://www.pds.ewi.tudelft.nl/fileadmin/pds/papers/PerformanceAnalysisOfLibswift.pdf).
 The university of KTH in Sweden has also conducted [experiments with Libswift]
 (http://kth.diva-portal.org/smash/get/diva2:568118/FULLTEXT01.pdf).
 Reference code [location1](http://svn.tribler.org/libswift/branches/ppsp-03/) and [location2](https://github.com/Tribler/libswift).
