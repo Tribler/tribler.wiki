@@ -34,7 +34,7 @@ Furthermore, we implemented extensions to seed over [1 TeraByte of content and a
 (http://repository.tudelft.nl/assets/uuid:d2a72d3f-d28b-4d9d-998a-b030c2f28aed/thesis.pdf).
 The university of KTH in Sweden has also conducted [experiments with Libswift (.pdf 86 pages)]
 (http://kth.diva-portal.org/smash/get/diva2:568118/FULLTEXT01.pdf).
-Reference code [location1](http://svn.tribler.org/libswift/branches/ppsp-03/) and [location2](https://github.com/Tribler/libswift).
+Reference code [location1](http://svn.tribler.org/libswift/branches/devel/) and [location2](https://github.com/Tribler/libswift).
 
 #### overlay protocol for synchronization
 [Dispersy is a fully decentralized system for data bundle synchronization (.pdf)]  (http://www.pds.ewi.tudelft.nl/fileadmin/pds/reports/2013/PDS-2013-002.pdf), capable of running in challenged network environments. Key features of Dispersy are stateless synchronization using Bloomfilters, decentralized NAT traversal, and data bundle selection algorithms that allow the system to scale over 100,000 bundles in the presence of high churn and high-load scenario's. The versatility and good performance of Dispersy is shown by comparing it to Cassandra using the Yahoo! Cloud Serving Benchmark (YCSB). We have modied YCSB as to include nodes randomly joining and leaving, a kind of behaviour that is very typical in challenged network environments. Furthermore, we integrated Dispersy in the BitTorrent client Tribler and show that it is performing very well in various real-time challenged network scenario's (3G and WIFI).
