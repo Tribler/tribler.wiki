@@ -10,3 +10,16 @@ For performance analysis we would like to use Systemtap. Since Systemtap is not 
 
 What we run to execute probes:
 ~/systemtap/stap/bin/stap ~/systemtap/probes/logIOWrites.stp -DMAXMAPENTRIES=10000 -DSTP_NO_OVERLOAD -DMAXSTRINGLEN=4096 -DTRYLOCKDELAY=300 -DMAXSKIPPED=10000 -DMAXACTION=1000 -c "env 'LD_LIBRARY_PATH=$LD_LIBRARY_PATH' ./tribler.sh" -o ~/systemtap/probes/output/test_tid_writes.csv
+
+Error messages + solutions:
+
+```
+ERROR: The effective user ID of staprun must be set to the root user. 
+```
+
+Fix:
+
+```
+chown root:stapusr /usr/bin/staprun
+chmod  04110 /usr/bin/staprun
+```
