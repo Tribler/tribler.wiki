@@ -20,6 +20,6 @@ ERROR: The effective user ID of staprun must be set to the root user.
 Fix:
 
 ```
-chown root:stapusr /usr/bin/staprun
-chmod  04110 /usr/bin/staprun
+chown root:stapusr /%VENV%/staprun
+chmod  04110 /%VENV%/staprun
 ```
