@@ -6,7 +6,7 @@ Internet kill switches seem to exist, governments have demonstrated their abilit
 
 By using **smartphones** we aim to even bypass Internet kill switches in the future. Today we have a [fully operational app on Android market](https://play.google.com/store/apps/details?id=org.tribler.mobile) which is our proof-of-principle defense against Internet kill switches, note that it is stable but far away from being usable.
 
-**[Our grand vision in a 1+ hour lecture given at Stanford University, via their Youtube channel](www.youtube.com/watch?v=JQiLaKdzD0E)**. We want more then bypass Internet kill switches. Our grand vision is liberating both media and money. See the talk [Abstract](www.stanford.edu/class/ee380/Abstracts/120530.html) and [slides (.pdf 78 pages)](http://www.tribler.org/trac/raw-attachment/wiki/P2P-Collective/EE380_Tribler_talk_Stanford__Pouwelse_Delft_University.pdf). Keywords: transform money, “Bank-of-Bits”, global financial meltdown isolation. Use cooperation&stability, not volatility&greed. Alter
+**[Our grand vision in a 1+ hour lecture given at Stanford University, via their Youtube channel](http://www.youtube.com/watch?v=JQiLaKdzD0E)**. We want more then bypass Internet kill switches. Our grand vision is liberating both media and money. See the talk [Abstract](http://www.stanford.edu/class/ee380/Abstracts/120530.html) and [slides (.pdf 78 pages)](http://www.tribler.org/trac/raw-attachment/wiki/P2P-Collective/EE380_Tribler_talk_Stanford__Pouwelse_Delft_University.pdf). Keywords: transform money, “Bank-of-Bits”, global financial meltdown isolation. Use cooperation&stability, not volatility&greed. Alter
 the essence of capitalism (rich get richer) by abolishing compound interest rate and facilitation of safe zero-cost money transfers & lending. We aim for a direct assault on the essence of capitalism, aiming even further then the Bitcoin accomplishment (bypassing the central bank).
 
 **Scientific aim:**  Push the boundaries of self-organising systems, robust reputation systems and craft collaborative systems with millions of active participants under continuous attack from spammers and other adversarial entities.
@@ -33,7 +33,7 @@ Our P2P streaming engine supports both pre-recorded (on-demand) and live audio/v
 It has been designed to provide short time-till-playback for the end user, and to prevent disruption of the streams by malicious peers. It can use different mechanisms to optimize peer uploading, prevent freeriding, and work with different peer discovery schemes (trackers or DHT). 
 It supports multiple methods for content integrity protection and chunk addressing. 
 Libswift, is our LGPL reference implementation of this upcoming Internet Standard.
-It uses an intricate and [highly efficient data structure called Binmaps (.pdf 11 pages)](www.pds.ewi.tudelft.nl/fileadmin/pds/reports/2011/PDS-2011-005.pdf‎) we devised specifically for this application. We evaluated Libswift extensively to establish the overall 
+It uses an intricate and [highly efficient data structure called Binmaps (.pdf 11 pages)](http://www.pds.ewi.tudelft.nl/fileadmin/pds/reports/2011/PDS-2011-005.pdf‎) we devised specifically for this application. We evaluated Libswift extensively to establish the overall 
 [performance and specifically the power consumption on mobile devices (.pdf 12 pages)](http://www.pds.ewi.tudelft.nl/fileadmin/pds/papers/PerformanceAnalysisOfLibswift.pdf) when streaming.
 Furthermore, we implemented extensions to seed over [1 TeraByte of content and a mechanism to reward good seeders with priority (.pdf 54 pages)]
 (http://repository.tudelft.nl/assets/uuid:d2a72d3f-d28b-4d9d-998a-b030c2f28aed/thesis.pdf).
@@ -44,12 +44,22 @@ Reference code [location1](http://svn.tribler.org/libswift/branches/devel/) and 
 #### overlay protocol for synchronization
 [Dispersy is a fully decentralized system for data bundle synchronization (.pdf)]  (http://www.pds.ewi.tudelft.nl/fileadmin/pds/reports/2013/PDS-2013-002.pdf), capable of running in challenged network environments. Key features of Dispersy are stateless synchronization using Bloomfilters, decentralized NAT traversal, and data bundle selection algorithms that allow the system to scale over 100,000 bundles in the presence of high churn and high-load scenario's. The versatility and good performance of Dispersy is shown by comparing it to Cassandra using the Yahoo! Cloud Serving Benchmark (YCSB). We have modied YCSB as to include nodes randomly joining and leaving, a kind of behaviour that is very typical in challenged network environments. Furthermore, we integrated Dispersy in the BitTorrent client Tribler and show that it is performing very well in various real-time challenged network scenario's (3G and WIFI).
 
+#### Cybercurrency
+
+Since [2007](http://www.newscientist.com/article/dn12565-bandwidth-could-be-a-new-global-currency.html) we have been deploying and improving our _[Bandwidth-as-a-Currency](http://news.harvard.edu/gazette/story/2007/08/creating-a-computer-currency/)_ vision.
+Delft University of Technology has been actively deploying our own cybercurrency several years before Bitcoin.
+We are fans of Bitcoin, but also showed in [an early analysis](http://www.pds.ewi.tudelft.nl/~victor/bitcoin.html) the flaws in this concept.
+
+Our Bartercast cybercurrency protocol is based on a proof-of-work mechanism. Participants issue self-signed records indicating uploaded or relayed bytes.
+Our focus is ensuring perpetual scalable proof-of-work systems.
+
 #### Stealth app for Android
 
 The following work is ongoing. We have an [operational Android app](https://github.com/AlexKolpa/AndroidStealth/issues?state=open) that can spread itself via NFC. The app can spread viral via friends, even if it is blocked from a central app store.
 
 Original student assignment: _The aim is to create an Open Source Android smartphone app to help bypass restrictions by non-democratic governments.  The Arab Spring showed the importance of video recording of mass protests. However, possession of a video recording on your phone of human rights violations and mass uprisings brings grave danger. The idea is to make this app “check-point-proof”, meaning that a somewhat knowledgeable person will not detect the presence of the app and will not discover any video content. The app itself should be hidden, you can make a “stealth” app by somehow removing the app icon from your app list (sadly it simply still shows up in the uninstall app list). The app is activated simply by “dialing” a secret telephone number or other method your deem secure. Starting point for your work can be found here: http://stackoverflow.com/questions/5921071/how-to-create-a-stealth-like-android-app.
 Your Stealth app need to be able to virally spread and be able to bypass an government restrictions on the official app store. Include the feature for NFC and direct-wifi transfer of the .apk with an easy on-screen manual and steps. Thus users can pass your app along to their friends._
+
 
 #### Various other bits
 [Cybercurrency vision, in collaboration with Harvard](http://news.harvard.edu/gazette/story/2007/08/creating-a-computer-currency/)
