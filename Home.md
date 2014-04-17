@@ -52,7 +52,8 @@ The foundation of our approach is making repeated successful interactions betwee
 Our Bartercast protocol is designed to distribute proof-of-work certificates. It was first deployed in 2007 and improved over the years, for instance, it can now be used to [give priority to cooperators](https://github.com/Tribler/tribler/wiki/BarterCast3). Relaying for anonymity and seeding in Tribler constitutes work which is rewarded with a signed certificate. Our [current implementation](https://github.com/boudewijn-tribler/das4-bartercast3/blob/master/bartercast3/database.py#L10) has been tested extensively on our server-cluster and should be ready for deployment within Tribler soon.
 Our long-term focus is ensuring perpetual scalable of proof-of-work systems.
 
-The _credit mining_ part of our proof-of-work system is ready in Beta form.
+![Screenshot of our credit mining Beta code from November 2013, showing the boosting of various swarms](https://cloud.githubusercontent.com/assets/325224/2731498/e3ac1522-c62d-11e3-9711-dd2ba72652d0.png)
+The _credit mining_ part of our proof-of-work system is ready in Beta form. See the above screenshot from November 2013 showing the boosting of various swarms. Note the investment yields of "struck gold" and "poor" in the right column.
 
 #### Stealth app for Android
 
