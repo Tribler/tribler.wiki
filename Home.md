@@ -18,7 +18,6 @@ the essence of capitalism (rich get richer) by abolishing compound interest rate
 [Overview of Tribler (.html 5 pages)](http://sigmm.org/records/records1201/featured03.html). Tribler is the first client which continuously tries to improve upon the basic BitTorrent implementation by addressing some of the flaws. It implements, amongst others, remote search, streaming, channels and reputation-management. All these features are implemented in a completely distributed manner, not relying on any centralized component. Still, Tribler manages to remain fully backwards compatible with BitTorrent. [The 2006 overview of Tribler (.pdf 6 pages)](http://iptps06.cs.ucsb.edu/papers/Pouw-Tribler06.pdf) featuring taste groups, friends, friends-of-friends and faster downloads by donating bandwidth to friends ([protocol spec](http://svn.tribler.org/bt2-design/coop-download/trunk/note.tex) of friend boosting). Note that [the Tribler protocol specification (.pdf 47 pages)](http://svn.tribler.org/bt2-design/proto-spec-unified/trunk/proto-spec-current.pdf) is now mostly outdated, as we switched to our new synchronization protocol called Dispersy (see below).
 
 #### TOR-like onion routing and privacy protection
-
 We have implemented the [main parts of the TOR wire protocol within Tribler](https://github.com/Devristo/tribler/blob/dc5da5889debb612a1e032c4a01ae4b3d3a0ad21/Tribler/community/anontunnel/conversion.py#L50). Instead of the TCP protocol that TOR uses we we use the UDP protocol, in order to be able to do NAT traversal. We have created our own network using this TOR variant, our code is not compatible with normal TOR. We have successfully conducted a [small trial](https://github.com/Tribler/tribler/issues/119) in December 2013 with anonymous downloading of a Bittorrent swarm. Essential part of our work is that everybody who downloads anonymously also becomes a relay. This brings the Bittorrent tit-for-tat idea to darknets. With this ongoing work we aim to offer in 2014 proxied downloading for any Bittorrent swarm.
 ![December 2013 trial with TOR-like onion routing for anonymous swarm downloading](https://f.cloud.github.com/assets/1564257/1705374/ee2eb2ea-60dc-11e3-8977-181185416a63.png)
 
@@ -44,14 +43,16 @@ Reference code [location1](http://svn.tribler.org/libswift/branches/devel/) and 
 #### overlay protocol for synchronization
 [Dispersy is a fully decentralized system for data bundle synchronization (.pdf)]  (http://www.pds.ewi.tudelft.nl/fileadmin/pds/reports/2013/PDS-2013-002.pdf), capable of running in challenged network environments. Key features of Dispersy are stateless synchronization using Bloomfilters, decentralized NAT traversal, and data bundle selection algorithms that allow the system to scale over 100,000 bundles in the presence of high churn and high-load scenario's. The versatility and good performance of Dispersy is shown by comparing it to Cassandra using the Yahoo! Cloud Serving Benchmark (YCSB). We have modied YCSB as to include nodes randomly joining and leaving, a kind of behaviour that is very typical in challenged network environments. Furthermore, we integrated Dispersy in the BitTorrent client Tribler and show that it is performing very well in various real-time challenged network scenario's (3G and WIFI).
 
-#### Cybercurrency
-
+#### Cybercurrency: bandwidth-as-a-currency
 Since [2007](http://www.newscientist.com/article/dn12565-bandwidth-could-be-a-new-global-currency.html) we have been deploying and improving our _[Bandwidth-as-a-Currency](http://news.harvard.edu/gazette/story/2007/08/creating-a-computer-currency/)_ vision.
-Delft University of Technology has been actively deploying our own cybercurrency several years before Bitcoin.
 We are fans of Bitcoin, but also showed in [an early analysis](http://www.pds.ewi.tudelft.nl/~victor/bitcoin.html) the flaws in this concept.
+Bitcoin differs from our work, but also has many similarities (our work pre-dates Bitcoin).
 
-Our Bartercast cybercurrency protocol is based on a proof-of-work mechanism. Participants issue self-signed records indicating uploaded or relayed bytes.
-Our focus is ensuring perpetual scalable proof-of-work systems.
+The foundation of our approach is making repeated successful interactions between actors explicit and durable. Cryptographically signed records of successful encounters serve as proof-of-work certificates. The validity and value of these certificates is determined by our reputation system, explained above.
+Our Bartercast protocol is designed to distribute proof-of-work certificates. It was first deployed in 2007 and improved over the years, for instance, it can now be used to [give priority to cooperators](https://github.com/Tribler/tribler/wiki/BarterCast3). Relaying for anonymity and seeding in Tribler constitutes work which is rewarded with a signed certificate. Our [current implementation](https://github.com/boudewijn-tribler/das4-bartercast3/blob/master/bartercast3/database.py#L10) has been tested extensively on our server-cluster and should be ready for deployment within Tribler soon.
+Our long-term focus is ensuring perpetual scalable of proof-of-work systems.
+
+The _credit mining_ part of our proof-of-work system is ready in Beta form.
 
 #### Stealth app for Android
 
