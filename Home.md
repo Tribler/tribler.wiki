@@ -62,12 +62,20 @@ The following work is ongoing. We have an [operational Android app](https://gith
 Original student assignment: _The aim is to create an Open Source Android smartphone app to help bypass restrictions by non-democratic governments.  The Arab Spring showed the importance of video recording of mass protests. However, possession of a video recording on your phone of human rights violations and mass uprisings brings grave danger. The idea is to make this app “check-point-proof”, meaning that a somewhat knowledgeable person will not detect the presence of the app and will not discover any video content. The app itself should be hidden, you can make a “stealth” app by somehow removing the app icon from your app list (sadly it simply still shows up in the uninstall app list). The app is activated simply by “dialing” a secret telephone number or other method your deem secure. Starting point for your work can be found here: http://stackoverflow.com/questions/5921071/how-to-create-a-stealth-like-android-app.
 Your Stealth app need to be able to virally spread and be able to bypass an government restrictions on the official app store. Include the feature for NFC and direct-wifi transfer of the .apk with an easy on-screen manual and steps. Thus users can pass your app along to their friends._
 
+#### NAT Traversal: 80% success rate
+
+Peer-to-Peer (P2P) networks work on the presumption that all nodes in the network are connectable. However, NAT boxes and firewalls prevent connections to many nodes on the Internet. 
+We created a method to puncture NATs which does not require a server. Our method is therefore a simple no-server-needed alternative to the complex STUN, TURN and [ICE](http://tools.ietf.org/html/rfc5245) approaches.
+[We conducted one of the largest measurements of NAT/Firewall behavior and puncture efficiency in the wild](http://pds.twi.tudelft.nl/reports/2010/PDS-2010-007.pdf). Our method is a UDP hole-punching technique. We measured the success rate using volunteers running Tribler. Our results show that UDP hole punching is an effective method to increase the connectability of peers on the Internet: approximately 64% of all peers are behind a NAT box or firewall. More than 80% of hole punching attempts between these peers succeed.
+
+NAT puncturing in Dispersy:
+http://jenkins.tribler.org/job/Experiment_NAT_1H/2/
+
+[Lengthy thesis work on UDP puncturing from 2005](http://kayapo.tribler.org/trac/raw-attachment/wiki/NATtraversal/remko_1035363_Onderzoekstaak_-_Final_Version.pdf)
 
 #### Various other bits
 [Cybercurrency vision, in collaboration with Harvard](http://news.harvard.edu/gazette/story/2007/08/creating-a-computer-currency/)
 We are working since 2007 on [turning bandwidth into a currency](http://www.tribler.org/trac/wiki/PrivacyMode). We have been working on cybercurrency before Bitcoin appeared and solved the double spending problem. Impressive work, but see [our deep analysis of Bitcoin design flaws](http://www.pds.ewi.tudelft.nl/~victor/bitcoin.html) that need to be fixed such as security and [scalability](https://bitcointalk.org/index.php?topic=161496.msg1721716#msg1721716).
-
-[We conducted one of the largest measurements of NAT/Firewall behavior in the wild](http://pds.twi.tudelft.nl/reports/2010/PDS-2010-007.pdf). 
 
 For many year we did emulations of swarm health, scalability and flashcrowds
 http://www.st.ewi.tudelft.nl/~lucia/publications/flashcrowd_p2p.pdf
@@ -77,8 +85,6 @@ http://dx.doi.org/10.1109/HPCC.2012.111
 
 thesis work on rewarding seeding/goodness/anon-proxy:
 https://github.com/Tribler/tribler/issues/5
-NAT puncturing in Dispersy:
-http://jenkins.tribler.org/job/Experiment_NAT_1H/2/
 
 [Our aim is creating a censorship-free Internet](http://www.internetsociety.org/articles/moving-toward-censorship-free-internet). Tor has proved itself over the past 10 years, however it is [struggling](http://arstechnica.com/information-technology/2013/04/tor-calls-for-help-as-its-supply-of-bridges-falters/) to keep up with demand. Onion routing alone cannot overcome the threat of government-imposed Internet shutdown. The challenge is to design a censorship-free Internet sustainable even when an adversary controls the underlying infrastructure. [In 2012 we announced our new aim](http://torrentfreak.com/researchers-anonymous-bittorrent-client-120601/) and many news organisations, [like Fox](http://www.foxnews.com/tech/2012/02/10/forget-megaupload-researchers-call-new-file-sharing-network-invincible/) and Russian Today called us the [the new weapon in the battle for Internet liberty](http://rt.com/usa/internet-war-new-tribler-941/).
 
