@@ -66,9 +66,11 @@ Your Stealth app need to be able to virally spread and be able to bypass an gove
 
 Peer-to-Peer (P2P) networks work on the presumption that all nodes in the network are connectable. However, NAT boxes and firewalls prevent connections to many nodes on the Internet. 
 We created a method to puncture NATs which does not require a server. Our method is therefore a simple no-server-needed alternative to the complex STUN, TURN and [ICE](http://tools.ietf.org/html/rfc5245) approaches.
-[We conducted one of the largest measurements of NAT/Firewall behavior and puncture efficiency in the wild](http://pds.twi.tudelft.nl/reports/2010/PDS-2010-007.pdf). Our method is a UDP hole-punching technique. We measured the success rate using volunteers running Tribler. Our results show that UDP hole punching is an effective method to increase the connectability of peers on the Internet: approximately 64% of all peers are behind a NAT box or firewall. More than 80% of hole punching attempts between these peers succeed.
+[We conducted one of the largest measurements of NAT/Firewall behavior and puncture efficiency in the wild](http://pds.twi.tudelft.nl/reports/2010/PDS-2010-007.pdf). Our method is a UDP hole-punching technique. We measured the success rate using volunteers running Tribler. Number of users in our trials are 907 and 1531 people. Our results show that UDP hole punching is an effective method to increase the connectability of peers on the Internet: approximately 64% of all peers are behind a NAT box or firewall. More than 80% of hole punching attempts between these peers succeed.
 
-NAT puncturing in Dispersy:
+[Brief description of our UDP puncture method in IETF draft](http://tools.ietf.org/html/draft-ietf-ppsp-peer-protocol-03#section-3.10.2)
+
+Jenkins test of NAT puncturing in Dispersy:
 http://jenkins.tribler.org/job/Experiment_NAT_1H/2/
 
 [Lengthy thesis work on UDP puncturing from 2005](http://kayapo.tribler.org/trac/raw-attachment/wiki/NATtraversal/remko_1035363_Onderzoekstaak_-_Final_Version.pdf)
