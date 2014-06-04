@@ -18,13 +18,14 @@ the identity of the originator can be trivially determined. When the originator 
 confirmation.
 
 Message types:
-    CREATE Each time a node wants to create a new circuit it sends the CREATE message to the first hop.
-    CREATED When a node confirms a CREATE request it sends back a CREATED message.
-    EXTEND When a node wants to extend its circuit it sends an EXTEND message along the circuit.
-    EXTENDED If the circuit has been extended the EXTENDED message propagates back to the origin.
-    DATA Transferring data between nodes is done using the DATA packet. If a packet cannot be routed it will be sent over a direct line, the sending node acts as EXIT node.
-    PING Requests a PONG for keep-alive purposes, also used for circuit breakdown detection.
-    PONG Reply to incoming PING messages 
+*   CREATE Each time a node wants to create a new circuit it sends the CREATE message to the first hop.
+*   CREATED When a node confirms a CREATE request it sends back a CREATED message.
+*   EXTEND When a node wants to extend its circuit it sends an EXTEND message along the circuit.
+*   EXTENDED If the circuit has been extended the EXTENDED message propagates back to the origin.
+*   DATA Transferring data between nodes is done using the DATA packet. If a packet cannot be routed it will be sent over a direct line, the sending node acts as EXIT node.
+*   PING Requests a PONG for keep-alive purposes, also used for circuit breakdown detection.
+*   PONG Reply to incoming PING messages 
+
 
 Show below is the onion encryption and decryption. We use a simple Socks5 interface to talk to the circuits. 
 ![anonymous_protocol_stack_socks5](https://cloud.githubusercontent.com/assets/325224/3162861/8c057b70-eb39-11e3-8eae-525c815453b3.png)
