@@ -55,6 +55,14 @@ Our long-term focus is ensuring perpetual scalable of proof-of-work systems.
 ![Screenshot of our credit mining Beta code from November 2013, showing the boosting of various swarms](https://cloud.githubusercontent.com/assets/325224/2731498/e3ac1522-c62d-11e3-9711-dd2ba72652d0.png)
 The _credit mining_ part of our proof-of-work system is ready in Beta form. See the above screenshot from November 2013 showing the boosting of various swarms. Note the investment yields of "struck gold" and "poor" in the right column.
 
+#### Android port of LibTribler
+
+Android porting teams are working on the [downloading and Tor part](https://github.com/rjagerman/AT3) of Tribler and the [overlay, channels and search](https://github.com/wtud/tsap). As of June 2014 there is initial running code. The focus is on stability and creating a mature build environment using Jenkins. See below two actual screenshot of current running code.
+
+![LibTribler running as an CML-RPC service on Android](https://raw.githubusercontent.com/wtud/tsap/39add25ce1533be02cf5e544f096d15ee71e0c30/screenshots/home_screen_portrait_readme.png)
+
+![TOR-like tunnels on Android with Bittorrent downloading](https://camo.githubusercontent.com/a18b5cd459e4ba97f4bc3b55e7e92b31d4b20ce7/687474703a2f2f666f72756d2e747269626c65722e6f72672f646f776e6c6f61642f66696c652e7068703f69643d323033)
+
 #### Stealth app for Android
 
 The following work is ongoing. We have an [operational Android app](https://github.com/AlexKolpa/AndroidStealth/issues?state=open) that can spread itself via NFC. The app can spread viral via friends, even if it is blocked from a central app store.
