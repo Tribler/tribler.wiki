@@ -96,4 +96,4 @@ We build upon the excellent work by the Tor community. Decentralization unfortun
 1. For testing we still rely on easy ECB mode. This _really_ needs to move to something fancy and be resilient to packet loss. We have some initial opportunistic counter-mode plus session key implemented test code.
 1. Incentive compatibility. Use our robust reputations to prevent freeriding
 1. Sybil attack countermeasures
-
+1. use DTLS for point-to-point link encryption
