@@ -71,7 +71,7 @@ transmission. The sent packets are always encrypted depending on the type of
 packet and status of the circuit.
 
 ### Trials and production-level code
-We try to remove bugs, issues and performance problems with our testing framework running on our supercomputer cluster, several large-scale trials and simple unit tests.
+We try to remove bugs, issues and performance problems with our testing framework running on our university supercomputer cluster, several large-scale trials and simple unit tests.
 
 Our first milestone was [5 MByte/sec download speeds](https://www.youtube.com/watch?v=FHXhIesPadQ) with simple unencrypted relays in November 2013.
 
@@ -85,6 +85,11 @@ Tribler V6.3 release includes an anonymous test download via roughly 8 onion cir
 
 For the big release of Tribler V7.0 we will offer generic anonymous downloading and streaming of any content. Last February'14 we already got this operational in principle. However, more trials and testing is needed to ensure is will scale to potentially over a million of users. 
 ![tribler_6 3pre_anonymous_downloading_checkbox_27feb2-014](https://cloud.githubusercontent.com/assets/325224/3163061/a42043dc-eb3b-11e3-837b-22b632e68252.png)
+
+We use [our Jenkin server](http://Jenkins.tribler.org) to conduct automatic testing.
+The current code is able to obtain 5 MByte/sec throughput when all encryption is disabled. With encryption enabled on modest hardware this is reduced to .5 MByte/sec. A clear point for improvement.
+![automatic code testing on the DAS4 computer cluster](http://jenkins.tribler.org/job/Experiment_AnonTunnel_gumby/206/label=das4_delft/artifact/output//speeds.png)
+A new Beta feature is making the encryption-layer tolerant to [packet loss](http://jenkins.tribler.org/job/Experiment_AnonTunnel_Packetloss_gumby/). 
 
 ### Known weaknesses 
 
