@@ -86,8 +86,14 @@ Tribler V6.3 release includes an anonymous test download via roughly 8 onion cir
 For the big release of Tribler V7.0 we will offer generic anonymous downloading and streaming of any content. Last February'14 we already got this operational in principle. However, more trials and testing is needed to ensure is will scale to potentially over a million of users. 
 ![tribler_6 3pre_anonymous_downloading_checkbox_27feb2-014](https://cloud.githubusercontent.com/assets/325224/3163061/a42043dc-eb3b-11e3-837b-22b632e68252.png)
 
+### Known weaknesses 
+
+We build upon the excellent work by the Tor community. Decentralization unfortunately makes our approach weaker then the original Tor protocol plus network. The Sybil attack is a known weakness in the current anonymous streaming design. We have [conducted years of research](https://www.google.com/search?q=sybil+attack+%2B%22pouwelse%22) on Sybil attack defenses. However, it will take a single developer over a whole year to implement these ideas. Volunteers welcome!
+
 ### ToDo list
 
 1. For now we do not use padding on every message
 1. For testing we still rely on easy ECB mode. This _really_ needs to move to something fancy and be resilient to packet loss. We have some initial opportunistic counter-mode plus session key implemented test code.
 1. Incentive compatibility. Use our robust reputations to prevent freeriding
+1. Sybil attack countermeasures
+
