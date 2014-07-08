@@ -41,7 +41,7 @@ The university of KTH in Sweden has also conducted [experiments with Libswift (.
 Reference code [location1](http://svn.tribler.org/libswift/branches/devel/) and [location2](https://github.com/Tribler/libswift).
 
 #### overlay protocol for synchronization
-Every Tribler client runs a full SQL database engine. Several times per second each Tribler peer sends and receives updates for this database. Our protocol for distributed database synchronization is called Dispersy. 
+Every Tribler client runs a full SQL database engine. Several times per second each Tribler peer sends and receives updates for this database. Our protocol for distributed database synchronization is called Dispersy, [see our example coding tutorial](https://github.com/Tribler/dispersy/blob/devel/doc/tutorial-part1.org).
 
 [Dispersy is a fully decentralized system for synchronization (.pdf)]  (http://www.pds.ewi.tudelft.nl/fileadmin/pds/reports/2013/PDS-2013-002.pdf), capable of running in challenged network environments. Key features of Dispersy are stateless synchronization using Bloomfilters, decentralized NAT traversal, and data bundle selection algorithms that allow the system to scale over 100,000 bundles in the presence of high churn and high-load scenario's. The versatility and good performance of Dispersy is shown in the referenced report by comparing it to Cassandra using the Yahoo! Cloud Serving Benchmark (YCSB).
 
