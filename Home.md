@@ -41,7 +41,12 @@ The university of KTH in Sweden has also conducted [experiments with Libswift (.
 Reference code [location1](http://svn.tribler.org/libswift/branches/devel/) and [location2](https://github.com/Tribler/libswift).
 
 #### overlay protocol for synchronization
-[Dispersy is a fully decentralized system for data bundle synchronization (.pdf)]  (http://www.pds.ewi.tudelft.nl/fileadmin/pds/reports/2013/PDS-2013-002.pdf), capable of running in challenged network environments. Key features of Dispersy are stateless synchronization using Bloomfilters, decentralized NAT traversal, and data bundle selection algorithms that allow the system to scale over 100,000 bundles in the presence of high churn and high-load scenario's. The versatility and good performance of Dispersy is shown by comparing it to Cassandra using the Yahoo! Cloud Serving Benchmark (YCSB). We have modied YCSB as to include nodes randomly joining and leaving, a kind of behaviour that is very typical in challenged network environments. Furthermore, we integrated Dispersy in the BitTorrent client Tribler and show that it is performing very well in various real-time challenged network scenario's (3G and WIFI).
+Every Tribler client runs a full SQL database engine. Several times per second each Tribler peer sends and receives updates for this database. Our protocol for distributed database synchronization is called Dispersy. 
+
+[Dispersy is a fully decentralized system for synchronization (.pdf)]  (http://www.pds.ewi.tudelft.nl/fileadmin/pds/reports/2013/PDS-2013-002.pdf), capable of running in challenged network environments. Key features of Dispersy are stateless synchronization using Bloomfilters, decentralized NAT traversal, and data bundle selection algorithms that allow the system to scale over 100,000 bundles in the presence of high churn and high-load scenario's. The versatility and good performance of Dispersy is shown in the referenced report by comparing it to Cassandra using the Yahoo! Cloud Serving Benchmark (YCSB).
+
+Dispersy uses a simple database schema, with the _sync_ table containing the data bundles to synchronise across peers in the _packet_ field.
+![dispersy1](https://cloud.githubusercontent.com/assets/325224/3511069/a4b9d182-06ac-11e4-827b-69c71374492a.png)
 
 #### Cybercurrency: bandwidth-as-a-currency
 Since [2007](http://www.newscientist.com/article/dn12565-bandwidth-could-be-a-new-global-currency.html) we have been deploying and improving our _[Bandwidth-as-a-Currency](http://news.harvard.edu/gazette/story/2007/08/creating-a-computer-currency/)_ vision.
