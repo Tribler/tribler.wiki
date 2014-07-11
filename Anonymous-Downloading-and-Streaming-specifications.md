@@ -5,7 +5,7 @@ We offer TOR-like onion routing and privacy protection. We use self-organisation
 #### TOR-like onion routing and privacy protection
 We have implemented the [main parts of the TOR wire protocol within Tribler](https://github.com/Devristo/tribler/blob/dc5da5889debb612a1e032c4a01ae4b3d3a0ad21/Tribler/community/anontunnel/conversion.py#L50). Instead of the TCP protocol that TOR uses we we use the UDP protocol, in order to be able to do NAT traversal. We have created our own network using this TOR variant, our code is not compatible with normal TOR. We use UDP-based end-to-end congestion control. Having hop-by-hop congestion control is [one of the key reasons why Tor is slow](https://www.torproject.org/press/presskit/2009-03-11-performance.pdf). Essential part of our work is that everybody who downloads anonymously also becomes a relay. Our work brings the Bittorrent tit-for-tat idea to darknets. You help other become anonymous to get your own privacy. 
 
-Weakness: we do *not* offer the same level of anonymity as TOR, decentralization weakens security.
+**Weakness**: we do *not* offer the same level of anonymity as TOR, decentralization weakens security.
 
 ### Creating a circuit
 
