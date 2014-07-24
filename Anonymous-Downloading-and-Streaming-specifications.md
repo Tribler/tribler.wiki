@@ -2,8 +2,8 @@
 
 We offer Tor-like onion routing and privacy protection. We use self-organisation (without servers) in academically-pure P2P style.
 
-#### TOR-like onion routing and privacy protection
-We have implemented the [main parts of the Tor wire protocol within Tribler](https://github.com/Devristo/tribler/blob/dc5da5889debb612a1e032c4a01ae4b3d3a0ad21/Tribler/community/anontunnel/conversion.py#L50). Instead of the TCP protocol that Tor uses we we use the UDP protocol, in order to be able to do NAT traversal. We have created our own network using this TOR variant, our code is not compatible with normal Tor. We use UDP-based end-to-end congestion control. Having hop-by-hop congestion control is [one of the key reasons why Tor is slow](https://www.torproject.org/press/presskit/2009-03-11-performance.pdf). Essential part of our work is that everybody who downloads anonymously also becomes a relay. Our work brings the Bittorrent tit-for-tat idea to darknets. You help other become anonymous to get your own privacy. 
+#### Tor-like onion routing and privacy protection
+We have implemented the [main parts of the Tor wire protocol within Tribler](https://github.com/Devristo/tribler/blob/dc5da5889debb612a1e032c4a01ae4b3d3a0ad21/Tribler/community/anontunnel/conversion.py#L50). Instead of the TCP protocol that Tor uses we we use the UDP protocol, in order to be able to do NAT traversal. We have created our own network using this Tor variant, our code is not compatible with normal Tor. We use UDP-based end-to-end congestion control. Having hop-by-hop congestion control is [one of the key reasons why Tor is slow](https://www.torproject.org/press/presskit/2009-03-11-performance.pdf). Essential part of our work is that everybody who downloads anonymously also becomes a relay. Our work brings the Bittorrent tit-for-tat idea to darknets. You help other become anonymous to get your own privacy. 
 
 **Weakness**: we do *not* offer the same level of anonymity as Tor, decentralization weakens security.
 
@@ -34,7 +34,7 @@ Message types:
 Show below is the onion encryption and decryption. We use a simple Socks5 interface to talk to the circuits. 
 ![anonymous_protocol_stack_socks5](https://cloud.githubusercontent.com/assets/325224/3162861/8c057b70-eb39-11e3-8eae-525c815453b3.png)
 
-The detailed byte-accurate specification of our enhanced TOR-subset is as follows:
+The detailed byte-accurate specification of our enhanced Tor-subset is as follows:
 ![anonymous_protocol_stack_byte_format](https://cloud.githubusercontent.com/assets/325224/3162903/05bb4800-eb3a-11e3-9f69-5e078c21c94a.png)
 
 ### Packet Encryption
@@ -80,7 +80,7 @@ We try to remove bugs, issues and performance problems with our testing framewor
 Our first milestone was [5 MByte/sec download speeds](https://www.youtube.com/watch?v=FHXhIesPadQ) with simple unencrypted relays in November 2013.
 
 Anonymous downloading of a Bittorrent swarm was tested during a successful [small trial](https://github.com/Tribler/tribler/issues/119) in December 2013. 
-![December 2013 trial with TOR-like onion routing for anonymous swarm downloading](https://f.cloud.github.com/assets/1564257/1705374/ee2eb2ea-60dc-11e3-8977-181185416a63.png)
+![December 2013 trial with Tor-like onion routing for anonymous swarm downloading](https://f.cloud.github.com/assets/1564257/1705374/ee2eb2ea-60dc-11e3-8977-181185416a63.png)
 
 Stress testing using 8-hops (thus 8 layers of encryption) on 21 March 2014. We surprisingly even got 147 KByte/seconds with such a CPU-heavy test and few code optimizations.
 ![anonymous_protocol_stress_test_8hops](https://cloud.githubusercontent.com/assets/325224/3162970/d276c928-eb3a-11e3-96a2-60788fc910dd.png)
