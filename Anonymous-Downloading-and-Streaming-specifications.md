@@ -99,7 +99,7 @@ A new Beta feature is making the encryption-layer tolerant to [packet loss](http
 
 _We weaken security with decentralization._
 
-We build upon the excellent work by the Tor community. Decentralization unfortunately makes our approach weaker then the original Tor protocol plus network. The Sybil attack is a known weakness in the current anonymous streaming design. We have [conducted years of research](https://www.google.com/search?q=sybil+attack+%2B%22pouwelse%22) on Sybil attack defenses. However, it will take a single developer over a whole year to implement these ideas. Volunteers welcome!
+We build upon the excellent work by the Tor community. Decentralization unfortunately makes our approach weaker than the original Tor protocol plus network. The Sybil attack is a known weakness in the current anonymous streaming design. We have [conducted years of research](https://www.google.com/search?q=sybil+attack+%2B%22pouwelse%22) on Sybil attack defenses. However, it will take a single developer over a whole year to implement these ideas. Volunteers welcome!
 
 ### ToDo list
 
