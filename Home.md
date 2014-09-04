@@ -1,26 +1,22 @@
 ## Multi-Year Aim: [create a censorship-free Internet](http://www.internetsociety.org/articles/moving-toward-censorship-free-internet)
 
-Bits moving across the Internet are vulnerable to surveillance and censorship on an unprecedented scale. Today, both Internet providers and governments possess the ability to monitor the moves of their digital citizens from central infrastructure points — an ability that creates significant potential for abuse, and a threat that goes beyond the scope of mere monitoring or filtering.
+For the past 9 years we have been building a very robust Peer-to-Peer system. Today Tribler is robust: "the only way to take Tribler down is to take The Internet down" (but a single software bug could end everything).
 
-Internet kill switches seem to exist, governments have demonstrated their ability to disable communications networks in times of crisis. During the 2011 Arab Spring, Egyptian authorities demanded that telecommunication companies sever their broadband connections and mobile networks—both local and European operators were forced to comply, and, as a result, digital Egypt vanished. Despite the country’s decentralized infrastructure, an Internet blackout was relatively easy to carry out. We aim to end such blackouts with fully self-organizing systems. By removing all servers (HTTP, DNS, Bittorrent trackers and video portals) we can create a unique rich media landscape. Today Tribler is robust: "the only way to take Tribler down is to take The Internet down".
-
-By using **smartphones** we aim to even bypass Internet kill switches in the future. Today we have a [fully operational app on Android market](https://play.google.com/store/apps/details?id=org.tribler.mobile) which is our proof-of-principle defense against Internet kill switches, note that it is stable but far away from being usable.
-
-**[Our grand vision in a 1+ hour lecture given at Stanford University, via their Youtube channel](http://www.youtube.com/watch?v=JQiLaKdzD0E)**. We want more then bypass Internet kill switches. Our grand vision is liberating both media and money. See the talk [Abstract](http://www.stanford.edu/class/ee380/Abstracts/120530.html) and [slides (.pdf 78 pages)](http://www.tribler.org/trac/raw-attachment/wiki/P2P-Collective/EE380_Tribler_talk_Stanford__Pouwelse_Delft_University.pdf). Keywords: transform money, “Bank-of-Bits”, global financial meltdown isolation. Use cooperation&stability, not volatility&greed. Alter
-the essence of capitalism (rich get richer) by abolishing compound interest rate and facilitation of safe zero-cost money transfers & lending. We aim for a direct assault on the essence of capitalism, aiming even further then the Bitcoin accomplishment (bypassing the central bank).
-
-**Scientific aim:**  Push the boundaries of self-organising systems, robust reputation systems and craft collaborative systems with millions of active participants under continuous attack from spammers and other adversarial entities.
-
-**Background** Tribler started in 2005 and has been Internet deployed for 8 years now. Roughly 10 to 15 scientists and engineers work full-time on it. Our ambition is to make darknet technology, security and privacy the default. As of 2014 we have [25+ contributors and 158,233 lines of code](https://www.openhub.net/p/tribler).
+We are now aiming to make privacy, strong cryptography and authentication the Internet norm.
 
 ## Technical documentation pointers and reading list
 
 [Overview of Tribler (.html 5 pages)](http://sigmm.org/records/records1201/featured03.html). Tribler is the first client which continuously tries to improve upon the basic BitTorrent implementation by addressing some of the flaws. It implements, amongst others, remote search, streaming, channels and reputation-management. All these features are implemented in a completely distributed manner, not relying on any centralized component. Still, Tribler manages to remain fully backwards compatible with BitTorrent. [The 2006 overview of Tribler (.pdf 6 pages)](http://iptps06.cs.ucsb.edu/papers/Pouw-Tribler06.pdf) featuring taste groups, friends, friends-of-friends and faster downloads by donating bandwidth to friends ([protocol spec](http://svn.tribler.org/bt2-design/coop-download/trunk/note.tex) of friend boosting). Note that [the Tribler protocol specification (.pdf 47 pages)](http://svn.tribler.org/bt2-design/proto-spec-unified/trunk/proto-spec-current.pdf) is now mostly outdated, as we switched to our new synchronization protocol called Dispersy (see below).
 
+**Scientific aim:**  Push the boundaries of self-organising systems, robust reputation systems and craft collaborative systems with millions of active participants under continuous attack from spammers and other adversarial entities.
+
+**Background** Tribler started in 2005 and has been Internet deployed for 8 years now. Roughly 10 to 15 scientists and engineers work full-time on it. Our ambition is to make darknet technology, security and privacy the default. As of 2014 we have [25+ contributors and 158,233 lines of code](https://www.openhub.net/p/tribler).
+
 #### Tor-like onion routing and privacy protection
 As of September 2014 Tribler has a build-in version of a Tor-like anonymity system. This is completely disconnected from 'The' Tor network. It cannot be used yet, just a final test.
 
 We have implemented the [main parts of the Tor wire protocol within Tribler](https://github.com/Tribler/tribler/blob/v6.3.1/Tribler/community/tunnel/community.py#L271). Instead of the TCP protocol that 'the' Tor network uses, we use UDP. The enables us to do NAT puncturing and traversal. We have created our own network using this Tor variant, our code is not compatible with normal Tor. We have successfully conducted a [small trial](https://github.com/Tribler/tribler/issues/119) in December 2013 with anonymous downloading of a Bittorrent swarm. Essential part of our work is that everybody who downloads anonymously also becomes a relay. This brings the Bittorrent tit-for-tat idea to darknets. With this ongoing work we aim to offer in 2014 with Tribler V7.0 proxied downloading for any Bittorrent swarm.
+
 ![December 2013 trial with TOR-like onion routing for anonymous swarm downloading](https://f.cloud.github.com/assets/1564257/1705374/ee2eb2ea-60dc-11e3-8977-181185416a63.png)
 
 #### Robust Reputations
@@ -92,6 +88,7 @@ http://jenkins.tribler.org/job/Experiment_NAT_1H/2/
 [Lengthy thesis work on UDP puncturing from 2005](http://kayapo.tribler.org/trac/raw-attachment/wiki/NATtraversal/remko_1035363_Onderzoekstaak_-_Final_Version.pdf)
 
 #### Various other bits
+
 [Cybercurrency vision, in collaboration with Harvard](http://news.harvard.edu/gazette/story/2007/08/creating-a-computer-currency/)
 We are working since 2007 on [turning bandwidth into a currency](http://www.tribler.org/trac/wiki/PrivacyMode). We have been working on cybercurrency before Bitcoin appeared and solved the double spending problem. Impressive work, but see [our deep analysis of Bitcoin design flaws](http://www.pds.ewi.tudelft.nl/~victor/bitcoin.html) that need to be fixed such as security and [scalability](https://bitcointalk.org/index.php?topic=161496.msg1721716#msg1721716).
 
@@ -113,6 +110,17 @@ Our study covers eight months of the BitTorrent/Suprnova.org file sharing ecosys
 Measurements of 508,269 peers in 444 swarms of five BitTorrent communities, ranging from public to highly elite. We observe download performance, connectability, seeder/leecher ratios, seeding duration, and statistics regarding the resource supply.
 
 Before the rise of Napster we studied such mechanisms on a small scale. Several years before Wikipedia emerged we [deployed a music encyclopedia with unconstrained write access](http://www.isa.its.tudelft.nl/~pouwelse/open_info_pools.pdf), it never became popular because we focused too much on software, instead community growth.
+
+## Grand Vision
+
+Bits moving across the Internet are vulnerable to surveillance and censorship on an unprecedented scale. Today, both Internet providers and governments possess the ability to monitor the moves of their digital citizens from central infrastructure points — an ability that creates significant potential for abuse, and a threat that goes beyond the scope of mere monitoring or filtering.
+
+Internet kill switches seem to exist, governments have demonstrated their ability to disable communications networks in times of crisis. During the 2011 Arab Spring, Egyptian authorities demanded that telecommunication companies sever their broadband connections and mobile networks—both local and European operators were forced to comply, and, as a result, digital Egypt vanished. Despite the country’s decentralized infrastructure, an Internet blackout was relatively easy to carry out. We aim to end such blackouts with fully self-organizing systems. By removing all servers (HTTP, DNS, Bittorrent trackers and video portals) we can create a unique rich media landscape. Today Tribler is robust: "the only way to take Tribler down is to take The Internet down".
+
+By using **smartphones** we aim to even bypass Internet kill switches in the future. Today we have a [fully operational app on Android market](https://play.google.com/store/apps/details?id=org.tribler.mobile) which is our proof-of-principle defense against Internet kill switches, note that it is stable but far away from being usable.
+
+**[Our grand vision in a 1+ hour lecture given at Stanford University, via their Youtube channel](http://www.youtube.com/watch?v=JQiLaKdzD0E)**. We want more then bypass Internet kill switches. Our grand vision is liberating both media and money. See the talk [Abstract](http://www.stanford.edu/class/ee380/Abstracts/120530.html) and [slides (.pdf 78 pages)](http://www.tribler.org/trac/raw-attachment/wiki/P2P-Collective/EE380_Tribler_talk_Stanford__Pouwelse_Delft_University.pdf). Keywords: transform money, “Bank-of-Bits”, global financial meltdown isolation. Use cooperation&stability, not volatility&greed. Alter
+the essence of capitalism (rich get richer) by abolishing compound interest rate and facilitation of safe zero-cost money transfers & lending. We aim for a direct assault on the essence of capitalism, aiming even further then the Bitcoin accomplishment (bypassing the central bank).
 
 ## Tribler in the Media
 
