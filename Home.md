@@ -124,12 +124,14 @@ Before the rise of Napster we studied such mechanisms on a small scale. Several 
 
 ## Tribler history
 
+* 2014: test only: build-in anonymous Tor-like network, exclusively for tribler users (not connected in any with with 'the' Tor project)
+* 2013: Anonymous Tor-like download trial with forum users 
 * 2012: Tribler Mobile live streaming from a phone camera to potentially thousands
 * 2011: Libswift accepted as an upcoming IETF Internet Standard
 * 2010: Wikipedia.org uses our technology for live trial
 * 2009: Large HD streaming trial with BBC
 * 2008: Social network without servers and "easy" invites
 * 2007: Our reputation system launched in the wild
-* 2006: Tribler 1st released
+* 2006: Tribler 1st release
 * 2005: First Tribler code = social Bittorrent
 * 2004: Slashdot for first time with largest Bittorrent study
