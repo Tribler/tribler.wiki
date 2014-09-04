@@ -11,7 +11,7 @@ the essence of capitalism (rich get richer) by abolishing compound interest rate
 
 **Scientific aim:**  Push the boundaries of self-organising systems, robust reputation systems and craft collaborative systems with millions of active participants under continuous attack from spammers and other adversarial entities.
 
-**Background** Tribler started in 2005 and has been Internet deployed for 7 years now. Roughly 10 to 15 scientists and engineers work full-time on it. Our ambition is to make darknet technology, security and privacy the default. As of 2013 we have received code from [46 contributors and 143,705 lines of code](https://www.ohloh.net/p/tribler).
+**Background** Tribler started in 2005 and has been Internet deployed for 8 years now. Roughly 10 to 15 scientists and engineers work full-time on it. Our ambition is to make darknet technology, security and privacy the default. As of 2014 we have [25+ contributors and 158,233 lines of code](https://www.openhub.net/p/tribler).
 
 ## Technical documentation pointers and reading list
 
