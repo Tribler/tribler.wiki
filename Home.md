@@ -1,5 +1,7 @@
 ## Multi-Year Aim: [create a censorship-free Internet](http://www.internetsociety.org/articles/moving-toward-censorship-free-internet)
 
+_Tribler offers a Youtube style service._ Bittorrent-compatible streaming, fast search, thumbnail previews and comments.
+
 For the past 9 years we have been building a very robust Peer-to-Peer system. Today Tribler is robust: "the only way to take Tribler down is to take The Internet down" (but a single software bug could end everything).
 
 We are now aiming to make privacy, strong cryptography and authentication the Internet norm.
