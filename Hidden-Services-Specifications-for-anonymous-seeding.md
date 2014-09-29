@@ -6,5 +6,16 @@ _Tor_ hidden services are the leading solution for anonymous webhosting, but uns
 
 ## Hidden services
 
+No exit nodes anymore
 
- No exit nodes anymore
+## Setting up a hidden seeding service
+
+## Relay cell types
+
+## Correlation attacks
+
+## Detailed technical design issues
+
+Leading libraries such Libtorrent support streaming and DHT announces. What IPv4 do we use for the Libtorrent.add-peer() call?
+With a one-time key for each connection, how can we offer PEX-like functionality?
+Can we use the DHT exclusively to discover all the seeders in a swarm? Will increase latency (200-400 ms) interfere with (e.g. slow down) the LEDBAT congestion control algorithm?
