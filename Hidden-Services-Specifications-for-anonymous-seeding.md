@@ -6,6 +6,8 @@ _Tor_ hidden services are the leading solution for anonymous webhosting, but uns
 
 ## Hidden services
 
+![hidden_seeding](https://cloud.githubusercontent.com/assets/325224/4441011/d8f6a13a-47cc-11e4-916b-77d76824d0bc.jpg)
+
 No exit nodes anymore
 
 ## Setting up a hidden seeding service
