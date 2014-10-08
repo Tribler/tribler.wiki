@@ -5,13 +5,13 @@ Dispersy uses several types of statistics (defined in dispersy/statistics.py):
 * DispersyStatistics
 * CommunityStatistics
 
-These objects can be used to record statistics for Dispersy or a community. They are stored in memory and reset when Tribler restarts. Statistics are defined in the constructor as variables. For incrementing the value of a record in a dictionary associated with 'key', use Statistics.dict_inc().
+These objects can be used to record statistics for Dispersy or a community. They are stored in memory and reset when Tribler restarts. Statistics are defined in the constructor as variables. For incrementing the value of a record in a dictionary associated with 'key', use `Statistics.dict_inc()`.
 
 ## Persistence
 _Note: currently only available in the bartercast branch of corpaul/Tribler repository!_
-Recently the possibility of persisting statistics was implemented. Statistics can be persisted in a database named statistics.db (usually inside ~./Tribler/sqlite) using Statistics.persist(). A statistic is then stored as a pickled object in the database. You can specify the number of times persist() has to be called before a write is actually performed. This can be useful to keep the number of writes low for statistics that are updated often (but do not necessarily require hard consistency).
+Recently the possibility of persisting statistics was implemented. Statistics can be persisted in a database named statistics.db (usually inside ~./Tribler/sqlite) using `Statistics.persist()`. A statistic is then stored as a pickled object in the database. You can specify the number of times `persist()` has to be called before a write is actually performed. This can be useful to keep the number of writes low for statistics that are updated often (but do not necessarily require hard consistency).
 
-You can reload the object when Tribler starts by editing the corresponding initialization of the statistic variable in the constructor using Statistics.load_statistic(), e.g.:
+You can reload the object when Tribler starts by editing the corresponding initialization of the statistic variable in the constructor using `Statistics.load_statistic()`, e.g.:
 
     class DispersyStatistics(Statistics):
         def __init__(self, dispersy):
@@ -24,4 +24,7 @@ You can reload the object when Tribler starts by editing the corresponding initi
 Make sure to use the call_on_reactor_thread decorator because otherwise Tribler will complain that the database should be called from another thread.
 
 ## Collecting CommunityStatistics
-Each channel has a CommunityStatistics object. A CommunityStatistics object lives as long as the channel is open. If you want to persist these statistics, you can store the objects one by one in the database. Another option is to merge them inside DispersyStatistics when the community closes. This happens in dispersy.detach_community(). 
+Each channel has a CommunityStatistics object. A CommunityStatistics object lives as long as the channel is open. If you want to persist these statistics, you can store the objects one by one in the database. Another option is to merge them inside DispersyStatistics when the community closes. This happens in `dispersy.detach_community()`. 
+
+## Bartercast statistics
+Currently, the CommunityStatistics.bartercast dictionary is persisted in the database. So if you want a quick fix for persisting your statistic, add it to this dictionary :)
