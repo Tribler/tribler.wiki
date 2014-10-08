@@ -127,6 +127,8 @@ the essence of capitalism (rich get richer) by abolishing compound interest rate
 ## Tribler in the Media
 
 ## Technical Tribler Pages
+[Tribler development pointers / starting point for new developers](https://github.com/Tribler/tribler/wiki/Tribler-Development-Pointers)
+
 
 [We use Jenkins for continuous integration, unit tests, installer builders and performance testing](http://jenkins.tribler.org/). You will find a lot of automatic running scripts there for things like correctness, NAT puncture performance and GUI tests.
 
