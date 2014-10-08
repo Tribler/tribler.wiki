@@ -37,15 +37,94 @@ cp libdwarf.so /where/you/want/dwarf/lib/files<br>
 Add /where/you/want/dwarf/lib/files to LD_LIBRARY_PATH<br>
 add dwarf.conf to /etc/ld.so.conf.d/ with /where/you/want/dwarf/lib/files as contents <br>
 
-[Build Dyninst](https://github.com/Tribler/tribler/wiki/Build-Dyninst)<br>
-[Build Systemtap](https://github.com/Tribler/tribler/wiki/Build-systemtap)<br>
-[Building patched python virtual environment](https://github.com/Tribler/tribler/wiki/Building-patched-python-virtual-environment)
+## Build Dyninst
+Configure Dyninst with --with-libdwarf-incdir=/where/you/want/dwarf/include/files and --with-libdwarf-libdir=/where/you/want/dwarf/lib/files --prefix=/where/you/want/dyninst 
+<br>
+make<br>
+make install<br>
 
+## Build Systemtap
+```
+sudo apt-get build-dep systemtap                  (this will install elfutils dev headers etc)<br>
+./configure --with-dyninst=/where/you/put/dyninst --prefix=/where/you/want/systemtap<br>
+```
 
-What we run to execute probes:
+## Building patched python virtual environment
+### Python
+```
+hg clone http://hg.jcea.es/cpython-2011
+cd cpython-2011
+hg checkout dtrace-issue13405_2.7
+sudo apt-get install libncurses-dev
+./configure --with-dtrace  --prefix=$PWD/../inst --enable-shared
+cp Modules/Setup.dist Modules/Setup
+make -j$(grep process /proc/cpuinfo | wc -l)
+make install
+```
+### virtualenv
+```
+virtualenv -p $PWD/inst/bin/python --system-site-packages --clear venv
+. venv/bin/activate
+```
+### libboost
+```
+cd src
+sudo apt-get source libboost-python1.49-dev
+sudo apt-get build-dep libboost-python1.49-dev
+cd boost*
+./bootstrap.sh
+./b2 -j$(grep process /proc/cpuinfo | wc -l) --prefix=$PWD/../../inst install
+```
+### Libtorrent and bindings
+```
+cd src
+sudo apt-get source python-libtorrent
+sudo apt-get build-dep python-libtorrent
+cd libtorrent-rasterbar*
+./configure --with-boost-python --with-boost=$PWD/../../inst/include/boost --with-boost-libdir=$PWD/../../inst/lib --with-boost-system=boost_system --prefix=$PWD/../../inst --enable-python-binding
+make -j$(grep process /proc/cpuinfo | wc -l)
+make install
+cd ../../inst/lib
+ln -s libboost_python.so libboost_python-py27.so.1.49.0
+cd ../..
+export LD_LIBRARY_PATH=$PWD/inst/lib #This may no longer be necessary
+#Test that it actually works:
+python -c "import libtorrent"
+```
+
+### M2Crypto
+```
+cd src
+apt-get source python-m2crypto
+sudo apt-get build-dep python-m2crypto
+cd m2crypto*
+python setup.py build
+python setup.py install
+cd ../..
+#Test that it actually works
+python -c "import M2Crypto"
+```
+### APSW
+```
+cd src
+apt-get source python-apsw
+cd python-apsw*
+python setup.py install --prefix=../../inst/
+cd ../..
+#Test that it actually works
+python -c "import apsw" 
+```
+### Other deps
+```
+easy_install netifaces nose wxpython
+```
+
+## What we run to execute probes:
+```
 ~/systemtap/stap/bin/stap ~/systemtap/probes/logIOWrites.stp -DMAXMAPENTRIES=10000 -DSTP_NO_OVERLOAD -DMAXSTRINGLEN=4096 -DTRYLOCKDELAY=300 -DMAXSKIPPED=10000 -DMAXACTION=1000 -c "env 'LD_LIBRARY_PATH=$LD_LIBRARY_PATH' ./tribler.sh" -o ~/systemtap/probes/output/test_tid_writes.csv
+```
 
-Error messages + solutions:
+## Error messages + solutions:
 
 ```
 ERROR: The effective user ID of staprun must be set to the root user. 
