@@ -1,8 +1,10 @@
 For performance analysis we would like to use Systemtap. Since Systemtap is not trivial to install on newer Debian boxes (it was written for old Fedora distributions), I will try to keep as much of the installation documented here.
 
+## Install script
+You can use [Gumby](https://github.com/tribler/gumby) to install Systemtap + dependencies in an automated fashion. Usually this works pretty well, but the process is not very well tested.
+
 ## Install DTrace
 Edit: looks like DTrace is not needed. Make sure to 'apt-get install systemtap-sdt-dev' though.
-
 
 1. Download the latest source from ftp://crisp.dyndns-server.com/pub/release/website/dtrace
 (on the Ubuntu VM we are using dtrace-20130317) and unpack in %dtracedir%
