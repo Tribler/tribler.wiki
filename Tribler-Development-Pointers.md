@@ -1,3 +1,5 @@
+This page will contain an informal description of implemented Tribler concepts. It can be used as a starting point for new Tribler developers. This page will be extended and improved all the time.
+
 # Statistics
 Dispersy uses several types of statistics (defined in dispersy/statistics.py):
 
