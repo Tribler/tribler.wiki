@@ -1,62 +1,45 @@
 # Hidden Services Specifications for anonymous seeding
-
-Hidden services ensure that people which offer controversial video material are protected online. Their identity remains hidden. 
-
-_Tor_ hidden services are the leading solution for anonymous webhosting, but unsuitable for Youtube-like video streaming. This specification is mostly based on the Tor approach, with enhancements to support HD-quality video streaming. For instance, use of the UDP protocol and relying on a DHT to decentralise central directory servers.
+The design specification described is mostly based on the ideas and excellent work of the people behind the Tor Project. Tor Hidden services are the leading solution for anonymous webhosting, but unsuitable for video streaming - like YouTube, because it is too slow. Tor also depends on a number of `trusted' central directory servers. Our approach uses the UDP protocol and does not rely on central directory servers.
 
 ## Hidden services
-Hidden services are services that receive all inbound connections via an onion routing circuit. They preserve full anonymity because connections are encrypted from end to end, thus there are no exit nodes that may be subject of being eavesdropped.
+Hidden services are services that receive all inbound connections via an onion routing circuit. They preserve full
+anonymity because connections are encrypted from end to end, thus there are no exit nodes that may be subject of
+being eavesdropped. Hidden services ensure that people who offer controversial video material are protected online. Their identity remains hidden.
 
-### Example set-up for a hidden seeding service
-1. Bob sets up a number of anonymous tunnels, and assigns each of the exit nodes to be an introduction point by sending ```ESTABLISH_INTRO``` to them with payload:
-  * Key length
-  * Single-use service key
-  * Hash of the session info
-  * ... and a signature of previous 3 together
-2. Each of the introduction points checks after receiving ```ESTABLISH_INTRO``` for the signature whether the payload is valid. If this check succeeds, an ```INTRO_ESTABLISHED``` cell without payload is sent back to Bob.
-3. Bob modifies a torrent file by adding an anonymous=1 flag to the info-section, and announces this new torrent into the DHT via libtorrent. 
-The descriptor contains: (TODO: rewrite)
-  * Rendezvous service descriptor, which changes from time to time
-  * Version of the descriptor format
-  * Permanent key, to verify the descriptor and signature
-  * Secret id part, to verify the signed descriptor belongs to descriptor-id
-  * Publication time of the service descriptor
-  * Allowed protocol versions for introduction points
-  * Encrypted list of introduction points,consisting of:
-    * Introdunction point hashed identity key
-    * IP address
-    * Onion port
-    * Onion key
-    * Service key
-    * Intro authentication
-    * Signature of all above fields signed with private key of the hidden service
-4. (REWRITE) Upon receiving a service descriptor at HSDir, the timestamp and signature are checked to the enclosed public key. If this check succeeds, the directory server will remember this descriptor for a number of hours after the timestamp. Alice finds the anonymous torrent of Bob via an anonymous tunnel. Alice fetches this torrent.
-5. Alice establishes a rendezvous circuit to a rendezvous point (RP). After building a circuit, an ```ESTABLISH_RENDEZVOUS``` message will be send to the exit node, with a random chosen single-use rendezvous-cookie as payload. 
-6. After receiving the ```ESTABLISH_RENDEZVOUS```, a node is marked as rendezvous point, it will associate the circuit it is connected to the received rendezvous-cookie. It will then reply with a ```RENDEZVOUS_ESTABLISHED``` message back to Alice. 
-7. Alice builds a new circuit to one of the introduction points of Bob, and sends an ```INTRODUCE1``` message over this circuit with payload: (TODO: REWRITE)
-  * Info-hash
-  * Address
-  * Port
-  * Identity id of the rendezvous point
-  * Onion key and length
-  * Rendezvous cookie
-  * First part of Diffie-hellman data g^x. 
-8. If the introduction point recognizes the info-hash received by the ```INTRODUCE1```, the contents of ```INTRODUCE1``` are relayed down by a new message ```INTRODUCE2``` to Bob. 
-9. Bob will reply with an empty ```INTRODUCE_ACK``` message over this circuit. 
-10. Bob builds a new circuit ending at the rendezvous-point of Alice, and sends a ```RENDEZVOUS1``` message along the circuit with payload: 
-  * Rendezvous-cookie
-  * Second part of Diffie-Hellman data g^x. 
-  * Handshake-digest. 
-11. When the rendezvous point receives a ```RENDEZVOUS1``` message and the rendezvouz-cookie is valid, it relays this cell as a ```RENDEZVOUS2``` message with payload: 
-  * Second part of Diffie-Hellman data g^x
-  * Handshake-digest. 
-12. When Alice receives a ```RENDEZVOUS2``` message, the handshake is completed. Alice initiates leeching of data by sending a ??? request over the circuit, which will be received by Bob, which makes Bob the exit node for this connection.
+### Step 1: Setting up Hidden Service
+* Bob sets up a number of anonymous tunnels, and assigns each of the exit nodes to be an introduction point by sending ```ESTABLISH_INTRO``` to them. 
+![ESTABLISH_INTRO]()
+* Each of the introduction points checks after receiving ```ESTABLISH_INTRO``` for the signature whether the payload is valid. If this check succeeds, an ```INTRO_ESTABLISHED``` cell without payload is sent back to Bob. 
+![INTRO_ESTABLISHED]()
+* Bob modifies a torrent file by adding an anonymous=1 flag to the info-section, and announces this new torrent into the DHT via libtorrent. 
 
+### Step 2: Setting up the Rendezvous-Point
+* Alice fetches information about the anonymous=1 torrent from the DHT, and receives the location of the introduction points. 
+* Alice establishes a rendezvous circuit to a rendezvous point (RP). After building a circuit, an ```ESTABLISH_RENDEZVOUS``` message will be send to the exit node, with a random chosen single-use rendezvous-cookie as payload.
+![ESTABLISH_RENDEZVOUS]()
+* After receiving the ```ESTABLISH_RENDEZVOUS```, the node is marked as a rendezvous point, it will associate the circuit it is connected to the received rendezvous-cookie. It will then reply with a ```RENDEZVOUS_ESTABLISHED``` message back to Alice.
+![INTRODUCE1]()
+
+### Step 3: Introduce to Introduction Points
+*  Alice builds a new circuit to one of the introduction points of Bob, and sends an ```INTRODUCE1``` message over this circuit. 
+![ESTABLISH_RENDEZVOUS]()
+* If the introduction point recognizes the info-hash received by the ```INTRODUCE1```, the contents of ```INTRODUCE1``` are relayed down by a new message ```INTRODUCE2``` to Bob. 
+![INTRODUCE2]()
+
+### Step 4: Rendezvous to Rendezvous Point
+* Bob builds a new circuit ending at the rendezvous-point of Alice, and sends a ```RENDEZVOUS1``` message along the circuit. 
+![RENDEZVOUS1]()
+* When the rendezvous point receives a ```RENDEZVOUS1``` message and the rendezvous-cookie is valid, it relays this cell as a ```RENDEZVOUS2``` message. 
+![RENDEZVOUS2]()
+* When Alice receives a ```RENDEZVOUS2``` message, the handshake is completed. Alice initiates the downloading via a libtorrent session that gets its data over the circuit, which will be received by Bob. 
+
+
+This circuit is end-to-end encrypted between Alice and Bob, making it impossible for outstanders to see what data is transferred over the circuit.
 
 ## Relay cell types
 To set up a hidden seeding service, tunnels from different entities have to be created in parallel with each other. The following table explains which messages are transferred for setting up a connection between a seeder and leecher.  
 
-|                        	| Step # 	| Hidden seeder | Hidden leecher  | DHT	| Introduction point(s)   	| Rendezvous Point   	| Rendezvous-cookie        	|
+|                        	| Step # 	| Seeder | Leecher  | DHT	| Introduction point(s)   	| Rendezvous Point   	| Rendezvous-cookie        	|
 |------------------------	|--------	|---------------------	|--------	|-------	|------	|------	|-------------	|
 |        ESTABLISH_INTRO 	| 1      	| FROM                	|        	|       	| TO   	|      	|             	|
 |      INTRO_ESTABLISHED 	| 1      	| TO                  	|        	|       	| FROM 	|      	|             	|
@@ -66,14 +49,10 @@ To set up a hidden seeding service, tunnels from different entities have to be c
 | RENDEZVOUS_ESTABLISHED 	| 2      	|                     	| TO     	|       	|      	| FROM 	| associated  	|
 |             INTRODUCE1 	| 3      	|                     	| FROM   	|       	| TO   	|      	| transferred 	|
 |             INTRODUCE2 	| 3      	| TO                  	|        	|       	| FROM  |      	| transferred 	|
-|          INTRODUCE_ACK 	| 3      	|                     	| TO     	|       	| FROM 	|      	|             	|
 |            RENDEZVOUS1 	| 4     	| FROM                	|        	|       	|      	| TO   	| checked     	|
 |            RENDEZVOUS2 	| 4     	|                     	| TO     	|       	|      	| FROM 	|             	|
 
 ![hidden_seeding](https://cloud.githubusercontent.com/assets/325224/4441011/d8f6a13a-47cc-11e4-916b-77d76824d0bc.jpg)
-
-
-## Correlation attacks
 
 ## Detailed technical design issues
 
