@@ -11,8 +11,8 @@ To set up a hidden seeding service, tunnels from different entities have to be c
 ![Hiddenservice](https://raw.githubusercontent.com/rjruigrok/uploads/master/tribler-cells/hiddenservice.png)
 
 The following table explains which messages are transferred for setting up a connection between a seeder and leecher.  
-
-|                        	| Step # 	| Seeder | Leecher  | DHT	| Introduction point(s)   	| Rendezvous Point   	| Rendezvous-cookie        	|
+<!---
+|                        	| Step # 	| Seeder | Leecher  | DHT	| Introduction point(s)   	| Rendezvous Point   	| Rendezvous cookie        	|
 |------------------------	|--------	|---------------------	|--------	|-------	|------	|------	|-------------	|
 |        ESTABLISH_INTRO 	| 1      	| FROM                	|        	|       	| TO   	|      	|             	|
 |      INTRO_ESTABLISHED 	| 1      	| TO                  	|        	|       	| FROM 	|      	|             	|
@@ -24,8 +24,8 @@ The following table explains which messages are transferred for setting up a con
 |             INTRODUCE2 	| 3      	| TO                  	|        	|       	| FROM  |      	| transferred 	|
 |            RENDEZVOUS1 	| 4     	| FROM                	|        	|       	|      	| TO   	| checked     	|
 |            RENDEZVOUS2 	| 4     	|                     	| TO     	|       	|      	| FROM 	|             	|
-
-
+-->
+![tablecells](https://raw.githubusercontent.com/rjruigrok/uploads/master/tribler-cells/table.png)
 
 ### Step 1: Setting up Hidden Service
 * Bob sets up a number of anonymous tunnels, and assigns each of the exit nodes to be an introduction point by sending ```ESTABLISH_INTRO``` to them. 
