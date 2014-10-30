@@ -1,4 +1,12 @@
 This page will contain an informal description of implemented Tribler concepts. It can be used as a starting point for new Tribler developers. This page will be extended and improved all the time.
+# Communities
+
+## Generating a master member key
+Every community has a unique master member key (i.e. it's community ID). You can generate it by running createkey.py in the tool folder of the dispersy repository (note: set PYTHONPATH to %WORKSPACE%/tribler/Tribler):
+
+    ./tool/createkey.py high
+
+Createkey can create keys of various strength, run ```./tool/createkey.py -h``` to see all.
 
 # Statistics
 Dispersy uses several types of statistics (defined in dispersy/statistics.py):
