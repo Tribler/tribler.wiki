@@ -72,9 +72,12 @@ An introduction point is able to abuse various vulnerabilities, most of them sho
 * **Spoofing circuits** - A first hop in the circuit can pretend extending a circuit, by generating random keys that point to himself or other forged nodes. The initiator can't detect such an attack, but all data can be eavesdropped as all forged hops can share the secrets with each other. 
 
 
+### Implementation: first operational code
 
+Can be found here: https://github.com/egbertbouman/tribler/tree/hidden_services
 
 ### ?
 Leading libraries such Libtorrent support streaming and DHT announces. What IPv4 do we use for the Libtorrent.add-peer() call?
 With a one-time key for each connection, how can we offer PEX-like functionality?
 Can we use the DHT exclusively to discover all the seeders in a swarm? Will increase latency (200-400 ms) interfere with (e.g. slow down) the LEDBAT congestion control algorithm?
+
