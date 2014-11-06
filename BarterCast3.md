@@ -9,6 +9,7 @@ Year of completion: 2013
 Github:  https://github.com/Tribler/tribler/issues/5
 
 Thesis:  http://repository.tudelft.nl/view/ir/uuid%3Ad2a72d3f-d28b-4d9d-998a-b030c2f28aed/
+
 PDF:     http://repository.tudelft.nl/assets/uuid:d2a72d3f-d28b-4d9d-998a-b030c2f28aed/thesis.pdf
 
 Abstract
