@@ -44,7 +44,7 @@ The following table explains which messages are transferred for setting up a con
 ### Step 3: Introduce to Introduction Points
 *  Alice builds a new circuit to one of the introduction points of Bob, and sends an ```INTRODUCE1``` message over this circuit. 
 ![INTRODUCE1](https://raw.githubusercontent.com/rjruigrok/uploads/master/tribler-cells/5.png)
-* If the introduction point recognizes the info-hash received by the ```INTRODUCE1```, the contents of ```INTRODUCE1``` are relayed down by a new message ```INTRODUCE2``` to Bob. 
+* If the introduction point recognizes the servicekey received by the ```INTRODUCE1```, the contents of ```INTRODUCE1``` are relayed down by a new message ```INTRODUCE2``` to Bob. 
 ![INTRODUCE2](https://raw.githubusercontent.com/rjruigrok/uploads/master/tribler-cells/6.png)
 
 ### Step 4: Rendezvous to Rendezvous Point
