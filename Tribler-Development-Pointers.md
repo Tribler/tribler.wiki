@@ -1,10 +1,10 @@
 This page will contain an informal description of implemented Tribler concepts. It can be used as a starting point for new Tribler developers. This page will be extended and improved all the time.
 
-*[Communities](#communities) 
-*[Statistics]
+* [Communities](#communities) 
+* [Statistics](#statistics)
 
 
-# <a name="communities">Communities</a>
+# Communities<a name="communities"></a>
 A Tribler community is similar to a network overlay: users can generate/join/leave a community and exchange messages over it. For each community, the type of messages that can be sent over it can be defined. Tribler offers several predefined communities and allows developers to define/build their own communities. Note that some of these may be under construction, deprecated or broken.
 
 ## Available Communities
@@ -39,7 +39,7 @@ Every community has a unique master member key (i.e. it's community ID). You can
 
 Createkey can create keys of various strength, run ```./tool/createkey.py -h``` to see all.
 
-# Statistics
+# Statistics<a name="statistics"></a>
 Dispersy uses several types of statistics (defined in dispersy/statistics.py):
 
 * MessageStatistics
