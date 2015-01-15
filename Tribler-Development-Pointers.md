@@ -1,6 +1,10 @@
 This page will contain an informal description of implemented Tribler concepts. It can be used as a starting point for new Tribler developers. This page will be extended and improved all the time.
 
-# Communities
+*[Communities](#communities) 
+*[Statistics]
+
+
+# <a name="communities">Communities</a>
 A Tribler community is similar to a network overlay: users can generate/join/leave a community and exchange messages over it. For each community, the type of messages that can be sent over it can be defined. Tribler offers several predefined communities and allows developers to define/build their own communities. Note that some of these may be under construction, deprecated or broken.
 
 ## Available Communities
