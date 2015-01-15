@@ -1,5 +1,21 @@
 This page will contain an informal description of implemented Tribler concepts. It can be used as a starting point for new Tribler developers. This page will be extended and improved all the time.
+
 # Communities
+A Tribler community is similar to a network overlay: users can generate/join/leave a community and exchange messages over it. For each community, the type of messages that can be sent over it can be defined. Tribler offers several predefined communities and allows developers to define/build their own communities. Note that some of these may be under construction, deprecated or broken.
+
+## Available Communities
+**AllChannel**: Auto-joined by all Tribler users. Used to spread (partial) torrent files to users so that search can indeed be decentralized. Note that these partial torrent files do not contain all file and tracker information.
+**Bartercast3**: Deprecated.
+**Bartercast4**: Auto-joined by all Tribler users. Used to retrieve interaction statistics.
+**Channel**: TODO
+**Demers**: Used within the Demers experiment only.
+**Metadata**: TODO
+**Privatesearch**: TODO
+**Privatesemantic**: TODO
+**Privatesocial**: TODO
+**Search**: TODO
+**Template**: Template community files.
+**Tunnel**: Auto-joined by all Tribler users. Used to send and retrieve files anonymously using a Tor-like protocol (see XX). 
 
 ## Generating a master member key
 Every community has a unique master member key (i.e. it's community ID). You can generate it by running createkey.py in the tool folder of the dispersy repository (note: set PYTHONPATH to %WORKSPACE%/tribler/Tribler):
