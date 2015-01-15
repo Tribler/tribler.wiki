@@ -5,6 +5,7 @@ A Tribler community is similar to a network overlay: users can generate/join/lea
 
 ## Available Communities
 **AllChannel**: Auto-joined by all Tribler users. Used to spread (partial) torrent files to users so that search can indeed be decentralized. Note that these partial torrent files do not contain all file and tracker information.
+
 **Bartercast3**: Deprecated.
 **Bartercast4**: Auto-joined by all Tribler users. Used to retrieve interaction statistics.
 **Channel**: TODO
