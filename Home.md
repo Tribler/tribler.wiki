@@ -27,24 +27,8 @@ Second is focused on encryption part, called [Anonymous Internet: Anonymizing pe
 #### Robust Reputations
 [Tribler includes a deployed reputation system which we have been enhancing over the years (.pdf 8 pages)](http://www.asci.tudelft.nl/media/proceedings_asci_conference_2010/asci2010_submission_14.pdf). Improving download speed through providing a reward for seeding has been a key quest of the Tribler team since work began in 2005. Our [original BarterCast protocol](http://www.pds.ewi.tudelft.nl/~epema/Papers/2009/HotP2P2009.pdf) was deployed in 2007, it uses a maxflow-based reputation mechanism. It provides peers with a (partial) view of the network in terms of the data transfers that have occurred between peers. The [DropEdge enhancement was proposed to BarterCast by Harvard and Berkeley scientists (.pdf 35 pages)](http://www.eecs.harvard.edu/~seuken/publications/AccountingMechanisms_Seuken10.pdf) which makes the mechanism harder to attack. They also present in this in-depth work a general model of _distributed work systems_, security proofs and simulations. We have studied [reducing the storage cost of our reputation system](http://www.pds.ewi.tudelft.nl/fileadmin/pds/homepages/chiluka/networking2012.pdf). Key BarterCast reputations deployment evaluation: [A Network Science Perspective of a Distributed Reputation Mechanism (.pdf 9 pages)](http://www.pds.twi.tudelft.nl/~pouwelse/A_network_science_perspective_of_a_distributed_reputation_mechanism.pdf), from 2013.
 
-#### Light-weight video streaming engine
-We designed a new way of doing Internet streaming, without servers.
-This work is now an official [upcoming IETF Internet Standard around streaming](http://datatracker.ietf.org/doc/draft-ietf-ppsp-peer-protocol/).
-Currently operational on PCs, tablets and smartphones.
-Our P2P streaming engine supports both pre-recorded (on-demand) and live audio/video content.
-It has been designed to provide short time-till-playback for the end user, and to prevent disruption of the streams by malicious peers. It can use different mechanisms to optimize peer uploading, prevent freeriding, and work with different peer discovery schemes (trackers or DHT). 
-It supports multiple methods for content integrity protection and chunk addressing. 
-Libswift, is our LGPL reference implementation of this upcoming Internet Standard.
-It uses an intricate and [highly efficient data structure called Binmaps (.pdf 11 pages)](http://www.pds.ewi.tudelft.nl/fileadmin/pds/reports/2011/PDS-2011-005.pdf‎) we devised specifically for this application. We evaluated Libswift extensively to establish the overall 
-[performance and specifically the power consumption on mobile devices (.pdf 12 pages)](http://www.pds.ewi.tudelft.nl/fileadmin/pds/papers/PerformanceAnalysisOfLibswift.pdf) when streaming.
-Furthermore, we implemented extensions to seed over [1 TeraByte of content and a mechanism to reward good seeders with priority (.pdf 54 pages)]
-(http://repository.tudelft.nl/assets/uuid:d2a72d3f-d28b-4d9d-998a-b030c2f28aed/thesis.pdf).
-The university of KTH in Sweden has also conducted [experiments with Libswift (.pdf 86 pages)]
-(http://kth.diva-portal.org/smash/get/diva2:568118/FULLTEXT01.pdf).
-Reference code [location1](http://svn.tribler.org/libswift/branches/devel/) and [location2](https://github.com/Tribler/libswift).
-
 #### overlay protocol for synchronization
-Every Tribler client runs a full SQL database engine. Several times per second each Tribler peer sends and receives updates for this database. Our protocol for distributed database synchronization is called Dispersy. 
+Peer discovery and content discovery (keyword search) are essential building blocks of a peer-to-peer system. Tribler preserves what it discovered in the past. Every Tribler client runs a full SQL database engine. Several times per second each Tribler peer sends and receives updates for this database. Our protocol for distributed database synchronization is called Dispersy. 
 See a simple messaging client written with just a few lines of code as [a simple tutorial example](https://github.com/jarradh/DispersyExample); [outdated broken tutorial](https://github.com/Tribler/dispersy/blob/devel/doc/tutorial-part1.org).
 
 [Dispersy is a fully decentralized system for synchronization (.pdf)]  (http://www.pds.ewi.tudelft.nl/fileadmin/pds/reports/2013/PDS-2013-002.pdf), capable of running in challenged network environments. Key features of Dispersy are stateless synchronization using Bloomfilters, decentralized NAT traversal, and data bundle selection algorithms that allow the system to scale over 100,000 bundles in the presence of high churn and high-load scenario's. The versatility and good performance of Dispersy is shown in the referenced report by comparing it to Cassandra using the Yahoo! Cloud Serving Benchmark (YCSB).
