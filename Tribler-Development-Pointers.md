@@ -53,7 +53,7 @@ These objects can be used to record statistics for Dispersy or a community. They
 The BarterCommunity allows peers to gather interaction statistics from other peers in the network.
 
 ### Usage
-BarterStatistics are loaded in `Tribler.community.bartercast4.statistics._barter_statistics`. This variable can imported and used in other files in Tribler. Use _barter_statistics.dict_inc_bartercast(type, peer, value) to increment statistics.
+BarterStatistics are loaded in `Tribler.community.bartercast4.statistics._barter_statistics`. _barter_statistics can be imported and used in other files in Tribler. Use _barter_statistics.dict_inc_bartercast(type, peer, value) to increment statistics.
 
 ### Database
 Bartercast statistics are stored as (_peer, type, value, date_) quadruples in a separate database statistics.db in the sqlite Dispersy output directory. Note that _peer_ is the communicating peer. Together with the %PEER_ID% of the local peer, these quadruples describe an interaction between two peers.
@@ -82,3 +82,12 @@ The following types of statistics currently exist:
  * Recorded in `Tribler.community.tunnel.tunnel_community.TunnelCommunity.increase_bytes_received`
 
 These can all be accessed using e.g., `BartercastStatisticTypes.TORRENTS_RECEIVED`. If you want the name of the type from the integer, use `BartercastStatisticTypes.reverse_mapping[type]`.
+
+### Sharing statistics
+Members of the BarterCommunity can request statistics from each other, using the stats-request message. For example usage, see `Tribler.community.bartercast4.community.BarterCommunityCrawler`.
+The stats-response messages returns the top_n (= top n-n/2 + n/2 randomly selected interactions to prevent 'starvation') of the requested bartercast statistic. 
+
+### Crawling statistics
+`Tribler.community.bartercast4.community.BarterCommunityCrawler` implements a crawler for the BarterCommunity. This crawler attaches stats-request messages to every introduction_response, so it requests the top n statistics (for all types) from every peer it gets introduced for. For _x_ BartercastStatisticTypes, _x_ stats-request messages are being sent.
+
+Upon receival of the stats-response message, the interactions are stored in the interaction_log database table.
