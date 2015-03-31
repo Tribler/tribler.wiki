@@ -2,8 +2,6 @@ This page will contain an informal description of implemented Tribler concepts. 
 
 * [Communities](#communities) 
 * [Statistics](#statistics)
-* [BarterStatistics](#barterstatistics)
-
 
 # Communities<a name="communities"></a>
 A Tribler community is similar to a network overlay: users can generate/join/leave a community and exchange messages over it. For each community, the type of messages that can be sent over it can be defined. Tribler offers several predefined communities and allows developers to define/build their own communities. Note that some of these may be under construction, deprecated or broken.
@@ -47,6 +45,7 @@ Dispersy uses several types of statistics (defined in dispersy/statistics.py):
 * DispersyStatistics
 * CommunityStatistics
 * RuntimeStatistics
+* [BarterStatistics](#barterstatistics)
 
 These objects can be used to record statistics for Dispersy or a community. They are stored in memory and reset when Tribler restarts. Statistics are defined in the constructor as variables. For incrementing the value of a record in a dictionary associated with 'key', use `Statistics.dict_inc()`.
 
