@@ -94,9 +94,8 @@ Upon receival of the stats-response message, the interactions are stored in the 
 The crawler is also implemented as a twistd plugin that can be executed from the command line:
 
 ```
+STATEDIR=/tmp/outputdir/
 mkdir -p $STATEDIR/sqlite/
 cd tribler/twisted
 twistd --logfile=$STATEDIR/crawler.log --pidfile=$STATEDIR/crawler.pid --nodaemon bartercast_crawler --statedir=$STATEDIR 
 ```
-
-(use $STATEDIR to define the output directory)
