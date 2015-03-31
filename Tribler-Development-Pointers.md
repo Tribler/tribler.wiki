@@ -53,7 +53,7 @@ These objects can be used to record statistics for Dispersy or a community. They
 The BarterCommunity allows peers to gather interaction statistics from other peers in the network.
 
 ### Usage
-BarterStatistics are loaded in `Tribler.community.bartercast4.statistics._barter_statistics`. This variable can imported and used in other files in Tribler.
+BarterStatistics are loaded in `Tribler.community.bartercast4.statistics._barter_statistics`. This variable can imported and used in other files in Tribler. Use _barter_statistics.dict_inc_bartercast(type, peer, value) to increment statistics.
 
 ### Database
 Bartercast statistics are stored as (_peer, type, value, date_) quadruples in a separate database statistics.db in the sqlite Dispersy output directory. Note that _peer_ is the communicating peer. Together with the %PEER_ID% of the local peer, these quadruples describe an interaction between two peers.
@@ -65,6 +65,7 @@ The database is loaded upon initialization of the BarterCommunity and persisted 
 BartercastStatisticTypes enumerate all existing bartercast statistic types. 
 The following types of statistics currently exist:
 * TORRENTS_RECEIVED
+** Recorded in `Tribler.community.channel.community.ChannelCommunity._disp_on_torrent`
 * TUNNELS_CREATED
 * TUNNELS_BYTES_SENT
 * TUNNELS_RELAY_BYTES_SENT
@@ -72,4 +73,4 @@ The following types of statistics currently exist:
 * TUNNELS_BYTES_RECEIVED
 * TUNNELS_RELAY_BYTES_RECEIVED
 * TUNNELS_EXIST_BYTES_RECEIVED
-
+These can all be accessed using e.g., `Tribler.community.bartercast4.community.BartercastStatisticTypes.TORRENTS_RECEIVED`. If you want the name of the type from the integer, use `Tribler.community.bartercast4.community.BartercastStatisticTypes.reverse_mapping[type]`.
