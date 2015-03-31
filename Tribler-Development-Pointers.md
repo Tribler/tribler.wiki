@@ -62,7 +62,7 @@ Bartercast statistics are stored as (_peer, type, value, date_) quadruples in a 
 The database is loaded upon initialization of the BarterCommunity and persisted when the community is unloaded using `BarterCommunity.persist()`. In addition, the bartercast statistics are persisted every `Tribler.community.bartercast4.community.BARTERCAST_PERSIST_INTERVAL` seconds (default = 120).
 
 ### Statistic Types
-BartercastStatisticTypes enumerate all existing bartercast statistic types. 
+`Tribler.community.bartercast4.community.BartercastStatisticTypes` enumerate all existing bartercast statistic types. 
 The following types of statistics currently exist:
 * TORRENTS_RECEIVED
  * Recorded in `Tribler.community.channel.community.ChannelCommunity._disp_on_torrent`
@@ -81,4 +81,4 @@ The following types of statistics currently exist:
 * TUNNELS_EXIST_BYTES_RECEIVED
  * Recorded in `Tribler.community.tunnel.tunnel_community.TunnelCommunity.increase_bytes_received`
 
-These can all be accessed using e.g., `Tribler.community.bartercast4.community.BartercastStatisticTypes.TORRENTS_RECEIVED`. If you want the name of the type from the integer, use `Tribler.community.bartercast4.community.BartercastStatisticTypes.reverse_mapping[type]`.
+These can all be accessed using e.g., `BartercastStatisticTypes.TORRENTS_RECEIVED`. If you want the name of the type from the integer, use `BartercastStatisticTypes.reverse_mapping[type]`.
