@@ -89,5 +89,14 @@ The stats-response messages returns the top_n (= top n-n/2 + n/2 randomly select
 
 ### Crawling statistics
 `Tribler.community.bartercast4.community.BarterCommunityCrawler` implements a crawler for the BarterCommunity. This crawler attaches stats-request messages to every introduction_response, so it requests the top n statistics (for all types) from every peer it gets introduced for. For _x_ BartercastStatisticTypes, _x_ stats-request messages are being sent.
-
 Upon receival of the stats-response message, the interactions are stored in the interaction_log database table.
+
+The crawler is also implemented as a twistd plugin that can be executed from the command line:
+
+```
+mkdir -p $STATEDIR/sqlite/
+cd tribler/twisted
+twistd --logfile=$STATEDIR/crawler.log --pidfile=$STATEDIR/crawler.pid --nodaemon bartercast_crawler --statedir=$STATEDIR 
+```
+
+(use $STATEDIR to define the output directory)
