@@ -65,7 +65,7 @@ The database is loaded upon initialization of the BarterCommunity and persisted 
 BartercastStatisticTypes enumerate all existing bartercast statistic types. 
 The following types of statistics currently exist:
 * TORRENTS_RECEIVED
-** Recorded in `Tribler.community.channel.community.ChannelCommunity._disp_on_torrent`
+* * Recorded in `Tribler.community.channel.community.ChannelCommunity._disp_on_torrent`
 * TUNNELS_CREATED
 * TUNNELS_BYTES_SENT
 * TUNNELS_RELAY_BYTES_SENT
