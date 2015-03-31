@@ -80,4 +80,5 @@ The following types of statistics currently exist:
  * Recorded in `Tribler.community.tunnel.tunnel_community.TunnelCommunity.increase_bytes_received`
 * TUNNELS_EXIST_BYTES_RECEIVED
  * Recorded in `Tribler.community.tunnel.tunnel_community.TunnelCommunity.increase_bytes_received`
+
 These can all be accessed using e.g., `Tribler.community.bartercast4.community.BartercastStatisticTypes.TORRENTS_RECEIVED`. If you want the name of the type from the integer, use `Tribler.community.bartercast4.community.BartercastStatisticTypes.reverse_mapping[type]`.
