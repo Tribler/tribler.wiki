@@ -2,6 +2,7 @@ This page will contain an informal description of implemented Tribler concepts. 
 
 * [Communities](#communities) 
 * [Statistics](#statistics)
+* [BarterStatistics](#barterstatistics)
 
 
 # Communities<a name="communities"></a>
@@ -49,7 +50,7 @@ Dispersy uses several types of statistics (defined in dispersy/statistics.py):
 
 These objects can be used to record statistics for Dispersy or a community. They are stored in memory and reset when Tribler restarts. Statistics are defined in the constructor as variables. For incrementing the value of a record in a dictionary associated with 'key', use `Statistics.dict_inc()`.
 
-## BarterStatistics (Bartercast4)
+## BarterStatistics<a name="barterstatistics"></a>(Bartercast4)
 The BarterCommunity allows peers to gather interaction statistics from other peers in the network.
 
 ### Usage
