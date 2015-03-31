@@ -19,17 +19,11 @@ A Tribler community is similar to a network overlay: users can generate/join/lea
 
 **Metadata**: TODO
 
-**Privatesearch**: TODO
-
-**Privatesemantic**: TODO
-
-**Privatesocial**: TODO
-
 **Search**: TODO
 
 **Template**: Template community files.
 
-**Tunnel**: Auto-joined by all Tribler users. Used to send and retrieve files anonymously using a Tor-like protocol (see XX). 
+**Tunnel**: Auto-joined by all Tribler users. Used to send and retrieve files anonymously using a Tor-like protocol (see [Hidden Services Specifications](https://github.com/Tribler/tribler/wiki/Hidden-Services-Specifications-for-anonymous-seeding)). 
 
 ## Generating a master member key
 Every community has a unique master member key (i.e. it's community ID). You can generate it by running createkey.py in the tool folder of the dispersy repository (note: set PYTHONPATH to %WORKSPACE%/tribler/Tribler):
