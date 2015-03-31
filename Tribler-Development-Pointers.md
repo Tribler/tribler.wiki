@@ -65,12 +65,19 @@ The database is loaded upon initialization of the BarterCommunity and persisted 
 BartercastStatisticTypes enumerate all existing bartercast statistic types. 
 The following types of statistics currently exist:
 * TORRENTS_RECEIVED
-* * Recorded in `Tribler.community.channel.community.ChannelCommunity._disp_on_torrent`
+ * Recorded in `Tribler.community.channel.community.ChannelCommunity._disp_on_torrent`
 * TUNNELS_CREATED
+ * Recorded in `Tribler.community.tunnel.tunnel_community.TunnelCommunity.create_circuit`
 * TUNNELS_BYTES_SENT
+ * Recorded in `Tribler.community.tunnel.tunnel_community.TunnelCommunity.increase_bytes_sent`
 * TUNNELS_RELAY_BYTES_SENT
+ * Recorded in `Tribler.community.tunnel.tunnel_community.TunnelCommunity.increase_bytes_sent`
 * TUNNELS_EXIST_BYTES_SENT
+ * Recorded in `Tribler.community.tunnel.tunnel_community.TunnelCommunity.increase_bytes_sent`
 * TUNNELS_BYTES_RECEIVED
+ * Recorded in `Tribler.community.tunnel.tunnel_community.TunnelCommunity.increase_bytes_received`
 * TUNNELS_RELAY_BYTES_RECEIVED
+ * Recorded in `Tribler.community.tunnel.tunnel_community.TunnelCommunity.increase_bytes_received`
 * TUNNELS_EXIST_BYTES_RECEIVED
+ * Recorded in `Tribler.community.tunnel.tunnel_community.TunnelCommunity.increase_bytes_received`
 These can all be accessed using e.g., `Tribler.community.bartercast4.community.BartercastStatisticTypes.TORRENTS_RECEIVED`. If you want the name of the type from the integer, use `Tribler.community.bartercast4.community.BartercastStatisticTypes.reverse_mapping[type]`.
