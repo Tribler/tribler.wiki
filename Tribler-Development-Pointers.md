@@ -45,27 +45,31 @@ Dispersy uses several types of statistics (defined in dispersy/statistics.py):
 * MessageStatistics
 * DispersyStatistics
 * CommunityStatistics
+* RuntimeStatistics
 
 These objects can be used to record statistics for Dispersy or a community. They are stored in memory and reset when Tribler restarts. Statistics are defined in the constructor as variables. For incrementing the value of a record in a dictionary associated with 'key', use `Statistics.dict_inc()`.
 
-## Persistence
-_Note: currently only available in the bartercast branch of corpaul/Tribler repository!_
-Recently the possibility of persisting statistics was implemented. Statistics can be persisted in a database named statistics.db (usually inside ~./Tribler/sqlite) using `Statistics.persist()`. A statistic is then stored as a pickled object in the database. You can specify the number of times `persist()` has to be called before a write is actually performed. This can be useful to keep the number of writes low for statistics that are updated often (but do not necessarily require hard consistency).
+## BarterStatistics (Bartercast4)
+The BarterCommunity allows peers to gather interaction statistics from other peers in the network.
 
-You can reload the object when Tribler starts by editing the corresponding initialization of the statistic variable in the constructor using `Statistics.load_statistic()`, e.g.:
+### Usage
+BarterStatistics are loaded in `Tribler.community.bartercast4.statistics._barter_statistics`. This variable can imported and used in other files in Tribler.
 
-    class DispersyStatistics(Statistics):
-        def __init__(self, dispersy):
-            self.load_bartercast()
+### Database
+Bartercast statistics are stored as (_peer, type, value, date_) quadruples in a separate database statistics.db in the sqlite Dispersy output directory. Note that _peer_ is the communicating peer. Together with the %PEER_ID% of the local peer, these quadruples describe an interaction between two peers.
 
-        @call_on_reactor_thread
-        def load_bartercast(self):
-            self.bartercast = self.load_statistic(self._dispersy, u"bartercast")
+### Persistence
+The database is loaded upon initialization of the BarterCommunity and persisted when the community is unloaded using `BarterCommunity.persist()`. In addition, the bartercast statistics are persisted every `Tribler.community.bartercast4.community.BARTERCAST_PERSIST_INTERVAL` seconds (default = 120).
 
-Make sure to use the call_on_reactor_thread decorator because otherwise Tribler will complain that the database should be called from another thread.
+### Statistic Types
+BartercastStatisticTypes enumerate all existing bartercast statistic types. 
+The following types of statistics currently exist:
+* TORRENTS_RECEIVED
+* TUNNELS_CREATED
+* TUNNELS_BYTES_SENT
+* TUNNELS_RELAY_BYTES_SENT
+* TUNNELS_EXIST_BYTES_SENT
+* TUNNELS_BYTES_RECEIVED
+* TUNNELS_RELAY_BYTES_RECEIVED
+* TUNNELS_EXIST_BYTES_RECEIVED
 
-## Collecting CommunityStatistics
-Each channel has a CommunityStatistics object. A CommunityStatistics object lives as long as the channel is open. If you want to persist these statistics, you can store the objects one by one in the database. Another option is to merge them inside DispersyStatistics when the community closes. This happens in `dispersy.detach_community()`. 
-
-## Bartercast statistics
-Currently, the CommunityStatistics.bartercast dictionary is persisted in the database. So if you want a quick fix for persisting your statistic, add it to this dictionary :)
