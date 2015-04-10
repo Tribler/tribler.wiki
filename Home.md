@@ -6,7 +6,7 @@ For the past 9 years we have been building a very robust Peer-to-Peer system. To
 
 We are now aiming to make privacy, strong cryptography and authentication the Internet norm.
 
-## Technical documentation pointers and reading list
+## Main documentation pointers
 
 [Overview of Tribler (.html 5 pages)](http://sigmm.org/records/records1201/featured03.html). Tribler is the first client which continuously tries to improve upon the basic BitTorrent implementation by addressing some of the flaws. It implements, amongst others, remote search, streaming, channels and reputation-management. All these features are implemented in a completely distributed manner, not relying on any centralized component. Still, Tribler manages to remain fully backwards compatible with BitTorrent. [The 2006 overview of Tribler (.pdf 6 pages)](http://iptps06.cs.ucsb.edu/papers/Pouw-Tribler06.pdf) featuring taste groups, friends, friends-of-friends and faster downloads by donating bandwidth to friends ([protocol spec](http://svn.tribler.org/bt2-design/coop-download/trunk/note.tex) of friend boosting). Note that [the Tribler protocol specification (.pdf 47 pages)](http://svn.tribler.org/bt2-design/proto-spec-unified/trunk/proto-spec-current.pdf) is now mostly outdated, as we switched to our new synchronization protocol called Dispersy (see below).
 
