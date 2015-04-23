@@ -88,6 +88,7 @@ Upon receival of the stats-response message, the interactions are stored in the 
 The crawler is also implemented as a twistd plugin that can be executed from the command line:
 
 ```
+PYTHONPATH=~/%workspace%/tribler/
 STATEDIR=/tmp/outputdir/
 mkdir -p $STATEDIR/sqlite/
 cd tribler/twisted
