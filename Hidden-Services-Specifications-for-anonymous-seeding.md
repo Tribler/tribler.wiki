@@ -1,83 +1,63 @@
 # Hidden Seeding Services Specifications
 The design specification described is mostly based on the ideas and excellent work of the people behind the Tor Project. Tor Hidden services are the leading solution for anonymous webhosting, but unsuitable for video streaming - like YouTube, because it is too slow. Tor also depends on a number of `trusted' central directory servers. Our approach uses the UDP protocol and does not rely on central directory servers.
 
-## Hidden services
-Hidden services are services that receive all inbound connections via an onion routing circuit. They preserve full
-anonymity because connections are encrypted from end to end, thus there are no exit nodes that may be subject of
-being eavesdropped. Hidden services ensure that people who offer controversial video material are protected online. Their identity remains hidden.
+## Circumventing central directory servers
+In the original Tor design, central directory servers called HSDirs are used for retrieving information about a hidden service, like the service-key and public keys of the introduction points. In a peer-to-peer environment such a central server does not exist, the protocol works in a fully decentralized network of BitTorrent peers. Our solution for retrieving the essential information to connect to a hidden seeding service is by adding an extra message in the protocol: `key-request`. When an anonymous torrent got announced in the DHT, the introduction point should be asked for e.g. the public key of the session of the seeder by means of a `key-request` message. Both the seeder and downloader use circuits for this key requesting mechanism, but with the current implementation the introduction point on itself knows which info hash is shared and what the rendezvous point will be. This is a known weakness in the protocol, but is to be solved later on in future work, when opportunistic encryption in a web of trust is reality. 
 
-## Relay cell types
-To set up a hidden seeding service, tunnels from different entities have to be created in parallel with each other. 
-![Hiddenservice](https://raw.githubusercontent.com/rjruigrok/uploads/master/tribler-cells/hiddenservice.png)
+## Circuit setup
+The introduction points and rendezvous point for downloading over hidden seeding services should always be connectible, to allow a downloader to build a circuit and connect to the introduction point of the seeder, and to allow the seeder to build a circuit to the rendezvous-point of the downloader. 
+The current approach in the tunnel community is to require every exit-node in the network to be connectible. In this case, there is no doubt about the connectability of the introduction point, as the introduction point itself is in fact an exit-node of a circuit initiated by the seeder. This also solves the connectability problem for the rendezvous point, as the rendezvous point is in fact an exit-node of a circuit initiated by the downloader. Solving the connectability problem for the introduction and rendezvous points is not essentially the same: the introduction point always needs to be connectible for strangers, but an unconnectable rendezvous point can be punctured by letting the hop that needs to connect to the rendezvous point propagate its identity back to the seeder, via the circuit to the introduction point relayed to the downloader, than propagated to the rendezvous-point which on its turn sends a dispersy puncture to the last hop. This will only work for the rendezvous point because there is already an existing circuit around. For the introduction point it will always be necessary to be connectible for the outside world. 
 
-The following table explains which messages are transferred for setting up a connection between a seeder and leecher.  
-<!---
-|                        	| Step # 	| Seeder | Leecher  | DHT	| Introduction point(s)   	| Rendezvous Point   	| Rendezvous cookie        	|
-|------------------------	|--------	|---------------------	|--------	|-------	|------	|------	|-------------	|
-|        ESTABLISH_INTRO 	| 1      	| FROM                	|        	|       	| TO   	|      	|             	|
-|      INTRO_ESTABLISHED 	| 1      	| TO                  	|        	|       	| FROM 	|      	|             	|
-|  DHT_ANNOUNCE 	| 1      	| FROM                	|        	| TO    	|      	|      	|             	|
-|              DHT_FETCH 	| 1      	|                     	| FETCH  	| FROM  	|      	|      	|             	|
-|   ESTABLISH_RENDEZVOUS 	| 2      	|                     	| FROM   	|       	|      	| TO   	| created     	|
-| RENDEZVOUS_ESTABLISHED 	| 2      	|                     	| TO     	|       	|      	| FROM 	| associated  	|
-|             INTRODUCE1 	| 3      	|                     	| FROM   	|       	| TO   	|      	| transferred 	|
-|             INTRODUCE2 	| 3      	| TO                  	|        	|       	| FROM  |      	| transferred 	|
-|            RENDEZVOUS1 	| 4     	| FROM                	|        	|       	|      	| TO   	| checked     	|
-|            RENDEZVOUS2 	| 4     	|                     	| TO     	|       	|      	| FROM 	|             	|
--->
-![tablecells](https://raw.githubusercontent.com/rjruigrok/uploads/master/tribler-cells/table.png)
+## Dispersy message cells
+Most message cells consists of a `circuit_id` and `identifier` in their payload, these are required to identify to which circuit a particular message belongs, and for acknowledgement of messages. The `circuit_id` field is 4 bytes long, and `identifier` field is 2 bytes long. The following sections describe a scenario where Bob owns some files, and wants to share them via peer to peer over the BitTorrent network. Alice is interested in downloading this file. 
 
-### Step 1: Setting up Hidden Service
-* Bob sets up a number of anonymous tunnels, and assigns each of the exit nodes to be an introduction point by sending ```ESTABLISH_INTRO``` to them. 
-![ESTABLISH_INTRO](https://raw.githubusercontent.com/rjruigrok/uploads/master/tribler-cells/1.png)
-* Each of the introduction points checks after receiving ```ESTABLISH_INTRO``` for the signature whether the payload is valid. If this check succeeds, an ```INTRO_ESTABLISHED``` cell without payload is sent back to Bob. 
-![INTRO_ESTABLISHED](https://raw.githubusercontent.com/rjruigrok/uploads/master/tribler-cells/2.png)
-* Bob modifies a torrent file by adding an anonymous=1 flag to the info-section, and announces this new torrent into the DHT via libtorrent. 
+### Setting up Introduction Points
+In preparation of seeding files over the BitTorrent network, Bob builds up at least one anonymous circuit to let another node serve as introduction point for his seeding services. 
+The original info hash of the torrent is prepended with a string `tribler anonymous download`, and the SHA1 hash is calculated over this string, resulting in a modified info hash to be used for finding hidden services. For each file Bob is seeding, a unique keypair is generated and stored in the session.  
+By sending an `establish-intro` message with the modified info hash of the torrent file to the last hop of a circuit, this last hop becomes an introduction point for the modified info hash. The payload byte format of the `establish-intro` message is shown in figure \ref{figure:byteformatestablishintro}. 
 
-### Step 2: Setting up the Rendezvous-Point
-* Alice fetches information about the anonymous=1 torrent from the DHT, and receives the location of the introduction points. 
-* Alice establishes a rendezvous circuit to a rendezvous point (RP). After building a circuit, an ```ESTABLISH_RENDEZVOUS``` message will be send to the exit node, with a random chosen single-use rendezvous-cookie as payload.
-![ESTABLISH_RENDEZVOUS](https://raw.githubusercontent.com/rjruigrok/uploads/master/tribler-cells/3.png)
-* After receiving the ```ESTABLISH_RENDEZVOUS```, the node is marked as a rendezvous point, it will associate the circuit it is connected to the received rendezvous-cookie. It will then reply with a ```RENDEZVOUS_ESTABLISHED``` message back to Alice.
-![RENDEZVOUS_ESTABLISHED](https://raw.githubusercontent.com/rjruigrok/uploads/master/tribler-cells/4.png)
-
-### Step 3: Introduce to Introduction Points
-*  Alice builds a new circuit to one of the introduction points of Bob, and sends an ```INTRODUCE1``` message over this circuit. 
-![INTRODUCE1](https://raw.githubusercontent.com/rjruigrok/uploads/master/tribler-cells/5.png)
-* If the introduction point recognizes the service_key received by the ```INTRODUCE1```, the contents of ```INTRODUCE1``` are relayed down by a new message ```INTRODUCE2``` to Bob. 
-![INTRODUCE2](https://raw.githubusercontent.com/rjruigrok/uploads/master/tribler-cells/6.png)
-
-### Step 4: Rendezvous to Rendezvous Point
-* Bob builds a new circuit ending at the rendezvous-point of Alice, and sends a ```RENDEZVOUS1``` message along the circuit. 
-![RENDEZVOUS1](https://raw.githubusercontent.com/rjruigrok/uploads/master/tribler-cells/7.png)
-* When the rendezvous point receives a ```RENDEZVOUS1``` message and the rendezvous-cookie is valid, it relays this cell as a ```RENDEZVOUS2``` message. 
-![RENDEZVOUS2](https://raw.githubusercontent.com/rjruigrok/uploads/master/tribler-cells/8.png)
-* When Alice receives a ```RENDEZVOUS2``` message, the handshake is completed. Alice initiates the downloading via a libtorrent session that gets its data over the circuit, which will be received by Bob. 
+After receiving an `establish-intro` message, the introduction point responds with an `intro-established` acknowledgement message back to the seeder. The introduction point will also announce the torrents' info hash on its dispersy port into the Mainline DHT. This way, the DHT can be queried to return introduction points for a given info hash. The `intro-established` message does not have any additional payload. The payload is shown in figure \ref{figure:byteformatintroestablished}. 
 
 
-This circuit is end-to-end encrypted between Alice and Bob, making it impossible for outstanders to see what data is transferred over the circuit.
+### Finding peers to download from
+When Alice knows the info hash of the torrent file seeded by Bob, she can calculate the modified info hash by prepending `tribler anonymous download` and calculating the SHA1 hash on this string. By querying the DHT for the modified info hash, she finds Bob in the list of introduction points. A direct DHT lookup by Alice reveals her interest in the torrent file and leaks her privacy. To prevent this leakage, Alice asks for peers over any circuit from the pool. She sends a `dht-request` message with the modified info hash over this circuit. The byte format of the payload is shown in figure \ref{figure:byteformatdhtrequest}. 
 
-## Detailed technical design issues
+The last hop receiving the `dht-request` cell will do a DHT lookup for the info hash, and the returned peers are packed into a `dht-response` cell. The byte format of the payload is shown in figure 
 
-### Circumventing central directory servers
-In the original TOR design, central directory servers called HSDirs are used for retrieving information about a hidden service, like the service-key and public keys of the introduction points. In a peer-to-peer environment such a central server does not exist, as the system works as a fully decentralized network of Torrent peers. 
+When Alice receives the `dht-response` message, she will likely find the introduction point chosen by Bob in the list of peers. 
 
-### Connectability problem
-One of the biggest issues with hidden seeding services, is to work around the connectability problem. This problem is caused by the Internet users that are behind a firewall or NAT. These users are not by default connectible, some ports are closed, thus making it impossible to connect from an outbound address. Trying to set up a circuit where some candidates are not connectible make it hard (and sometimes impossible) to connect. If B is able to communicate to both A and C, it is not necessarily true that A and C can also communicate with each other, since C is behind a NAT and thus not connectible. 
+### Getting keys
+When Alice knows the location of the introduction point of Bob, she needs to know the session key of the info hash seeded by Bob. She sends a `key-request` message to the introduction point. The introduction point will forward this message to the seeder. The byte format of the payload is shown in figure \ref{figure:byteformatkeyrequst}. 
 
-### Circuit vulnerabilities
-An introduction point is able to abuse various vulnerabilities, most of them should be eliminated in some way to guarantee a fully end-to-end encrypted anonymous connection. 
-* **Introduction point in the middle attack** - When the introduction point is asked for keys, it can return a self-made forged key. The downloader uses this key to encode its messages containing the location of the rendezvous-point, rendezvous-cookie and first part of the Diffie-Hellman handshake. After reading (and possibly modifying!) the contents of the message, it encrypts the message with the key of the seeder, and relays the message to the seeder. Both the seeder and downloader are not able to detect this attack. 
-* **Identical intruduction and rendezvous points attack** - When the downloader chooses a rendezvous-point that is the same as the chosen introduction-point from the seeder, this will yield strange results. This problem can be partially solved by applying an extra check that rendezvous-point and introduction-point may not be the same, but in the case where the introduction-point is a fraud, it may select a rendezvous-point itself, and intercept the second part of the Diffie-Hellman handshake. 
-* **Spoofing circuits** - A first hop in the circuit can pretend extending a circuit, by generating random keys that point to himself or other forged nodes. The initiator can't detect such an attack, but all data can be eavesdropped as all forged hops can share the secrets with each other. 
+Note that the circuit-id is omitted in this cell. This is by design, the `key-request` cell is exited as a dispersy message over the exit socket of an existing circuit with the introduction point as its final destination. Therefore no circuit is involved, as the introduction point does not receive the message over a circuit. 
+The byte format of the payload stays the same after the relaying by the introduction point. The only difference in payload is the cache identifier which is replaced by an identifier pointing to the relay message cache of the introduction point. 
+On receiving the `key-request` cell, the seeder replies with his session key for the info hash in a `key-response` cell. This cell contains the session key of the seeding torrent chosen by the seeder, and an encoded list of other peers and keys the seeder already knows about. 
+The byte format of the payload is shown in figure \ref{figure:byteformatkeyresponse}. 
+
+When Alice receives the `key-response` message, she has all the necessary information to create an end-to-end encrypted circuit to Bob, and if Bob appended more peers to the `key-response`, she is able to initiate more end-to-end encrypted circuits to other seeders if Bob supplied some exchanging peers in the payload (analogous with PeX). 
+
+### Create end-2-end
+Alice sends a `create-e2e` message over a circuit that will exit over the exiting socket into the introduction point of Bob. The byte format of the payload is shown in figure \ref{figure:byteformatcreatee2e}.
+
+If the introduction point recognizes the info hash received by the `create-e2e`, the message is relayed onto the introduction circuit leading to Bob. 
+
+### Requesting end-to-end connection
+Bob establishes a rendezvous circuit to a rendezvous point (RP). This circuit is required to have a connectable hop at the end of the circuit, as the rendezvous point is required to accept inbound connections from the downloaders' circuit. After building the circuit, an `establish-rendezvous` message will be send over this circuit to the last hop, with a random chosen single-use rendezvous-cookie as payload. The rendezvous point is now waiting for an inbound connection with a valid cookie, to link the end-to-end circuit. The byte format of the payload is shown in figure \ref{figure:byteformatestablishrendezvous}.
+
+After receiving the `establish-rendezvous` message, the node is marked as a rendezvous point, it will associate the circuit it is connected to the received rendezvous-cookie. It will then reply with a `rendezvous-established` message back to Bob. The byte format of the payload of this message is shown in figure \ref{figure:byteformatrendezvousestablished}.
+
+When Bob receives the `rendezvous-established`, he can acknowledge the `create-e2e` message with a `created-e2e` message. This message contains all the information needed by Alice to build a circuit ending in the rendezvous point chosen by Bob. It is sent over the circuit ending in the introduction point of Bob. The introduction point will look up the corresponding circuit identifier in the payload, and relay the message downwards into the exiting socket from the exit-circuit initiated by Alice. The byte format of the payload for this message is shown in figure \ref{figure:byteformatcreatede2e}.
+
+### Linking end-to-end connection
+When Alice receives the Alice builds a new circuit ending at the rendezvous-point of Bob, and sends a `link-e2e` message along this circuit. The byte format of the payload is shown in figure \ref{figure:byteformatlinke2e}.
+
+When the rendezvous point receives a `link-e2e` message and the rendezvous-cookie provided in the payload is the same as the cookie that the seeder communicated earlier, the two circuits are combined into 1 circuit, where inbound and outbound data is relayed into the circuits replacing the exit sockets. The linking of the circuits is acknowledged by a `linked-e2e` cell back to Alice, without additional payload. The byte format of the payload is shown in figure \ref{figure:byteformatlinkede2e}.
+
+When Alice receives a `linked-e2e` message, the handshake is completed. Alice initiates the downloading via a libtorrent session that gets its data over the circuit, via the rendezvous point, from Bob. This circuit is end-to-end encrypted between Alice and Bob, making it impossible for outstanders to see what data is transferred over the circuit. Moreover, Bob and Alice are communicating with each other, but don't know each others real identity. 
 
 
-### Implementation: first operational code
+### Dispersy cell types
+To set up a hidden seeding service, tunnels from different entities have to be created in parallel with each other. The following table explains which messages are transferred for setting up a connection between a seeder and downloader.  
 
-Can be found here: https://github.com/egbertbouman/tribler/tree/hidden_services
-
-### ?
-Leading libraries such Libtorrent support streaming and DHT announces. What IPv4 do we use for the Libtorrent.add-peer() call?
-With a one-time key for each connection, how can we offer PEX-like functionality?
-Can we use the DHT exclusively to discover all the seeders in a swarm? Will increase latency (200-400 ms) interfere with (e.g. slow down) the LEDBAT congestion control algorithm?
+Figure \ref{figure:hiddenservice} provides a schematic overview of the message interaction of all dispersy message cells in the protocol. 
 
