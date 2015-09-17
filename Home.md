@@ -8,6 +8,8 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 
 ## Main documentation pointers
 
+_Dive directly into the [Python source code documentation](https://github.com/Tribler/tribler/blob/devel/doc/README.md)_
+
 [Overview of Tribler (.html 5 pages)](http://sigmm.org/records/records1201/featured03.html). Tribler is the first client which continuously tries to improve upon the basic BitTorrent implementation by addressing some of the flaws. It implements, amongst others, remote search, streaming, channels and reputation-management. All these features are implemented in a completely distributed manner, not relying on any centralized component. Still, Tribler manages to remain fully backwards compatible with BitTorrent. [The 2006 overview of Tribler (.pdf 6 pages)](http://iptps06.cs.ucsb.edu/papers/Pouw-Tribler06.pdf) featuring taste groups, friends, friends-of-friends and faster downloads by donating bandwidth to friends ([protocol spec](http://svn.tribler.org/bt2-design/coop-download/trunk/note.tex) of friend boosting). Note that [the Tribler protocol specification (.pdf 47 pages)](http://svn.tribler.org/bt2-design/proto-spec-unified/trunk/proto-spec-current.pdf) is now mostly outdated, as we switched to our new synchronization protocol called Dispersy (see below).
 
 **Scientific aim:**  Push the boundaries of self-organising systems, robust reputation systems and craft collaborative systems with millions of active participants under continuous attack from spammers and other adversarial entities.
