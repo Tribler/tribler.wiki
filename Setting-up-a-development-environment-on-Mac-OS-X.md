@@ -10,6 +10,13 @@ which python # prints the path of the Python executable
 
 Note that the default location of third-party Python libraries (for example, installed with `pip`) can be found in `/Library/Python/2.7/site-packages`.
 
+Many packages can be installed by using the popular brew and pip executables. Brew and pip can be installed by using:
+
+```
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+sudo easy_install pip
+```
+
 ## Installing the required packages
 In this section, the installation of the packages required by Tribler will be discussed in a step-by-step manner.
 
@@ -20,8 +27,20 @@ The installation of Xcode is required in order to compile some C/C++ libraries. 
 xcode-select --install
 ```
 
-### Swig
-Swig is required for the compilation of the M2Crypto library. The easiest way to install it, it to download Swig from source [here](http://www.swig.org/download.html) and compile it using:
+### WxPython
+WxPython is the Graphical User Interface manager and an installer can be downloaded from [their website](http://www.wxpython.org/download.php). Note that at this point, Wx 2.8 should still be used but support for 2.8 will be dropped soon and the Wx 2.8 library should be replaced by Wx 3.0.
+
+### M2Crypto
+To install M2Crypto, Openssl has to be installed first. The shipped version of openssl by Apple gives errors when compiling M2Crypto so a self-compiled version should be used. Start by downloading openssl 0.98 from [here](https://www.openssl.org/source/), extract it and install it:
+
+```
+./config --prefix=/usr/local
+make && make test
+sudo make install
+openssl version # this should be 0.98
+```
+
+Also Swig is required for the compilation of the M2Crypto library. The easiest way to install it, it to download Swig from source [here](http://www.swig.org/download.html) and compile it using:
 
 ```
 ./configure
@@ -29,5 +48,24 @@ make
 sudo make install
 ```
 
-### Wx Python
-Wx Python is the Graphical User Interface manager and an installer can be downloaded from [their website](http://www.wxpython.org/download.php). Note that at this point, Wx 2.8 should still be used but support for 2.8 will be dropped soon and the Wx 2.8 library should be replaced by Wx 3.0.
+Now we can install M2Crypto. First download the [source](http://chandlerproject.org/Projects/MeTooCrypto) and install it:
+
+```
+python setup.py build build_ext --openssl=/usr/local
+sudo python setup.py install build_ext --openssl=/usr/local
+```
+
+Test it out by executing:
+
+```
+python
+>>> import M2Crypto
+```
+
+### Apsw
+Apsw can be installed by brew but this does not seem to work to compile the last version (the Clang compiler uses the `sqlite.h` include shipped with Xcode which is outdated). Instead, the source should be downloaded from their [Github repository](https://github.com/rogerbinns/apsw) and compiled using:
+
+```
+sudo python setup.py fetch --all build --enable-all-extensions install test
+```
+
