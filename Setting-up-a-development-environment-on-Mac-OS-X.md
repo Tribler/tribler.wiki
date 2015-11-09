@@ -97,3 +97,17 @@ python
 >>> import libtorrent
 ```
 
+### Other packages
+There are a bunch of other packages that can easily be installed using pip:
+
+```
+pip install cherrypy pillow cffi cryptography decorator feedparser gmpy2 idna leveldb netifaces numpy pyasn1 pycparser requests twisted
+```
+
+Tribler should now be able to startup without warnings by executing this command in the Tribler root directory:
+
+```
+./tribler.sh
+```
+
+If there are any missing packages, they can often be installed by one pip or brew command. If there are any problems with the guide above, please feel free to fix any errors or [create an issue](https://github.com/Tribler/tribler/issues/new).
