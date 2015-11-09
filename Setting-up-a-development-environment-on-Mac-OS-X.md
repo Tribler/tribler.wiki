@@ -9,3 +9,25 @@ which python # prints the path of the Python executable
 ```
 
 Note that the default location of third-party Python libraries (for example, installed with `pip`) can be found in `/Library/Python/2.7/site-packages`.
+
+## Installing the required packages
+In this section, the installation of the packages required by Tribler will be discussed in a step-by-step manner.
+
+### Xcode tools
+The installation of Xcode is required in order to compile some C/C++ libraries. Xcode is an IDE developed by Apple and can be downloaded for free from the Mac App Store. After installation, the Command Line Tools should be installed by executing:
+
+```
+xcode-select --install
+```
+
+### Swig
+Swig is required for the compilation of the M2Crypto library. The easiest way to install it, it to download Swig from source [here](http://www.swig.org/download.html) and compile it using:
+
+```
+./configure
+make
+sudo make install
+```
+
+### Wx Python
+Wx Python is the Graphical User Interface manager and an installer can be downloaded from [their website](http://www.wxpython.org/download.php). Note that at this point, Wx 2.8 should still be used but support for 2.8 will be dropped soon and the Wx 2.8 library should be replaced by Wx 3.0.
