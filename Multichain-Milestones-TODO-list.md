@@ -1,7 +1,8 @@
-### **Milestone 1:**
-- [ ] Have a basic debug GUI with some stats
+### **Milestone 1:** 
+- [ ] Have a basic debug GUI with some stats (#2280)
 - [ ] Commit database operations
 - [ ] Fix the Windows bug
+- [ ] Generate new Master Member
  
 ### **Milestone 2:**
 - [ ] Verify pending MB's before signing
