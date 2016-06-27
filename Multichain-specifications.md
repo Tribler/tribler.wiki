@@ -7,6 +7,8 @@ _work in progress_
 It is designed to be scalable from the start and incrementally improved over the coming years to be robust, attack-resilient, and accurate.
 The log stores a block for each transaction. This block transcribes the amount of MB's that are up- and downloaded between two peers, identified by their public keys. The peers also keep track of their total up- and download MB's. To prevent the creation of false records, the block is signed by both parties. To prevent people from hiding some of their blocks, and thereby their history, the blocks are chained together to form a blockchain. This means that for each peer there exists a unique, ordered sequence of blocks. This order is indicated by a sequence number for each peer that is included in the block. To prevent peers from replacing blocks in the chain, each block contains a hash that refers to the previous block.
 
+![](http://www.blockchain-lab.org/img/multichain.png)
+
 ### The Multichain block
 
 The block then consists of the following fields:
