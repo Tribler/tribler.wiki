@@ -1,6 +1,6 @@
 ### **Milestone 1 (forum release):** 
 - [x] Have a basic debug GUI with some stats (https://github.com/Tribler/tribler/pull/2280)
-- [ ] Commit database operations
+- [x] Commit database operations
 - [ ] Fix the Windows bug
 - [ ] Enable Multichain by default
 - [ ] Generate new Master Member
