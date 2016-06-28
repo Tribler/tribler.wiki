@@ -7,6 +7,7 @@
  
 ### **Milestone 2 (Message board release):**
 - [ ] Verify pending MB's before signing
+- [ ] Verify the hash of a block 
 - [ ] Check if a block is valid against the database
 
 ### **Milestone 3 :**
