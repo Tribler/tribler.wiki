@@ -3,10 +3,10 @@
 - [x] Commit database operations
 - [ ] Fix the Windows bug
 - [ ] Enable Multichain by default
-- [ ] Generate new Master Member
+- [ ] Generate new Master Members
  
-### **Milestone 2 (Message board release):**
-- [ ] Verify pending MB's before signing
+### **Milestone 2 (tweakers release):**
+- [ ] Verify pending MB's before signing (https://github.com/pimveldhuisen/tribler/tree/check-value-before-sign)
 - [ ] Verify the hash of a block 
 - [ ] Check if a block is valid against the database
 
