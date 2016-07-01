@@ -1,9 +1,10 @@
 ### **Milestone 1 (forum release):** 
 - [x] Have a basic debug GUI with some stats (https://github.com/Tribler/tribler/pull/2280)
-- [x] Commit database operations
-- [ ] Fix the Windows bug
-- [ ] Enable Multichain by default
-- [ ] Generate new Master Members
+- [x] Commit database operations (https://github.com/Tribler/tribler/pull/2269)
+- [x] Make accounting more accurate (https://github.com/Tribler/tribler/pull/2311)
+- [x] Fix the Windows bug (https://github.com/Tribler/tribler/pull/2360)
+- [ ] Enable Multichain by default (https://github.com/Tribler/tribler/pull/2394)
+- [ ] Generate new Master Members (↑)
  
 ### **Milestone 2 (tweakers release):**
 - [ ] Verify pending MB's before signing (https://github.com/pimveldhuisen/tribler/tree/check-value-before-sign)
