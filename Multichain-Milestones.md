@@ -3,6 +3,7 @@
 - [x] Commit database operations (https://github.com/Tribler/tribler/pull/2269)
 - [x] Make accounting more accurate (https://github.com/Tribler/tribler/pull/2311)
 - [x] Fix the Windows bug (https://github.com/Tribler/tribler/pull/2360)
+- [ ] Fix the SQL bug (https://github.com/Tribler/tribler/pull/2385)
 - [ ] Enable Multichain by default (https://github.com/Tribler/tribler/pull/2394)
 - [ ] Generate new Master Members (↑)
  
