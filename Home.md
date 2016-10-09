@@ -6,6 +6,13 @@ For the past 9 years we have been building a very robust Peer-to-Peer system. To
 
 We are now aiming to make privacy, strong cryptography and authentication the Internet norm.
 
+## Current items under active development ##
+
+|     Topic     |   Researcher  | Documentation | 
+| ------------- | ------------- | ------------- |
+| Trust model   | Pim Otte |  |
+| Live edges    | Pim Veldhuizen | |
+
 ## Main documentation pointers
 
 _Dive directly into the [Python source code documentation](https://github.com/Tribler/tribler/blob/devel/doc/README.md)_
