@@ -8,10 +8,21 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 
 ## Current items under active development ##
 
-|     Topic     |   Researcher  | Documentation | 
-| ------------- | ------------- | ------------- |
-| Trust model   | Pim Otte |  |
-| Live edges    | Pim Veldhuizen | |
+|               Topic and open Github issue                         |   Researcher  | Documentation | 
+| ----------------------------------------------------------------- | ------------- | ------------- |
+|PageRank-like trust model with Sybil-attack resilience,  math foundation| Pim Otte |  |
+|Blockchain-regulated marketplace to bid/ask/cancel bandwidth credits| Martijn de Vos | |
+|Blockchain enhancement: collect credit records using live edge traversal| Pim Veldhuizen | |
+|Blockchain: earn credits with anonymous seeding and Tor-like relay| Ardhi Putra | |
+|Blockchain: detect freeriders, refuse service; anon compatible| Ewout Bongers | |
+|Fast anonymous streaming with Tor-like onion routing|Quinten Stokkink| |
+|Blockchain-regulated markets and fault-tolerance|Bas ijzendoorn| |
+|tbd |Kelong Cong| |
+|Crowdsourcing and investments|Bart Gout| |
+|Attack-resilient social media on mobile devices, using LibTribler|Paul Brussee| |
+|Onion routing with defence against traffic confirmation attacks |Bram,Arnoud,Max| |
+|Adversarial search |Jelle L.| |
+|Connecting banks to decentral markets through PSD2 open APIs |Kypianou| |
 
 ## Main documentation pointers
 
