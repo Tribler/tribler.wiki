@@ -8,22 +8,22 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 
 ## Current items under active development ##
 
-|               Topic and open Github issue                         |   Researcher  | Documentation | 
-| ----------------------------------------------------------------- | ------------- | ------------- |
-|PageRank-like trust model with [Sybil-attack resilience](https://github.com/Tribler/tribler/issues/1844),  math foundation| Pim Otte | [master thesis](https://github.com/pimotte/msc-thesis) |
-|[Blockchain-regulated marketplace](https://github.com/Tribler/tribler/issues/2559) to bid/ask/cancel bandwidth credits| Martijn de Vos | Ph.D. thesis |
-|Blockchain enhancement: collect credit records using [live edge traversal](https://github.com/Tribler/tribler/issues/2458)| Pim Veldhuisen | |
-|Blockchain: [earn credits with anonymous seeding](https://github.com/Tribler/tribler/issues/1842) and detect investments| Ardhi Putra | |
-|[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/5); anon compatible| Ewout Bongers | |
-|[Fast anonymous streaming](https://github.com/Tribler/tribler/issues/1882) with Tor-like onion routing|Quinten Stokkink| |
-|[Blockchain-regulated markets](https://github.com/Tribler/tribler/issues/2559) and fault-tolerance|Bas ijzendoorn| |
-|ToDo: create ticket |Kelong Cong| |
-|Scalability: [donating TeraBytes](https://github.com/Tribler/tribler/issues/21) to crowdsourcing projects| Wouter Smit | Honour project | 
-|Crowdsourcing and investments|Bart Gout| |
-|[Attack-resilient social media](https://github.com/Tribler/tribler/issues/2231) on mobile devices, using LibTribler|Paul Brussee| |
+|               Topic and open Github issue                         |   Researcher  |
+| ----------------------------------------------------------------- | ------------- |
+|PageRank-like trust model with [Sybil-attack resilience](https://github.com/Tribler/tribler/issues/1844),  math foundation| Pim Otte |
+|[Blockchain-regulated marketplace](https://github.com/Tribler/tribler/issues/2559) to bid/ask/cancel bandwidth credits| Martijn de Vos |
+|Blockchain enhancement: collect credit records using [live edge traversal](https://github.com/Tribler/tribler/issues/2458)| Pim Veldhuisen |
+|Blockchain: [earn credits with anonymous seeding](https://github.com/Tribler/tribler/issues/1842) and detect investments| Ardhi Putra |
+|[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/5); anon compatible| Ewout Bongers |
+|[Fast anonymous streaming](https://github.com/Tribler/tribler/issues/1882) with Tor-like onion routing|Quinten Stokkink|
+|[Blockchain-regulated markets](https://github.com/Tribler/tribler/issues/2559) and fault-tolerance|Bas ijzendoorn|
+|ToDo: create ticket |Kelong Cong|
+|Scalability: [donating TeraBytes](https://github.com/Tribler/tribler/issues/21) to crowdsourcing projects| Wouter Smit |
+|Crowdsourcing and investments|Bart Gout|
+|[Attack-resilient social media](https://github.com/Tribler/tribler/issues/2231) on mobile devices, using LibTribler|Paul Brussee|
 |Onion routing with defence against traffic confirmation attacks |Bram,Arnoud,Max|Honour project|
-|[Adversarial search](https://github.com/Tribler/tribler/issues/2547): blockchain-based spam resilience in Youtube-like systems|Jelle Licht| |
-|Connecting banks to decentral markets through PSD2 open APIs |Kypianou| |
+|[Adversarial search](https://github.com/Tribler/tribler/issues/2547): blockchain-based spam resilience in Youtube-like systems|Jelle Licht|
+|Connecting banks to decentral markets through PSD2 open APIs |Kypianou|
 
 ## Main documentation pointers
 
