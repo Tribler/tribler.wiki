@@ -17,7 +17,7 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 |[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/5); anon compatible| Ewout Bongers |
 |[Fast anonymous streaming](https://github.com/Tribler/tribler/issues/1882) with Tor-like onion routing|Quinten Stokkink|
 |[Blockchain-regulated markets](https://github.com/Tribler/tribler/issues/2559) and fault-tolerance|Bas ijzendoorn|
-|ToDo: create ticket |Kelong Cong|
+|initial [Sybil attack](https://github.com/kc1212/sybil-survey/) survey  |Kelong Cong|
 |Scalability: [donating TeraBytes](https://github.com/Tribler/tribler/issues/21) to crowdsourcing projects| Wouter Smit |
 |Crowdsourcing and investments|Bart Gout|
 |[Attack-resilient social media](https://github.com/Tribler/tribler/issues/2231) on mobile devices, using LibTribler|Paul Brussee|
