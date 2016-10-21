@@ -25,6 +25,8 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 |[Adversarial search](https://github.com/Tribler/tribler/issues/2547): blockchain-based spam resilience in Youtube-like systems|Jelle Licht|
 |Connecting banks to decentral markets through PSD2 open APIs |Kypianou|
 
+Open projects for new master thesis students: Tor-like streaming, relevance ranking of search results (+swarm popularity), perfect metadata through distributed crowdsourcing, self-reinforcing trust(2017 only), and perfect network connectivity using NAT/Firewall traversal.
+
 ## Main documentation pointers
 
 _Dive directly into the [Python source code documentation](https://github.com/Tribler/tribler/blob/devel/doc/README.md)_
