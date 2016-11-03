@@ -14,7 +14,7 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 |[Blockchain-regulated marketplace](https://github.com/Tribler/tribler/issues/2559) to bid/ask/cancel bandwidth credits| Martijn de Vos |
 |Blockchain enhancement: [self-reinforcing trust](https://github.com/Tribler/tribler/issues/2533) with collection of credit records based on live edge traversal| Pim Veldhuisen |
 |Blockchain: [earn credits with anonymous seeding](https://github.com/Tribler/tribler/issues/1842) and detect investments| Ardhi Putra |
-|[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/5); anon compatible| Ewout Bongers |
+|[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/2571); anon compatible| Ewout Bongers |
 |[Fast anonymous streaming](https://github.com/Tribler/tribler/issues/1882) with Tor-like onion routing|Quinten Stokkink|
 |[Blockchain-regulated markets](https://github.com/Tribler/tribler/issues/2559) and fault-tolerance|Bas ijzendoorn|
 |initial [Sybil attack](https://github.com/kc1212/sybil-survey/) survey  |Kelong Cong|
