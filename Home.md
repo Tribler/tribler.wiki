@@ -21,6 +21,7 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 |Scalability: [donating TeraBytes](https://github.com/Tribler/tribler/issues/21) to crowdsourcing projects| Wouter Smit |
 |Crowdsourcing and investments|Bart Gout|
 |[Attack-resilient social media](https://github.com/Tribler/tribler/issues/2231) on mobile devices, using LibTribler|Paul Brussee|
+|Dissemination videos to [millions of people in seconds without servers](https://github.com/Tribler/tribler/issues/2060) on Android | Chengxin Ma |
 |Onion routing with defence against traffic confirmation attacks |Bram,Arnoud,Max|Honour project|
 |[Adversarial search](https://github.com/Tribler/tribler/issues/2547): blockchain-based spam resilience in Youtube-like systems|Jelle Licht|
 |Connecting banks to decentral markets through PSD2 open APIs |Kypianou|
