@@ -23,6 +23,7 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 |[Attack-resilient social media](https://github.com/Tribler/tribler/issues/2231) on mobile devices, using LibTribler|Paul Brussee|
 |Dissemination videos to [millions of people in seconds without servers](https://github.com/Tribler/tribler/issues/2060) on Android | Chengxin Ma |
 |[Adversarial search](https://github.com/Tribler/tribler/issues/2547): blockchain-based spam resilience in Youtube-like systems|Jelle Licht|
+|Blockchain walker with attack-resilience and integrated NAT puncturing, [trusted peer discovery](https://github.com/Tribler/tribler/issues/2623) |Changliang|
 |Connecting banks to decentral markets through PSD2 open APIs |Kypianou|
 |re-use our decentral market platform for real-world business case, [crowdsourcing real-estate](https://github.com/Tribler/tribler/issues/2606) | 4 bsc thesis students |
 |Understanding the impact of [latency from Tor-like tunnels on Libtorrent](https://github.com/Tribler/tribler/issues/2620) throughput | Van Den Heuvel and Van Deursen |
