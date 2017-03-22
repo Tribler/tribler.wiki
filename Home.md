@@ -48,8 +48,8 @@ We have implemented the [main parts of the Tor wire protocol within Tribler](htt
 
 ![December 2013 trial with TOR-like onion routing for anonymous swarm downloading](https://f.cloud.github.com/assets/1564257/1705374/ee2eb2ea-60dc-11e3-8977-181185416a63.png)
 
-Lengthy documentation in the form of two master thesis documents is available. First is a general documentation of the tunnel and relay mechanism, [Anonymous HD video streaming, .pdf 68 pages](http://repository.tudelft.nl/assets/uuid:997890d1-4141-4597-92eb-3dbaa4dc44a1/1365177_-_Master_thesis_-_Anonymous_HD_video_streaming.pdf). 
-Second is focused on encryption part, called [Anonymous Internet: Anonymizing peer-to-peer traffic using applied cryptography, .pdf 85 pages](http://repository.tudelft.nl/assets/uuid:ce3bd867-6540-426d-87d0-348bdf78279d/anonymousinternet.pdf). In addition, there are the specifications for the protocols
+Lengthy documentation in the form of two master thesis documents is available. First is a general documentation of the tunnel and relay mechanism, [Anonymous HD video streaming, .pdf 68 pages](http://repository.tudelft.nl/islandora/object/uuid%3A997890d1-4141-4597-92eb-3dbaa4dc44a1?collection=education). 
+Second is focused on encryption part, called [Anonymous Internet: Anonymizing peer-to-peer traffic using applied cryptography, .pdf 85 pages](http://repository.tudelft.nl/islandora/object/uuid%3Ace3bd867-6540-426d-87d0-348bdf78279d?collection=education). In addition, there are the specifications for the protocols
 for [anonymous downloading](https://github.com/Tribler/tribler/wiki/Anonymous-Downloading-and-Streaming-specifications) and [hidden seeding](https://github.com/Tribler/tribler/wiki/Hidden-Services-Specifications-for-anonymous-seeding) on this wiki.
 
 #### Robust Reputations
