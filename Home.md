@@ -29,7 +29,7 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 |Connecting banks to decentral markets through PSD2 open APIs |Kypianou|
 |re-use our decentral market platform for real-world business case, [crowdsourcing real-estate](https://github.com/Tribler/tribler/issues/2606) | 4 bsc students |
 |Understanding the impact of [latency from Tor-like tunnels on Libtorrent](https://github.com/Tribler/tribler/issues/2620) throughput | Van Den Heuvel \& Van Deursen |
-| Establish + Real-time display of [Blockchain trust](https://github.com/Tribler/tribler/issues#2905) | 20 Context project students |
+| Establish + Real-time display of [Blockchain trust](https://github.com/Tribler/tribler/issues/2905) | 20 Context project students |
 
 Open projects for new master thesis students: Tor-like streaming, relevance ranking of search results (+swarm popularity), perfect metadata through distributed crowdsourcing, self-reinforcing trust(2017 only), and perfect network connectivity using NAT/Firewall traversal.
 
