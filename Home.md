@@ -22,7 +22,7 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 |Scalability: [donating TeraBytes](https://github.com/Tribler/tribler/issues/21) to crowdsourcing projects| Wouter Smit |
 |Crowdsourcing and investments|Bart Gout|
 |[Attack-resilient social media](https://github.com/Tribler/tribler/issues/2231) on mobile devices, using LibTribler|Paul Brussee|
-|Dissemination videos to [millions of people in seconds without servers](https://github.com/Tribler/tribler/issues/2060) on Android | Chengxin Ma |
+|Determine the popularity and age of content with resilience to attack and resistance to spam [using the swarm size community](https://github.com/Tribler/tribler/issues/2763) | Chengxin Ma |
 |[Adversarial search](https://github.com/Tribler/tribler/issues/2547): blockchain-based spam resilience in Youtube-like systems|Jelle Licht|
 |Blockchain walker with attack-resilience and integrated NAT puncturing, [trusted peer discovery](https://github.com/Tribler/tribler/issues/2623) |Changliang|
 |Walker infrastructure with [48 NAT boxes and automated NAT puncturing analysis](https://github.com/Tribler/tribler/issues/2754) |Remko Naber|
