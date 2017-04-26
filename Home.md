@@ -18,7 +18,7 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 |Blockchain: [earn credits with anonymous seeding](https://github.com/Tribler/tribler/issues/1842) and detect investments| Ardhi Putra |
 |[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/2571); anon compatible| Ewout Bongers |
 |[Fast anonymous streaming](https://github.com/Tribler/tribler/issues/1882) with Tor-like onion routing|Quinten Stokkink|
-|[Blockchain-regulated markets](https://github.com/Tribler/tribler/issues/2559) and fault-tolerance|Bas ijzendoorn|
+|[decentral market trading with privacy for traders](https://github.com/Tribler/tribler/issues/2887) and spam-resilience |Bas ijzendoorn|
 |Scalability: [donating TeraBytes](https://github.com/Tribler/tribler/issues/21) to crowdsourcing projects| Wouter Smit |
 |Crowdsourcing and investments|Bart Gout|
 |[Attack-resilient social media](https://github.com/Tribler/tribler/issues/2231) on mobile devices, using LibTribler|Paul Brussee|
