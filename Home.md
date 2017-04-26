@@ -12,7 +12,7 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 | ----------------------------------------------------------------- | ------------- |
 |[Bottom-up consensus model with full scalability](https://github.com/Tribler/tribler/issues/2457) using checkpointing |Kelong Cong|
 |PageRank-like trust model with [Sybil-attack resilience](https://github.com/Tribler/tribler/issues/1844),  math foundation| Pim Otte |
-|[Incremental PageRank-like trust model for computational efficiency](https://github.com/Tribler/tribler/issues/2805), avoid storing intermediary results | Peiteng |
+|[Incremental PageRank-like trust model for computational efficiency](https://github.com/Tribler/tribler/issues/2805) | Peiteng |
 |[Blockchain-regulated marketplace](https://github.com/Tribler/tribler/issues/2559) to bid/ask/cancel bandwidth credits| Martijn de Vos |
 |Blockchain enhancement: [self-reinforcing trust](https://github.com/Tribler/tribler/issues/2533) with collection of credit records based on live edge traversal| Pim Veldhuisen |
 |Blockchain: [earn credits with anonymous seeding](https://github.com/Tribler/tribler/issues/1842) and detect investments| Ardhi Putra |
