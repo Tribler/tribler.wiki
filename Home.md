@@ -10,7 +10,7 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 
 |               Topic and open Github issue                         |   Researcher  |
 | ----------------------------------------------------------------- | ------------- |
-|[Bottom-up consensus model with full scalability](https://github.com/Tribler/tribler/issues/2457) using locality and divide-and-conquer |Kelong Cong|
+|[Bottom-up consensus model with full scalability](https://github.com/Tribler/tribler/issues/2457) using checkpointing |Kelong Cong|
 |PageRank-like trust model with [Sybil-attack resilience](https://github.com/Tribler/tribler/issues/1844),  math foundation| Pim Otte |
 |[Incremental PageRank-like trust model for computational efficiency](https://github.com/Tribler/tribler/issues/2805), avoid storing intermediary results | Peiteng |
 |[Blockchain-regulated marketplace](https://github.com/Tribler/tribler/issues/2559) to bid/ask/cancel bandwidth credits| Martijn de Vos |
