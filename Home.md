@@ -15,7 +15,7 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 |[Incremental PageRank-like trust model for computational efficiency](https://github.com/Tribler/tribler/issues/2805) | Peiteng |
 |[Blockchain-regulated marketplace](https://github.com/Tribler/tribler/issues/2559) to bid/ask/cancel bandwidth credits| Martijn de Vos |
 |Blockchain enhancement: [self-reinforcing trust](https://github.com/Tribler/tribler/issues/2533) with collection of credit records based on live edge traversal| Pim Veldhuisen |
-|Blockchain: [earn credits with anonymous seeding](https://github.com/Tribler/tribler/issues/1842) and detect investments| Ardhi Putra |
+|Blockchain: [earn credits with seeding](https://github.com/Tribler/tribler/issues/1842) on Kodi-like devices| Bohao Zhang |
 |[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/2571); anon compatible| Ewout Bongers |
 |[Fast anonymous streaming](https://github.com/Tribler/tribler/issues/1882) with Tor-like onion routing|Quinten Stokkink|
 |[decentral market trading with privacy for traders](https://github.com/Tribler/tribler/issues/2887) and spam-resilience |Bas ijzendoorn|
