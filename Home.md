@@ -10,11 +10,12 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 
 |               Topic and open Github issue                         |   Researcher  |
 | ----------------------------------------------------------------- | ------------- |
+|self-sovereign identity system, trust foundation: [overview](https://github.com/Tribler/tribler/issues/2682), plus [biometric validation](https://github.com/Tribler/tribler/issues/2812), and [voting pass](https://github.com/Tribler/tribler/issues/2918) | 8 students |
 |[Bottom-up consensus model with full scalability](https://github.com/Tribler/tribler/issues/2457) using checkpointing |Kelong Cong|
 |PageRank-like trust model with [Sybil-attack resilience](https://github.com/Tribler/tribler/issues/1844),  math foundation| Pim Otte |
 |[Incremental PageRank-like trust model for computational efficiency](https://github.com/Tribler/tribler/issues/2805) | Peiteng |
 |[Blockchain-regulated marketplace](https://github.com/Tribler/tribler/issues/2559) to bid/ask/cancel bandwidth credits| Martijn de Vos |
-|Blockchain enhancement: [self-reinforcing trust](https://github.com/Tribler/tribler/issues/2533) with collection of credit records based on live edge traversal| Pim Veldhuisen |
+|Blockchain: [self-reinforcing trust](https://github.com/Tribler/tribler/issues/2533) with collection of credit records | Pim Veldhuisen |
 |Blockchain: [earn credits with seeding](https://github.com/Tribler/tribler/issues/1842) on Kodi-like devices| Bohao Zhang |
 |[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/2571); anon compatible| Ewout Bongers |
 |[Fast anonymous streaming](https://github.com/Tribler/tribler/issues/1882) with Tor-like onion routing|Quinten Stokkink|
@@ -22,7 +23,7 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 |Scalability: [donating TeraBytes](https://github.com/Tribler/tribler/issues/21) to crowdsourcing projects| Wouter Smit |
 |Crowdsourcing and investments|Bart Gout|
 |[Attack-resilient social media](https://github.com/Tribler/tribler/issues/2231) on mobile devices, using LibTribler|Paul Brussee|
-|Determine the popularity and age of content with resilience to attack and resistance to spam [using the swarm size community](https://github.com/Tribler/tribler/issues/2783) | Chengxin Ma |
+|Determine popularity+age of content with spam and attack resilience, [swarm size community](https://github.com/Tribler/tribler/issues/2783) | Chengxin Ma |
 |[Adversarial search](https://github.com/Tribler/tribler/issues/2547): blockchain-based spam resilience in Youtube-like systems|Jelle Licht|
 |Blockchain walker with attack-resilience and integrated NAT puncturing, [trusted peer discovery](https://github.com/Tribler/tribler/issues/2623) |Changliang|
 |Walker infrastructure with [48 NAT boxes and automated NAT puncturing analysis](https://github.com/Tribler/tribler/issues/2754) |Remko Naber|
