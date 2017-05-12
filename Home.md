@@ -13,6 +13,7 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 |self-sovereign identity system, trust foundation: [overview](https://github.com/Tribler/tribler/issues/2682), plus [biometric validation](https://github.com/Tribler/tribler/issues/2812), and [voting pass](https://github.com/Tribler/tribler/issues/2918) | 8 students |
 |[Bottom-up consensus model with full scalability](https://github.com/Tribler/tribler/issues/2457) using checkpointing |Kelong Cong|
 |PageRank-like trust model with [Sybil-attack resilience](https://github.com/Tribler/tribler/issues/1844),  math foundation| Pim Otte |
+|documentation: [IETF RFC writeup](https://github.com/Tribler/tribler/issues/2087) of Trustchain | Stijn van Schooten |
 |[Incremental PageRank-like trust model for computational efficiency](https://github.com/Tribler/tribler/issues/2805) | Peiteng |
 |[Blockchain-regulated marketplace](https://github.com/Tribler/tribler/issues/2559) to bid/ask/cancel bandwidth credits| Martijn de Vos |
 |Blockchain: [self-reinforcing trust](https://github.com/Tribler/tribler/issues/2533) with collection of credit records | Pim Veldhuisen |
