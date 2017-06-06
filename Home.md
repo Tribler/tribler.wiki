@@ -10,16 +10,17 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 
 |               Topic and open Github issue                         |   Researcher  |
 | ----------------------------------------------------------------- | ------------- |
-|self-sovereign identity system, trust foundation: [overview](https://github.com/Tribler/tribler/issues/2682), plus [biometric validation](https://github.com/Tribler/tribler/issues/2812), and [voting pass](https://github.com/Tribler/tribler/issues/2918) | 8 students |
+|self-sovereign identity system+trust: [overview](https://github.com/Tribler/tribler/issues/2682), [biometric validation](https://github.com/Tribler/tribler/issues/2812), and [voting pass](https://github.com/Tribler/tribler/issues/2918) | 8 students |
+|[Transitive trust based on blockchain constructs](https://github.com/Tribler/tribler/issues/2894)|Quinten Stokkink|
 |[Bottom-up consensus model with full scalability](https://github.com/Tribler/tribler/issues/2457) using checkpointing |Kelong Cong|
-|PageRank-like trust model with [Sybil-attack resilience](https://github.com/Tribler/tribler/issues/1844),  math foundation| Pim Otte |
+|PageRank-like trust model with [Sybil-attack resilience](https://github.com/Tribler/tribler/issues/1844)| Pim Otte |
 |documentation: [IETF RFC writeup](https://github.com/Tribler/tribler/issues/2087) of Trustchain | Stijn van Schooten |
 |[Incremental PageRank-like trust model for computational efficiency](https://github.com/Tribler/tribler/issues/2805) | Peiteng |
-|[Blockchain-regulated marketplace](https://github.com/Tribler/tribler/issues/2559) to bid/ask/cancel bandwidth credits| Martijn de Vos |
+|[Blockchain-regulated marketplace](https://github.com/Tribler/tribler/issues/2559) for bandwidth credits| Martijn de Vos |
 |Blockchain: [self-reinforcing trust](https://github.com/Tribler/tribler/issues/2533) with collection of credit records | Pim Veldhuisen |
 |Blockchain: [earn credits with seeding](https://github.com/Tribler/tribler/issues/1842) on Kodi-like devices| Bohao Zhang |
 |[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/2571); anon compatible| Ewout Bongers |
-|[Fast anonymous streaming](https://github.com/Tribler/tribler/issues/1882) with Tor-like onion routing|Quinten Stokkink|
+|[Fast anonymous streaming](https://github.com/Tribler/tribler/issues/1882) with Tor-like onion routing| |
 |[decentral market trading with privacy for traders](https://github.com/Tribler/tribler/issues/2887) and spam-resilience |Bas ijzendoorn|
 |Scalability: [donating TeraBytes](https://github.com/Tribler/tribler/issues/21) to crowdsourcing projects| Wouter Smit |
 |Crowdsourcing and investments|Bart Gout|
