@@ -10,7 +10,7 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 
 |               Topic and open Github issue                         |   Researcher  |
 | ----------------------------------------------------------------- | ------------- |
-|self-sovereign identity system+trust: [overview](https://github.com/Tribler/tribler/issues/2682), [biometric validation](https://github.com/Tribler/tribler/issues/2812), and [voting pass](https://github.com/Tribler/tribler/issues/2918) | 8 students |
+|self-sovereign identity+trust: [overview](https://github.com/Tribler/tribler/issues/2682), [biometric validation](https://github.com/Tribler/tribler/issues/2812), boosted [privacy](https://github.com/Tribler/tribler/issues/3013), and [voting pass](https://github.com/Tribler/tribler/issues/2918) | 8 students |
 |[Transitive trust based on blockchain constructs](https://github.com/Tribler/tribler/issues/2894)|Quinten Stokkink|
 |[Bottom-up consensus model with full scalability](https://github.com/Tribler/tribler/issues/2457) using checkpointing |Kelong Cong|
 |PageRank-like trust model with [Sybil-attack resilience](https://github.com/Tribler/tribler/issues/1844)| Pim Otte |
