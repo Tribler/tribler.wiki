@@ -35,6 +35,7 @@ We are now aiming to make privacy, strong cryptography and authentication the In
 |Understanding the impact of [latency from Tor-like tunnels on Libtorrent](https://github.com/Tribler/tribler/issues/2620) throughput | Van Den Heuvel \& Van Deursen |
 |[Autonomous self-replicating code](https://github.com/Tribler/tribler/issues/2925) buy servers with Bitcoins | 3 students|
 | Establish + Real-time display of [Blockchain trust](https://github.com/Tribler/tribler/issues/2905) | 20 Context project students |
+| Prototype projects "Blockchain Engineering" Master course around [threshold encryption, trustchain, self-sovereign ID, etc](https://github.com/Tribler/tribler/issues?q=is%3Aissue+is%3Aopen+label%3A%22MSc+course+work%22) | 45 master students |
 
 Open projects for new master thesis students: Tor-like streaming, self-sovereign identity and authentication on Android, relevance ranking of search results (+swarm popularity), perfect metadata through distributed crowdsourcing, self-reinforcing trust(2017 only), and perfect network connectivity using NAT/Firewall traversal.
 Speculative projects with long-term focus: [prediction market for climate change](https://github.com/Tribler/tribler/issues/2882). Finally, a [market designed against](https://www.google.nl/search?q=anti+hft) frontrunners and high-frequency trading abusers in general.
