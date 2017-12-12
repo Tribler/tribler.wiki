@@ -5,7 +5,7 @@ setting up on other platforms should be much the same however.
 ## Getting Tribler
 First we will be acquiring all the source files needed to run Tribler.
 For this you will be needing Git (you can check this by writing _git --version_ in your Terminal).
-Now you will have to follow the instructions in [README.md](https://github.com/Tribler/tribler/blob/devel/README.md).
+Now you will have to follow the instructions in [README](https://github.com/Tribler/tribler/blob/devel/README.rst).
 If you have followed the instructions correctly, executing `./tribler.sh` in the Terminal should launch Tribler.
 
 ## Setting up Eclipse
