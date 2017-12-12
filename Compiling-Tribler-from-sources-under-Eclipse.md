@@ -2,13 +2,13 @@ This page will go over the steps of compiling and running Tribler from the sourc
 This guide is written for deployment on a Linux machine,
 setting up on other platforms should be much the same however.
 
-##Getting Tribler
+## Getting Tribler
 First we will be acquiring all the source files needed to run Tribler.
 For this you will be needing Git (you can check this by writing _git --version_ in your Terminal).
 Now you will have to follow the instructions in [README.md](https://github.com/Tribler/tribler/blob/devel/README.md).
 If you have followed the instructions correctly, executing `./tribler.sh` in the Terminal should launch Tribler.
 
-##Setting up Eclipse
+## Setting up Eclipse
 1. Download and install Eclipse Classic from [eclipse.org](http://www.eclipse.org/downloads/), make sure you
 download the version appropriate for your system (32- or 64-bit). You will need to own Java to run Eclipse.
 2. Open Eclipse and set your workspace to the Tribler top folder (the folder that contains the `debian/` and `Tribler/` folders).
