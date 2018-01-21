@@ -1,8 +1,6 @@
 # Tribler: an attack-resilient micro-economy for media
 
-- Anonymous Tor-like downloads
-- Fast torrent downloads
-- Search torrents
+- Anonymous Tor-like downloads and fast search
 - Earn _seeding_ tokens
 - Reward content creators
 
@@ -39,8 +37,6 @@ Today Tribler is robust: "the only way to take Tribler down is to take The Inter
 This wiki page contains our main technical documentation, highlights:
 - Trustchain: our 10.000 transactions per second ledger
 - Token economy and decentral market
-- Self-sovereign identity and trust model
-- Tor-like anonymity overlay
 
 |               Topic and open Github issue                         |   Researcher  |
 | ----------------------------------------------------------------- | ------------- |
@@ -52,6 +48,7 @@ This wiki page contains our main technical documentation, highlights:
 |Walker infrastructure with [48 NAT boxes and automated NAT puncturing analysis](https://github.com/Tribler/tribler/issues/2754) |Remko Naber|
 |documentation: [IETF RFC writeup](https://github.com/Tribler/tribler/issues/2087) of Trustchain | Stijn van Schooten |
 |self-sovereign identity+trust: [overview](https://github.com/Tribler/tribler/issues/2682), [biometric validation](https://github.com/Tribler/tribler/issues/2812), boosted [privacy](https://github.com/Tribler/tribler/issues/3013), and [voting pass](https://github.com/Tribler/tribler/issues/2918) | 8 students |
+|Understanding the impact of [latency from Tor-like tunnels on Libtorrent](https://github.com/Tribler/tribler/issues/2620) throughput | Vadim |
 |Determine popularity+age of content with spam and attack resilience, [swarm size community](https://github.com/Tribler/tribler/issues/2783) | Chengxin Ma |
 |[Adversarial search](https://github.com/Tribler/tribler/issues/2547): blockchain-based spam resilience in Youtube-like systems|Jelle Licht|
 |[Secure hardware storage](https://github.com/Tribler/tribler/issues/3064) of keys using PUF hardware| Ade Ade Setyawan Sajim |
@@ -60,13 +57,12 @@ This wiki page contains our main technical documentation, highlights:
 Open projects for new TUDelft master thesis students: Tor-like streaming, self-sovereign identity and authentication on Android, relevance ranking of search results (+swarm popularity), perfect metadata through distributed crowdsourcing, self-reinforcing trust, and perfect network connectivity using NAT/Firewall traversal.
 Speculative projects with long-term focus: [prediction market for climate change](https://github.com/Tribler/tribler/issues/2882). A [market designed against](https://www.google.nl/search?q=anti+hft) frontrunners and high-frequency trading abusers in general.
 
-|               Waiting for new developers - projects               |   Prior Dev   |
+|               Project: Waiting for new developers                |   Prior Dev   |
 | ----------------------------------------------------------------- | ------------- |
 |[Bottom-up consensus model with full scalability](https://github.com/Tribler/tribler/issues/2457) using checkpointing |Kelong Cong|
 |PageRank-like trust model with [Sybil-attack resilience](https://github.com/Tribler/tribler/issues/1844)| Pim Otte |
 |[Incremental PageRank-like trust model for computational efficiency](https://github.com/Tribler/tribler/issues/2805) | Peiteng |
 |Blockchain: [self-reinforcing trust](https://github.com/Tribler/tribler/issues/2533) with collection of credit records | Pim Veldhuisen |
-|Understanding the impact of [latency from Tor-like tunnels on Libtorrent](https://github.com/Tribler/tribler/issues/2620) throughput | Van Den Heuvel \& Van Deursen |
 |[Fast anonymous streaming](https://github.com/Tribler/tribler/issues/1882) with Tor-like onion routing| |
 |[Attack-resilient social media](https://github.com/Tribler/tribler/issues/2231) on mobile devices, using LibTribler|Paul Brussee|
 |Blockchain walker with attack-resilience and integrated NAT puncturing, [trusted peer discovery](https://github.com/Tribler/tribler/issues/2623) |Changliang|
@@ -94,7 +90,8 @@ Several years before Wikipedia emerged we [deployed a music encyclopedia with un
 
 Today we keep a narrow focus and continuously expand Tribler with trustworthy
 decentralized technology. We launched sub-second keyword search for
-Bittorrent swarms without any server back in 2010 (see [our old Google Tech Talk](https://www.youtube.com/watch?v=ZXWMhreGiAU) on this topic).
+Bittorrent swarms without any server back in 2010 (see [our old Google Tech Talk](https://www.youtube.com/watch?v=ZXWMhreGiAU) on this topic). One of our operational trust browsing prototypes:
+![trust browser](https://user-images.githubusercontent.com/15870543/27395330-b5621bce-56af-11e7-9ee8-60edb4b0e091.png)
 
 Further reading:
 - Our work from 2004, [2-year in-depth measurement and analysis of Bittorrent (.pdf 25 pages)](http://www.pds.ewi.tudelft.nl/pubs/papers/report200407.pdf), largest measurement to date.  Covers eight months of the BitTorrent/Suprnova.org file sharing ecosystem. In particular, we show measurement results of the popularity and the availability of BitTorrent, of its download performance, of the content lifetime, and of the structure of the community responsible for verifying uploaded content. 
