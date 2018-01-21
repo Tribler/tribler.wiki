@@ -6,6 +6,8 @@
 - Earn _seeding_ tokens
 - Reward content creators
 
+![Tribler Search V7.0](https://forum.tribler.org/uploads/default/original/1X/5647cea951c888736c2f4c78e012096700805088.png)
+
 Tribler is a Bittorrent-compatible alternative to Youtube.
 It is designed to protect your privacy, build a web-of-trust, be attack-resilient, and
 reward content creators directly.
