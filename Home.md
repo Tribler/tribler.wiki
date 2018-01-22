@@ -12,7 +12,7 @@ reward content creators directly.
 We are building a micro-economy without banks, without advertisers,
 and without any government.
 Together [with Harvard University](http://news.harvard.edu/gazette/story/2007/08/creating-a-computer-currency/), the Tribler team deployed one of the first
-fully distributed ledgers in August 2007, see [BBC News coverge]() and a [New Scientist article](http://www.newscientist.com/article/dn12565-bandwidth-could-be-a-new-global-currency.html).
+fully distributed ledgers in August 2007, see [BBC News coverge](http://news.bbc.co.uk/2/hi/technology/6971904.stm) and a [New Scientist article](http://www.newscientist.com/article/dn12565-bandwidth-could-be-a-new-global-currency.html).
 In coming years we will further expand our micro-economy based on _bandwidth tokens_.
 We aim to become the key place where audiences find their torrents, creative talents
 get discovered, and artists get financial rewards from their fans.
@@ -106,7 +106,7 @@ Still, Tribler manages to remain fully backwards compatible with BitTorrent. [Th
 Note that [the 2006-2009 Tribler protocol specification (.pdf 47 pages)](http://svn.tribler.org/bt2-design/proto-spec-unified/trunk/proto-spec-current.pdf) is now mostly outdated, as we switched to our new synchronization protocol called Dispersy (see below).
 
 Trust in social media content is essential for a sustainable ecosystem.
-We introduced channels of Bittorrent swarms in 200? with the Tribler 4.x release.
+We introduced channels of Bittorrent swarms [in 2009](https://www.tribler.org/LivePlaylists/) with the Tribler 4.x release.
 Each user can vote on channels to increase their visibility and tell everybody the
 channel owner is not a spammer and not spreading fake items.
 The reputation of both the voters and channel owner are important.
@@ -137,7 +137,7 @@ Further reading for developers:
 ## Our primitive 2007 distributed ledger and Trustchain (2012)
 
 
-We deployed one of the worlds first fully distributed ledgers in August of 2007. 
+We deployed one of the worlds first fully distributed ledgers in August of [2007](http://news.bbc.co.uk/2/hi/technology/6971904.stm). 
 For over a decade we meticulously measured, analysed, improved, and enhanced this live system. 
 Today it defines the state-of-the-art in blockchain research, but in the early days it barely functioned at all.
 A total of five Ph.D. students of Delft contributed key parts and upgrades.
