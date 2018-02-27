@@ -47,7 +47,7 @@ This wiki page contains our main technical documentation, highlights:
 |Blockchain: [earn credits with seeding](https://github.com/Tribler/tribler/issues/1842) on Kodi-like devices| Bohao Zhang |
 |[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/2571); anon compatible| Ewout Bongers |
 |Walker infrastructure with [48 NAT boxes and automated NAT puncturing analysis](https://github.com/Tribler/tribler/issues/2754) |Remko Naber|
-|documentation: [IETF RFC writeup](https://github.com/Tribler/tribler/issues/2087) of Trustchain | Stijn van Schooten |
+|[crowdsourcing of rich metadata](https://github.com/Tribler/tribler/issues/2455) | Stijn van Schooten |
 |self-sovereign identity+trust: [overview](https://github.com/Tribler/tribler/issues/2682), [biometric validation](https://github.com/Tribler/tribler/issues/2812), boosted [privacy](https://github.com/Tribler/tribler/issues/3013), and [voting pass](https://github.com/Tribler/tribler/issues/2918) | 8 students |
 |Understanding the impact of [latency from Tor-like tunnels on Libtorrent](https://github.com/Tribler/tribler/issues/2620) throughput | Vadim |
 |Determine popularity+age of content with spam and attack resilience, [swarm size community](https://github.com/Tribler/tribler/issues/2783) | Chengxin Ma |
