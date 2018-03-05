@@ -41,9 +41,10 @@ This wiki page contains our main technical documentation, highlights:
 |               Topic and open Github issue                         |   Researcher  |
 | ----------------------------------------------------------------- | ------------- |
 |[Transitive trust based on blockchain constructs](https://github.com/Tribler/tribler/issues/2894)|Quinten Stokkink|
-|[Blockchain-regulated marketplace](https://github.com/Tribler/tribler/issues/2559) for bandwidth credits| Martijn de Vos |
 |[Towards global consensus on trust](https://github.com/Tribler/tribler/issues/3357) within the Tribler micro-economy | Jan-Gerrit Harms |
-|[decentral market trading with privacy for traders](https://github.com/Tribler/tribler/issues/2887) and spam-resilience |Bas ijzendoorn|
+|[Blockchain-regulated marketplace for bandwidth credits](https://github.com/Tribler/tribler/issues/2559) | Martijn de Vos |
+|Decentral market primitives: [market order and execution engine fairness](#3486) | Marc Juchli  |
+|Decentral market: [privacy for traders and spam-resilience](https://github.com/Tribler/tribler/issues/2887) |Bas ijzendoorn|
 |Blockchain: [earn credits with seeding](https://github.com/Tribler/tribler/issues/1842) on Kodi-like devices| Bohao Zhang |
 |[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/2571); anon compatible| Ewout Bongers |
 |Walker infrastructure with [48 NAT boxes and automated NAT puncturing analysis](https://github.com/Tribler/tribler/issues/2754) |Remko Naber|
