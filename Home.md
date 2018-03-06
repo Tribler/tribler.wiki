@@ -303,6 +303,7 @@ Further reading:
 
 ## Tribler history
 
+* 2018: Release of Tribler 7
 * 2017: First live tests with decentral marketplace 
 * 2016: New blockchain deployment testing
 * 2014: Test network goes live for anonymous Tor-like downloading (not connected in any with with 'the' Tor project)
