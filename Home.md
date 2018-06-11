@@ -53,7 +53,7 @@ This wiki page contains our main technical documentation, highlights:
 |Low-level debugging of [Tor-like tunnels on Libtorrent](https://github.com/Tribler/tribler/issues/2620) and [performance in general](https://github.com/Tribler/tribler/issues/2548) | Vadim |
 |Determine popularity+age of content with spam and attack resilience, [swarm size community](https://github.com/Tribler/tribler/issues/2783) | Chengxin Ma |
 |[Adversarial search](https://github.com/Tribler/tribler/issues/2547): blockchain-based spam resilience in Youtube-like systems|Jelle Licht|
-|[Secure hardware storage](https://github.com/Tribler/tribler/issues/3064) of keys using PUF hardware| Ade Ade Setyawan Sajim |
+|[Autonomous self-replicating code](https://github.com/Tribler/tribler/issues/2925) buy servers with Bitcoins | 4 students|
 | Prototype projects "Blockchain Engineering" Master course around [threshold encryption, trustchain, self-sovereign ID, etc](https://github.com/Tribler/tribler/issues?q=is%3Aissue++label%3A%22MSc+course+work%22) | 45 master students |
 
 Open projects for new TUDelft master thesis students: Tor-like streaming, self-sovereign identity and authentication on Android, relevance ranking of search results (+swarm popularity), perfect metadata through distributed crowdsourcing, self-reinforcing trust, and perfect network connectivity using NAT/Firewall traversal.
@@ -63,6 +63,7 @@ Speculative projects with long-term focus: [prediction market for climate change
 | ----------------------------------------------------------------- | ------------- |
 |[Bottom-up consensus model with full scalability](https://github.com/Tribler/tribler/issues/2457) using checkpointing |Kelong Cong|
 |PageRank-like trust model with [Sybil-attack resilience](https://github.com/Tribler/tribler/issues/1844)| Pim Otte |
+|[Secure hardware storage](https://github.com/Tribler/tribler/issues/3064) of keys using PUF hardware| Ade Ade Setyawan Sajim |
 |[Incremental PageRank-like trust model for computational efficiency](https://github.com/Tribler/tribler/issues/2805) | Peiteng |
 |Blockchain: [self-reinforcing trust](https://github.com/Tribler/tribler/issues/2533) with collection of credit records | Pim Veldhuisen |
 |[Fast anonymous streaming](https://github.com/Tribler/tribler/issues/1882) with Tor-like onion routing| |
@@ -72,7 +73,6 @@ Speculative projects with long-term focus: [prediction market for climate change
 |Connecting banks to decentral markets through PSD2 open APIs |Kypianou|
 |Crowdsourcing and investments|Bart Gout|
 |re-use our decentral market platform for real-world business case, [crowdsourcing real-estate](https://github.com/Tribler/tribler/issues/2606) | 4 bsc students |
-|[Autonomous self-replicating code](https://github.com/Tribler/tribler/issues/2925) buy servers with Bitcoins | 3 students|
 | Establish + Real-time display of [Blockchain trust](https://github.com/Tribler/tribler/issues/2905) | 20 Context project students |
 
 ## Aim: solving trust
