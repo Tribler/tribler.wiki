@@ -45,6 +45,7 @@ This wiki page contains our main technical documentation, highlights:
 |[Blockchain-regulated marketplace for bandwidth credits](https://github.com/Tribler/tribler/issues/2559) | Martijn de Vos |
 |Decentral market primitives: [market order and execution engine fairness](https://github.com/Tribler/tribler/issues/3486) | Marc Juchli  |
 |Decentral market: [privacy for traders and spam-resilience](https://github.com/Tribler/tribler/issues/2887) |Bas ijzendoorn|
+|Distributed Apps: [autonomous code execution using IPv8 plugins](https://github.com/Tribler/tribler/issues/2943) | Mitchell Olsthoorn |
 |Blockchain: [earn credits with seeding](https://github.com/Tribler/tribler/issues/1842) on Kodi-like devices| Bohao Zhang |
 |[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/2571); anon compatible| Ewout Bongers |
 |Walker infrastructure with [48 NAT boxes and automated NAT puncturing analysis](https://github.com/Tribler/tribler/issues/2754) |Remko Naber|
