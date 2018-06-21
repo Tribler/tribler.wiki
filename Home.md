@@ -40,6 +40,7 @@ This wiki page contains our main technical documentation, highlights:
 
 |               Topic and open Github issue                         |   Researcher  |
 | ----------------------------------------------------------------- | ------------- |
+|[Incremental PageRank-based trust model](https://github.com/Tribler/tribler/issues/2805) for attack-resilience| Alexander Stannat |
 |[Transitive trust based on blockchain constructs](https://github.com/Tribler/tribler/issues/2894)|Quinten Stokkink|
 |[Towards global consensus on trust](https://github.com/Tribler/tribler/issues/3357) within the Tribler micro-economy | Jan-Gerrit Harms |
 |[Blockchain-regulated marketplace for bandwidth credits](https://github.com/Tribler/tribler/issues/2559) | Martijn de Vos |
@@ -65,7 +66,6 @@ Speculative projects with long-term focus: [prediction market for climate change
 |[Bottom-up consensus model with full scalability](https://github.com/Tribler/tribler/issues/2457) using checkpointing |Kelong Cong|
 |PageRank-like trust model with [Sybil-attack resilience](https://github.com/Tribler/tribler/issues/1844)| Pim Otte |
 |[Secure hardware storage](https://github.com/Tribler/tribler/issues/3064) of keys using PUF hardware| Ade Ade Setyawan Sajim |
-|[Incremental PageRank-like trust model for computational efficiency](https://github.com/Tribler/tribler/issues/2805) | Peiteng |
 |Blockchain: [self-reinforcing trust](https://github.com/Tribler/tribler/issues/2533) with collection of credit records | Pim Veldhuisen |
 |[Fast anonymous streaming](https://github.com/Tribler/tribler/issues/1882) with Tor-like onion routing| |
 |[Attack-resilient social media](https://github.com/Tribler/tribler/issues/2231) on mobile devices, using LibTribler|Paul Brussee|
