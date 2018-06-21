@@ -43,7 +43,7 @@ This wiki page contains our main technical documentation, highlights:
 |[Incremental PageRank-based trust model](https://github.com/Tribler/tribler/issues/2805) for attack-resilience| Alexander Stannat |
 |[Transitive trust based on blockchain constructs](https://github.com/Tribler/tribler/issues/2894)|Quinten Stokkink|
 |[Towards global consensus on trust](https://github.com/Tribler/tribler/issues/3357) within the Tribler micro-economy | Jan-Gerrit Harms |
-|[Blockchain-regulated marketplace for bandwidth credits](https://github.com/Tribler/tribler/issues/2559) | Martijn de Vos |
+| A [live token economy](https://github.com/Tribler/tribler/issues/3337) and distributed [marketplace for bandwidth tokens](https://github.com/Tribler/tribler/issues/2559) | Martijn de Vos |
 |Decentral market primitives: [market order and execution engine fairness](https://github.com/Tribler/tribler/issues/3486) | Marc Juchli  |
 |Decentral market: [privacy for traders and spam-resilience](https://github.com/Tribler/tribler/issues/2887) |Bas ijzendoorn|
 |Distributed Apps: [autonomous code execution using IPv8 plugins](https://github.com/Tribler/tribler/issues/2943) | Mitchell Olsthoorn |
