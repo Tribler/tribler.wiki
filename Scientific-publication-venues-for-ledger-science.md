@@ -8,3 +8,5 @@ Specifically on distributed ledgers or networking:
 - November 30 2018, https://networking.ifip.org/2019/images/data/20180517_CfP_Networking_2019.pdf
 - October 8 2018, http://www.ipdps.org/ipdps2019/2019-call-for-papers.html
 - January 10 2019, https://www.usenix.org/conference/atc19/call-for-papers
+
+More CFP: http://www.wikicfp.com/cfp/call?conference=blockchain
