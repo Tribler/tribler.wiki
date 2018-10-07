@@ -2,7 +2,7 @@ Specifically on distributed ledgers or networking:
 
 - May 31 2018, https://www.usenix.org/conference/nsdi19/call-for-papers
 - September 24 2018, https://www.cas-blockchain-certification.com/en/cfp-acm-sac-track-dapp
-- September 25 2018, https://fc19.ifca.ai/cfp.html
+- September 25 2018, [new blockchain track, Financial Cryptography and Data Security 2019](https://fc19.ifca.ai/cfp.html)
 - October 8 2018, http://www.ipdps.org/ipdps2019/2019-call-for-papers.html
 - October 31 2018, http://www.cryblock.org/index.html
 - November 8 2018,  [2019 IEEE International Conference on Decentralized Applications and Infrastructures (DAPPCON 2019)](https://dappcon.net/)
