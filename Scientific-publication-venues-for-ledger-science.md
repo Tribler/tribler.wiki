@@ -3,10 +3,14 @@ Specifically on distributed ledgers or networking:
 - May 31 2018, https://www.usenix.org/conference/nsdi19/call-for-papers
 - September 24 2018, https://www.cas-blockchain-certification.com/en/cfp-acm-sac-track-dapp
 - September 25 2018, https://fc19.ifca.ai/cfp.html
+- October 8 2018, http://www.ipdps.org/ipdps2019/2019-call-for-papers.html
 - October 31 2018, http://www.cryblock.org/index.html
+- November 8 2018,  [2019 IEEE International Conference on Decentralized Applications and Infrastructures (DAPPCON 2019)](https://dappcon.net/)
 - November 12 2018, http://aamas2019.encs.concordia.ca/cfp.html
 - November 30 2018, https://networking.ifip.org/2019/images/data/20180517_CfP_Networking_2019.pdf
-- October 8 2018, http://www.ipdps.org/ipdps2019/2019-call-for-papers.html
+- December 7 2018, [2019 IEEE International Conference on Blockchain and Cryptocurrency (ICBC 2019)](http://icbc2019.ieee-icbc.org/)
 - January 10 2019, https://www.usenix.org/conference/atc19/call-for-papers
 
+Journal special issues:
+ - November 15 2018, [Pervasive and Mobile Computing: Special issue on Blockchain Technology and Applications](https://www.journals.elsevier.com/pervasive-and-mobile-computing/call-for-papers/special-issue-on-blockchain-technology-and-applications)
 More CFP: http://www.wikicfp.com/cfp/call?conference=blockchain
