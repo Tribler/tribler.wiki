@@ -42,19 +42,13 @@ This wiki page contains our main technical documentation, highlights:
 | ----------------------------------------------------------------- | ------------- |
 |[Incremental PageRank-based trust model](https://github.com/Tribler/tribler/issues/2805) for attack-resilience| Alexander Stannat |
 |[Transitive trust based on blockchain constructs](https://github.com/Tribler/tribler/issues/2894)|Quinten Stokkink|
-|[Towards global consensus on trust](https://github.com/Tribler/tribler/issues/3357) within the Tribler micro-economy | Jan-Gerrit Harms |
+|Youtube-like scale: [Gigachannels with 1 billion magnet links](https://github.com/Tribler/tribler/issues/3971) | Vadim |
 | A [live token economy](https://github.com/Tribler/tribler/issues/3337) and distributed [marketplace for bandwidth tokens](https://github.com/Tribler/tribler/issues/2559) | Martijn de Vos |
-|Decentral market primitives: [market order and execution engine fairness](https://github.com/Tribler/tribler/issues/3486) | Marc Juchli  |
-|Decentral market: [privacy for traders and spam-resilience](https://github.com/Tribler/tribler/issues/2887) |Bas ijzendoorn|
 |Distributed Apps: [autonomous code execution using IPv8 plugins](https://github.com/Tribler/tribler/issues/2943) | Mitchell Olsthoorn |
-|Blockchain: [earn credits with seeding](https://github.com/Tribler/tribler/issues/1842) on Kodi-like devices| Bohao Zhang |
 |[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/2571); anon compatible| Ewout Bongers |
 |Walker infrastructure with [48 NAT boxes and automated NAT puncturing analysis](https://github.com/Tribler/tribler/issues/2754) |Remko Naber|
-|[crowdsourcing of rich metadata](https://github.com/Tribler/tribler/issues/2455) | Stijn van Schooten |
 |self-sovereign identity+trust: [overview](https://github.com/Tribler/tribler/issues/2682), [biometric validation](https://github.com/Tribler/tribler/issues/2812), boosted [privacy](https://github.com/Tribler/tribler/issues/3013), and [voting pass](https://github.com/Tribler/tribler/issues/2918) | 8 students |
 |Low-level debugging of [Tor-like tunnels on Libtorrent](https://github.com/Tribler/tribler/issues/2620) and [performance in general](https://github.com/Tribler/tribler/issues/2548) | Vadim |
-|Determine popularity+age of content with spam and attack resilience, [swarm size community](https://github.com/Tribler/tribler/issues/2783) | Chengxin Ma |
-|[Adversarial search](https://github.com/Tribler/tribler/issues/2547): blockchain-based spam resilience in Youtube-like systems|Jelle Licht|
 |[Autonomous self-replicating code](https://github.com/Tribler/tribler/issues/2925) buy servers with Bitcoins | 4 students|
 | Prototype projects "Blockchain Engineering" Master course around [threshold encryption, trustchain, self-sovereign ID, etc](https://github.com/Tribler/tribler/issues?q=is%3Aissue++label%3A%22MSc+course+work%22) | 45 master students |
 
@@ -65,11 +59,18 @@ Speculative projects with long-term focus: [prediction market for climate change
 | ----------------------------------------------------------------- | ------------- |
 |[Bottom-up consensus model with full scalability](https://github.com/Tribler/tribler/issues/2457) using checkpointing |Kelong Cong|
 |PageRank-like trust model with [Sybil-attack resilience](https://github.com/Tribler/tribler/issues/1844)| Pim Otte |
+|[Towards global consensus on trust](https://github.com/Tribler/tribler/issues/3357) within the Tribler micro-economy | Jan-Gerrit Harms |
+|Decentral market primitives: [market order and execution engine fairness](https://github.com/Tribler/tribler/issues/3486) | Marc Juchli  |
+|Decentral market: [privacy for traders and spam-resilience](https://github.com/Tribler/tribler/issues/2887) |Bas ijzendoorn|
 |[Secure hardware storage](https://github.com/Tribler/tribler/issues/3064) of keys using PUF hardware| Ade Ade Setyawan Sajim |
 |Blockchain: [self-reinforcing trust](https://github.com/Tribler/tribler/issues/2533) with collection of credit records | Pim Veldhuisen |
 |[Fast anonymous streaming](https://github.com/Tribler/tribler/issues/1882) with Tor-like onion routing| |
 |[Attack-resilient social media](https://github.com/Tribler/tribler/issues/2231) on mobile devices, using LibTribler|Paul Brussee|
 |Blockchain walker with attack-resilience and integrated NAT puncturing, [trusted peer discovery](https://github.com/Tribler/tribler/issues/2623) |Changliang|
+|Blockchain: [earn credits with seeding](https://github.com/Tribler/tribler/issues/1842) on Kodi-like devices| Bohao Zhang |
+|[crowdsourcing of rich metadata](https://github.com/Tribler/tribler/issues/2455) | Stijn van Schooten |
+|Determine popularity+age of content with spam and attack resilience, [swarm size community](https://github.com/Tribler/tribler/issues/2783) | Chengxin Ma |
+|[Adversarial search](https://github.com/Tribler/tribler/issues/2547): blockchain-based spam resilience in Youtube-like systems|Jelle Licht|
 |Scalability: [donating TeraBytes](https://github.com/Tribler/tribler/issues/21) to crowdsourcing projects| Wouter Smit |
 |Connecting banks to decentral markets through PSD2 open APIs |Kypianou|
 |Crowdsourcing and investments|Bart Gout|
