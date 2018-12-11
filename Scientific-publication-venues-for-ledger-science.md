@@ -10,6 +10,7 @@ Specifically on distributed ledgers or networking:
 - November 30 2018, https://networking.ifip.org/2019/images/data/20180517_CfP_Networking_2019.pdf
 - December 7 2018, [2019 IEEE International Conference on Blockchain and Cryptocurrency (ICBC 2019)](http://icbc2019.ieee-icbc.org/)
 - January 10 2019, https://www.usenix.org/conference/atc19/call-for-papers
+- May 17, 2019, [ACM/IFP Middleware](http://2018.middleware-conference.org/index.php/call-for-regular-papers/)
 
 Journal special issues:
  - November 15 2018, [Pervasive and Mobile Computing: Special issue on Blockchain Technology and Applications](https://www.journals.elsevier.com/pervasive-and-mobile-computing/call-for-papers/special-issue-on-blockchain-technology-and-applications)
