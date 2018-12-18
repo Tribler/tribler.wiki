@@ -1,6 +1,10 @@
+Broad and for systems research in general:
+- January 10 2019, https://www.usenix.org/conference/atc19/call-for-papers
+- May 31 2019, https://www.usenix.org/conference/nsdi19/call-for-papers
+- October 1 2019, [Eurosys, European Conference on Computer Systems 2019](https://www.eurosys2019.org/call-for-papers/)
+
 Specifically on distributed ledgers or networking:
 
-- May 31 2018, https://www.usenix.org/conference/nsdi19/call-for-papers
 - September 24 2018, https://www.cas-blockchain-certification.com/en/cfp-acm-sac-track-dapp
 - September 25 2018, [new blockchain track, Financial Cryptography and Data Security 2019](https://fc19.ifca.ai/cfp.html)
 - October 8 2018, http://www.ipdps.org/ipdps2019/2019-call-for-papers.html
@@ -9,7 +13,6 @@ Specifically on distributed ledgers or networking:
 - November 12 2018, http://aamas2019.encs.concordia.ca/cfp.html
 - November 30 2018, https://networking.ifip.org/2019/images/data/20180517_CfP_Networking_2019.pdf
 - December 7 2018, [2019 IEEE International Conference on Blockchain and Cryptocurrency (ICBC 2019)](http://icbc2019.ieee-icbc.org/)
-- January 10 2019, https://www.usenix.org/conference/atc19/call-for-papers
 - January 12, 2019, [IEEE ICDCS 2019](https://theory.utdallas.edu/ICDCS2019/)
 - May 17, 2019, [ACM/IFP Middleware 2019](http://2018.middleware-conference.org/index.php/call-for-regular-papers/)
 
