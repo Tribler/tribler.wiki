@@ -14,6 +14,7 @@ Specifically on distributed ledgers or networking:
 - November 30 2018, https://networking.ifip.org/2019/images/data/20180517_CfP_Networking_2019.pdf
 - December 7 2018, [2019 IEEE International Conference on Blockchain and Cryptocurrency (ICBC 2019)](http://icbc2019.ieee-icbc.org/)
 - January 12, 2019, [IEEE ICDCS 2019](https://theory.utdallas.edu/ICDCS2019/)
+- January 15, 2019, [Tokenomics 2019](http://www.tokenomics2019.org/tokenomics/infoauthors/callforpapers)
 - May 17, 2019, [ACM/IFP Middleware 2019](http://2018.middleware-conference.org/index.php/call-for-regular-papers/)
 
 Journal special issues:
