@@ -42,7 +42,7 @@ This wiki page contains our main technical documentation, highlights:
 | ----------------------------------------------------------------- | ------------- |
 |[Incremental PageRank-based trust model](https://github.com/Tribler/tribler/issues/2805) for attack-resilience|Alexander Stannat|
 |[Real-time updates to the trust model and visualisation](https://github.com/Tribler/tribler/issues/10) of random walks| Can Umut|
-|Making Trustchain scale to enterprise level [with a large stess testing experiment](https://github.com/Tribler/tribler/issues/4140) |Bulat|
+|Making Trustchain scale to enterprise level [with a large stress testing experiment](https://github.com/Tribler/tribler/issues/4140) |Bulat Nasrulin|
 |IPv8 attack resilient overlay: [Sybil-resilience through latency-based shadow-banning](https://github.com/Tribler/tribler/issues/2541)|Quinten Stokkink|
 |Youtube-like scale: [Gigachannels with 1 billion magnet links](https://github.com/Tribler/tribler/issues/3971) |Vadim|
 | A [live token economy](https://github.com/Tribler/tribler/issues/3337) and distributed [marketplace for bandwidth tokens](https://github.com/Tribler/tribler/issues/2559) |Martijn de Vos|
