@@ -40,18 +40,19 @@ This wiki page contains our main technical documentation, highlights:
 
 |               Topic and open Github issue                         |   Researcher  |
 | ----------------------------------------------------------------- | ------------- |
-|[Incremental PageRank-based trust model](https://github.com/Tribler/tribler/issues/2805) for attack-resilience| Alexander Stannat |
+|[Incremental PageRank-based trust model](https://github.com/Tribler/tribler/issues/2805) for attack-resilience|Alexander Stannat|
+|Making Trustchain scale to enterprise level [with a large stess testing experiment](https://github.com/Tribler/tribler/issues/4140) |Bulat|
 |IPv8 attack resilient overlay with [Sybil-resilience through latency-based shadow-banning](https://github.com/Tribler/tribler/issues/2541)|Quinten Stokkink|
-|Youtube-like scale: [Gigachannels with 1 billion magnet links](https://github.com/Tribler/tribler/issues/3971) | Vadim |
-| A [live token economy](https://github.com/Tribler/tribler/issues/3337) and distributed [marketplace for bandwidth tokens](https://github.com/Tribler/tribler/issues/2559) | Martijn de Vos |
-|Distributed Apps: [autonomous code execution using IPv8 plugins](https://github.com/Tribler/tribler/issues/2943) | Mitchell Olsthoorn |
-| Financial Engineering: [decentralised non-profit payment services](https://github.com/Tribler/tribler/issues/4044) | Jetse Brouwer |
-|[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/2571); anon compatible| Ewout Bongers |
+|Youtube-like scale: [Gigachannels with 1 billion magnet links](https://github.com/Tribler/tribler/issues/3971) |Vadim|
+| A [live token economy](https://github.com/Tribler/tribler/issues/3337) and distributed [marketplace for bandwidth tokens](https://github.com/Tribler/tribler/issues/2559) |Martijn de Vos|
+|Distributed Apps: [autonomous code execution using IPv8 plugins](https://github.com/Tribler/tribler/issues/2943) |Mitchell Olsthoorn|
+| Financial Engineering: [decentralised non-profit payment services](https://github.com/Tribler/tribler/issues/4044) |Jetse Brouwer|
+|[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/2571); anon compatible|Ewout Bongers|
 |Walker infrastructure with [48 NAT boxes and automated NAT puncturing analysis](https://github.com/Tribler/tribler/issues/2754) |Remko Naber|
-|self-sovereign identity+trust: [overview](https://github.com/Tribler/tribler/issues/2682), [biometric validation](https://github.com/Tribler/tribler/issues/2812), boosted [privacy](https://github.com/Tribler/tribler/issues/3013), and [voting pass](https://github.com/Tribler/tribler/issues/2918) | 8 students |
-|Low-level debugging of [Tor-like tunnels on Libtorrent](https://github.com/Tribler/tribler/issues/2620) and [performance in general](https://github.com/Tribler/tribler/issues/2548) | Vadim |
-|[Autonomous self-replicating code](https://github.com/Tribler/tribler/issues/2925) buy servers with Bitcoins | 4 students|
-| Prototype projects "Blockchain Engineering" Master course around [threshold encryption, trustchain, self-sovereign ID, etc](https://github.com/Tribler/tribler/issues?q=is%3Aissue++label%3A%22MSc+course+work%22) | 45 master students |
+|self-sovereign identity+trust: [overview](https://github.com/Tribler/tribler/issues/2682), [biometric validation](https://github.com/Tribler/tribler/issues/2812), boosted [privacy](https://github.com/Tribler/tribler/issues/3013), and [voting pass](https://github.com/Tribler/tribler/issues/2918) |8 students|
+|Low-level debugging of [Tor-like tunnels on Libtorrent](https://github.com/Tribler/tribler/issues/2620) and [performance in general](https://github.com/Tribler/tribler/issues/2548) |Vadim|
+|[Autonomous self-replicating code](https://github.com/Tribler/tribler/issues/2925) buy servers with Bitcoins |4 students|
+| Prototype projects "Blockchain Engineering" Master course around [threshold encryption, trustchain, self-sovereign ID, etc](https://github.com/Tribler/tribler/issues?q=is%3Aissue++label%3A%22MSc+course+work%22) |45 master students|
 
 Open projects for new TUDelft master thesis students: Tor-like streaming, self-sovereign identity and authentication on Android, relevance ranking of search results (+swarm popularity), perfect metadata through distributed crowdsourcing, self-reinforcing trust, and perfect network connectivity using NAT/Firewall traversal.
 Speculative projects with long-term focus: [prediction market for climate change](https://github.com/Tribler/tribler/issues/2882). A [market designed against](https://www.google.nl/search?q=anti+hft) frontrunners and high-frequency trading abusers in general.
