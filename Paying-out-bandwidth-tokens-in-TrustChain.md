@@ -17,6 +17,8 @@ D ----- R1 ----- R2 ----- E
 
 If all nodes start with a balance of zero, the final token balances look like this: `D`: -500MB, `R1`: 200MB, `R2`: 200MB, `E`: 100MB. Note that the relays are rewarded for handling both incoming and outgoing traffic. The exit node is (only) rewarded for processing incoming traffic in the darknet.
 
+When browsing the trust graph in Tribler, you will see that there are MBs taken, since you are getting paid first and then transfer a part of this payout the subsequent hop in the circuit. Also note that for every payout, there are two TrustChain transaction created: one where you counter-sign a transaction with incoming tokens and one where you transfer these tokens to the next hop in the circuit. We aim to improve this mechanism and the way we visualize contributions to the Tribler network, based on the feedback of users.
+
 The example given above assumes a simple data circuit. Payouts in end-to-end encrypted circuits proceed slightly different. Since these e2e-circuits consists of a circuit part initiated by the downloader and a circuit part initiated by the seeder and since the downloader does not know the length of the circuit initiated by the seeder, they only pay for a single hop on the side of the seeder.
 
 Open issues of the payout mechanism are described in https://github.com/Tribler/tribler/issues/4255.
