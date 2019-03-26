@@ -4,7 +4,8 @@ Broad and for systems research in general:
 - October 1 2019, [Eurosys, European Conference on Computer Systems 2019](https://www.eurosys2019.org/call-for-papers/)
 
 Specifically on distributed ledgers or networking:
-- May 10, 2019, [ACM/IFP Middleware 2019](http://2019.middleware-conference.org/research.html)
+- June 30 2019, [11th IEEE International Workshop on  Information Forensics and Security](http://wifs2019.tudelft.nl/) WIFS at Delft
+- May 10 2019, [ACM/IFP Middleware 2019](http://2019.middleware-conference.org/research.html)
 - September 24 2018, https://www.cas-blockchain-certification.com/en/cfp-acm-sac-track-dapp
 - September 25 2018, [new blockchain track, Financial Cryptography and Data Security 2019](https://fc19.ifca.ai/cfp.html)
 - October 8 2018, http://www.ipdps.org/ipdps2019/2019-call-for-papers.html
