@@ -6,6 +6,7 @@ Broad and for systems research in general:
 
 Specifically on distributed ledgers or networking:
 - June 30 2019, [11th IEEE International Workshop on  Information Forensics and Security](http://wifs2019.tudelft.nl/) WIFS at Delft
+- May 24 2019, [Advances in Financial Technologies](https://aft.acm.org/?page_id=16)
 - May 10 2019, [ACM/IFP Middleware 2019](http://2019.middleware-conference.org/research.html)
 - September 24 2018, https://www.cas-blockchain-certification.com/en/cfp-acm-sac-track-dapp
 - September 25 2018, [new blockchain track, Financial Cryptography and Data Security 2019](https://fc19.ifca.ai/cfp.html)
