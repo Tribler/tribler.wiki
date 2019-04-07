@@ -5,6 +5,7 @@ Broad and for systems research in general:
 - October 1 2019, [Eurosys, European Conference on Computer Systems 2019](https://www.eurosys2019.org/call-for-papers/)
 
 Specifically on distributed ledgers or networking:
+- April 15 2019, [Crypto Valley Conference](https://www.cryptovalleyconference.com/technology-call-for-papers)
 - June 30 2019, [11th IEEE International Workshop on  Information Forensics and Security](http://wifs2019.tudelft.nl/) WIFS at Delft
 - May 24 2019, [Advances in Financial Technologies](https://aft.acm.org/?page_id=16)
 - May 10 2019, [ACM/IFP Middleware 2019](http://2019.middleware-conference.org/research.html)
