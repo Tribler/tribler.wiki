@@ -44,6 +44,7 @@ This wiki page contains our main technical documentation, highlights:
 |[Real-time updates to the trust model and visualisation](https://github.com/Tribler/tribler/issues/10) of random walks| Can Umut|
 |Making Trustchain scale to enterprise level [with a large stress testing experiment](https://github.com/Tribler/tribler/issues/4140) |Bulat Nasrulin|
 |IPv8 resilient overlay: [Sybil-resilience through latency-based shadow-banning](https://github.com/Tribler/tribler/issues/2541)|Quinten Stokkink|
+|[Universal wallet](https://github.com/Tribler/tribler/issues/4461) for identity, attestations, and money|Tim Speelman|
 |Youtube-like scale: [Gigachannels with 1 billion magnet links](https://github.com/Tribler/tribler/issues/3971) |Vadim|
 | A [live token economy](https://github.com/Tribler/tribler/issues/3337) and distributed [marketplace for bandwidth tokens](https://github.com/Tribler/tribler/issues/2559) |Martijn de Vos|
 |Distributed Apps: [autonomous code execution using IPv8 plugins](https://github.com/Tribler/tribler/issues/2943) |Mitchell Olsthoorn|
