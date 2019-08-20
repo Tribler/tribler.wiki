@@ -40,7 +40,7 @@ This wiki page contains our main technical documentation, highlights:
 
 |               Topic and open Github issue                         |   Researcher  |
 | ----------------------------------------------------------------- | ------------- |
-|[Incremental PageRank-based trust model](https://github.com/Tribler/tribler/issues/2805) for attack-resilience|Alexander Stannat|
+|[Deceptively simple trust model](https://github.com/Tribler/tribler/issues/4481) |Alexander Stannat|
 |[Real-time updates to the trust model and visualisation](https://github.com/Tribler/tribler/issues/10) of random walks| Can Umut|
 |Making Trustchain scale to enterprise level [with a large stress testing experiment](https://github.com/Tribler/tribler/issues/4140) |Bulat Nasrulin|
 |IPv8 resilient overlay: [Sybil-resilience through latency-based shadow-banning](https://github.com/Tribler/tribler/issues/2541)|Quinten Stokkink|
