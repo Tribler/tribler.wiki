@@ -5,6 +5,9 @@ Broad and for systems research in general:
 - October 1 2019, [Eurosys, European Conference on Computer Systems 2019](https://www.eurosys2019.org/call-for-papers/)
 
 Specifically on distributed ledgers or networking:
+- January 6, 2020, [IFIP Networking 2020](https://networking.ifip.org/2020/)
+
+Prior events:
 - ~~April 15 2019, [Crypto Valley Conference](https://www.cryptovalleyconference.com/technology-call-for-papers)~~ (quality of the proceedings is not high, marketing-oriented)
 - June 30 2019, [11th IEEE International Workshop on  Information Forensics and Security](http://wifs2019.tudelft.nl/) WIFS at Delft
 - May 24 2019, [Advances in Financial Technologies](https://aft.acm.org/?page_id=16)
