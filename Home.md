@@ -309,14 +309,16 @@ Further reading:
 
 ## Tribler history
 
-* 2019: Release of Gigachannels, IPv8, and Python3 compatibility
+* 2019: Release of Gigachannels and Python3 compatibility
 * 2018: Release of Tribler 7
+* 2017: Release of IPv8 digital identity framework, successor of Dispersy
 * 2017: First live tests with decentral marketplace 
 * 2016: New blockchain deployment testing
 * 2014: Test network goes live for anonymous Tor-like downloading (not connected in any with with 'the' Tor project)
 * 2013: Anonymous Tor-like download trial
 * 2012: Tribler Mobile live streaming from a phone camera
 * 2011: Libswift accepted as an upcoming IETF Internet Standard
+* 2010: Release of Dispersy network overlay framework
 * 2010: [Splash](https://repository.tudelft.nl/islandora/object/uuid:52b586ea-6144-4b4e-a5a1-b05255ce493a/datastream/OBJ) framework for data synchronization tested
 * 2010: Wikipedia.org uses our technology for live trial
 * 2009: Large HD streaming trial with BBC
