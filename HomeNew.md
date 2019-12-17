@@ -6,8 +6,6 @@ An alternative to the misinformation of Youtube, their greed and continuous atte
 |                      |       Youtube      |       D.Tube       |   **_Tribler_**    |
 | -------------------- | :----------------: | :----------------: | :----------------: |
 | HD streaming         | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Fast content search  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
-| Recommend content    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
 |artificial intelligence| :heavy_check_mark: |        :x:         | :heavy_check_mark: |
 | earn tokens          |        :x:         | :heavy_check_mark: | :heavy_check_mark: |
 | fully decentralized  |        :x:         |        :x:         | :heavy_check_mark: |
