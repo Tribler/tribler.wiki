@@ -1,10 +1,21 @@
-# Tribler: trying to fix our broken Internet
+# Tribler: fixing our broken Internet
 
-We are offering an alternative for Youtube with:
-- Anonymous Tor-like downloads and fast search
-- Earn _seeding_ tokens
-- Reward content creators
+An alternative to the misinformation of Youtube, their greed and continuous attention grabbing.
 
+
+|                      |       Youtube      |       D.Tube       |   **_Tribler_**    |
+| -------------------- | :----------------: | :----------------: | :----------------: |
+| HD streaming         | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Fast content search  | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+| Recommend content    | :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark: |
+|artificial intelligence| :heavy_check_mark: |        :x:         | :heavy_check_mark: |
+| earn tokens          |        :x:         | :heavy_check_mark: | :heavy_check_mark: |
+| fully decentralized  |        :x:         |        :x:         | :heavy_check_mark: |
+| non-profit           |        :x:         |        :x:         | :heavy_check_mark: |
+| TOR-like privacy     |        :x:         |        :x:         | :heavy_check_mark: |
+|**ALL** money to artists|        :x:         |        :x:         | :heavy_check_mark: |
+
+    
 ![Tribler Search V7.0](https://forum.tribler.org/uploads/default/original/1X/5647cea951c888736c2f4c78e012096700805088.png)
 
 
