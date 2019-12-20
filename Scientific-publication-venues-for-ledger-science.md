@@ -3,6 +3,7 @@ Broad and for systems research in general:
 - May 16 2019, [DISC 2019](http://www.disc-conference.org/wp/disc2019/call-for-papers/)
 - May 31 2019, https://www.usenix.org/conference/nsdi19/call-for-papers
 - October 1 2019, [Eurosys, European Conference on Computer Systems 2019](https://www.eurosys2019.org/call-for-papers/)
+- August 25, 2019, [Conference on Innovative Data Systems Research (CIDR)](http://cidrdb.org/cidr2020/cfp.html)
 
 Specifically on distributed ledgers or networking:
 - January 6, 2020, [IFIP Networking 2020](https://networking.ifip.org/2020/)
