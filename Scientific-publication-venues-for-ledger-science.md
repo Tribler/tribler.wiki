@@ -1,14 +1,15 @@
 Broad and for systems research in general:
-- January 10 2019, https://www.usenix.org/conference/atc19/call-for-papers
-- May 16 2019, [DISC 2019](http://www.disc-conference.org/wp/disc2019/call-for-papers/)
-- May 31 2019, https://www.usenix.org/conference/nsdi19/call-for-papers
-- October 1 2019, [Eurosys, European Conference on Computer Systems 2019](https://www.eurosys2019.org/call-for-papers/)
-- August 25, 2019, [Conference on Innovative Data Systems Research (CIDR)](http://cidrdb.org/cidr2020/cfp.html)
+- March 6, 2020 [COINS](http://coinsconf.com/wp-content/uploads/2019/10/Call-for-Papers_Blockchain.pdf) (IoT conference, might be a target for TrustChain re-sell?)
 
 Specifically on distributed ledgers or networking:
 - January 6, 2020, [IFIP Networking 2020](https://networking.ifip.org/2020/)
 
 Prior events:
+- January 10 2019, https://www.usenix.org/conference/atc19/call-for-papers
+- May 16 2019, [DISC 2019](http://www.disc-conference.org/wp/disc2019/call-for-papers/)
+- May 31 2019, https://www.usenix.org/conference/nsdi19/call-for-papers
+- October 1 2019, [Eurosys, European Conference on Computer Systems 2019](https://www.eurosys2019.org/call-for-papers/)
+- August 25, 2019, [Conference on Innovative Data Systems Research (CIDR)](http://cidrdb.org/cidr2020/cfp.html)
 - ~~April 15 2019, [Crypto Valley Conference](https://www.cryptovalleyconference.com/technology-call-for-papers)~~ (quality of the proceedings is not high, marketing-oriented)
 - June 30 2019, [11th IEEE International Workshop on  Information Forensics and Security](http://wifs2019.tudelft.nl/) WIFS at Delft
 - May 24 2019, [Advances in Financial Technologies](https://aft.acm.org/?page_id=16)
