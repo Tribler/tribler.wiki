@@ -41,6 +41,7 @@ This wiki page contains our main technical documentation, highlights:
 |               Topic and open Github issue                         |   Researcher  |
 | ----------------------------------------------------------------- | ------------- |
 |[Deceptively simple trust model](https://github.com/Tribler/tribler/issues/4481) |Alexander Stannat|
+|[EuroToken - an open alternative to Facebook Libra](https://github.com/Tribler/tribler/issues/4629) and JPMorgan coin |Wessel Blokzijl|
 |[Real-time updates to the trust model and visualisation](https://github.com/Tribler/tribler/issues/10) of random walks| Can Umut|
 |Making Trustchain scale to enterprise level [with a large stress testing experiment](https://github.com/Tribler/tribler/issues/4140) |Bulat Nasrulin|
 |IPv8 resilient overlay: [Sybil-resilience through latency-based shadow-banning](https://github.com/Tribler/tribler/issues/2541)|Quinten Stokkink|
