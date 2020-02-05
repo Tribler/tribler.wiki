@@ -6,10 +6,8 @@ TBA
 ## Message format 
 
 Network message: 
-- Subject: Public key
-
-
-1. 
+- Subject: Public key - creator of the message 
+- Payload: Generic blob of the message, interpretation of which depends on the   
 
 
 ## Use cases and applications 
