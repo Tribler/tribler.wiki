@@ -1,7 +1,6 @@
 Here we will describe *Trustchain* architecture to support P2P applications that require auditing and accounting. 
 
-
-TBA
+![TrustChain block structure](https://user-images.githubusercontent.com/1707075/73859374-37d17b80-483a-11ea-9751-bd94a69b10c3.png)
 
 ## Design goals
 
