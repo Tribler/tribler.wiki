@@ -1,7 +1,5 @@
 Here we will describe *Trustchain* architecture to support P2P applications that require auditing and accounting. 
 
-![TrustChain block structure](https://user-images.githubusercontent.com/1707075/73859374-37d17b80-483a-11ea-9751-bd94a69b10c3.png)
-
 ## Design goals
 
 - Simplicity 
@@ -20,7 +18,9 @@ Here we will describe *Trustchain* architecture to support P2P applications that
 - No global consensus 
 - Application-depended validation logic 
 
-## Message format 
+## TrustChain block format 
+
+![TrustChain block structure](https://user-images.githubusercontent.com/1707075/73859374-37d17b80-483a-11ea-9751-bd94a69b10c3.png)
 
 Network message: 
 - Subject: Public key
