@@ -2,12 +2,17 @@ Here we will describe *Trustchain* architecture to support P2P applications that
 
 TBA
 
+## Design goals
+TBA
+
 
 ## Message format 
 
 Network message: 
-- Subject: Public key - creator of the message 
-- Payload: Generic blob of the message, interpretation of which depends on the   
+- Subject: Public key
+
+
+1. 
 
 
 ## Use cases and applications 
