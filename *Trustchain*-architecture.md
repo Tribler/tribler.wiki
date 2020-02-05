@@ -1,19 +1,23 @@
 Here we will describe *Trustchain* architecture to support P2P applications that require auditing and accounting. 
 
+
 TBA
 
 ## Design goals
-TBA
 
+- Simplicity 
+- Lightweight 
+- Scalability with throughput and participants 
+- Work with Selfish participants 
 
 ## Message format 
 
 Network message: 
 - Subject: Public key
 
+## Entanglement 
 
-1. 
-
+## Databases
 
 ## Use cases and applications 
 
