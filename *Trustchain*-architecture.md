@@ -18,6 +18,8 @@ TBA
 - Event-driven architecture 
 - Security through random audits 
 - Tamper-proof data structure through peers entanglement 
+- No global consensus 
+- Application-depended validation logic 
 
 ## Message format 
 
@@ -27,6 +29,13 @@ Network message:
 ## Entanglement 
 
 ## Databases
+ - Block store: 
+  + Append-only persistent storage 
+  + Simple (key/value?) store 
+  + Stores block in raw format(for network exchange) 
+  + O(1) for fetching block and all related blocks (confirmations, linked blocks)
+ 
+ - Index Store
 
 ## Use cases and applications 
 
