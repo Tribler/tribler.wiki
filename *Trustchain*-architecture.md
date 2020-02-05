@@ -10,6 +10,15 @@ TBA
 - Scalability with throughput and participants 
 - Work with Selfish participants 
 
+## Design decisions 
+
+- Casual event ordering 
+- Ad-hoc collaboration 
+- Lazy verification 
+- Event-driven architecture 
+- Security through random audits 
+- Tamper-proof data structure through peers entanglement 
+
 ## Message format 
 
 Network message: 
