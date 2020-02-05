@@ -1,4 +1,7 @@
+**WORK IN PROGRESS**
+
 Here we will describe *Trustchain* architecture to support P2P applications that require auditing and accounting. 
+We achieve clear separation between an event level and application level. When transaction is received it will be put to the Block DB and the validity of the transaction is application depending.  
 
 ## Design goals
 
@@ -6,6 +9,7 @@ Here we will describe *Trustchain* architecture to support P2P applications that
 - Lightweight 
 - Scalability with throughput and participants 
 - Work with Selfish participants 
+- Clear-slate design 
 
 ## Design decisions 
 
@@ -27,6 +31,14 @@ Network message:
 
 ## Entanglement 
 
+This module ensures that message is replicated enough and cannot be removed without being noticed by other peers. 
+This is achieved by using cryptographic primitives. 
+
+ - Linear Hash Log: Blocks are linked with blocks of other participants 
+ - Merkle trees: TBA
+ - ...  
+  
+
 ## Databases
  - Block store: 
   + Append-only persistent storage 
@@ -34,7 +46,41 @@ Network message:
   + Stores block in raw format(for network exchange) 
   + O(1) for fetching block and all related blocks (confirmations, linked blocks)
  
- - Index Store
+ - Index Store: 
+  + Application depended 
+  + Subscriber on a block store 
+  + Fetches block, deserialises and applied to the database 
+  + Used for application-depend validation 
+
+## Auditing and Witnesses 
+Auditing refers to a explicit verification of a peer according to the specified auditing rules.
+Witnesses is a selection function that ensures that malicious peer will be detected.
+
+TBA.  
+
+## Versioning and Conflict Resolution 
+
+This module ensures that any conflict will be resolved in a deterministic way. 
+TBA.
+
+## Validation 
+
+ - Message level validation - verify that message is known and not malformed 
+ - Signature validation - verify that message is signed correctly with matching public key. 
+If the message is not valid it will not be consider further (not put to the local DB).
+
+ - Application validation. Each method call has a mapping to a validation function. 
+Lazy evaluation. 
+
+## Method calls 
+
+ - We ship the base class for the method calls 
+ - Get must be Async 
+ - Base Class ... 
+
+ Peers when interacting with each other verify and match that they have the same methods calls. 
+
+-----------------
 
 ## Use cases and applications 
 
