@@ -1,15 +1,16 @@
 **WORK IN PROGRESS**
 
-Here we will describe *Trustchain* architecture to support P2P applications that require auditing and accounting. 
+This document will describe the new design of the TrustChain ledger, from a technical perspective. Therefore, this document is mostly aimed towards developers interested in the inner working of TrustChain, and application developers utilising the accountability primitives of TrustChain.
+
 We achieve clear separation between an event level and application level. When transaction is received it will be put to the Block DB and the validity of the transaction is application depending.  
 
 ## Design goals
 
-- Simplicity 
-- Lightweight 
-- Scalability with throughput and participants 
-- Work with Selfish participants 
-- Clear-slate design 
+TrustChain is designed around the following design goals:
+- **Simplicity**
+- **Lightweight accounting**
+- **Scalability in terms of throughput and participants**
+- **Resistant against selfish participants**
 
 ## Design decisions 
 
