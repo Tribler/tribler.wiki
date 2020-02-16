@@ -30,3 +30,7 @@ In short, **before** installing 7.4.3 or any newer version of Tribler:
 * 7.4.1 -> 7.4.2 : change version in `version_history.json` to 7.4.1
 * 7.4.0 -> 7.4.2 : change version in `version_history.json` to 7.4.0
 * 7.3 or earlier -> 7.4.2 : delete `version_history.json`
+
+## If you already updated 7.4.2->7.4.3
+In this case, you have to delete `7.4.3` sub-directory in `.Tribler` dir and apply the same steps as above (e.g. change your `last_version` to either 7.4.0 or 7.4.1 or delete `version_history.json`).
+The reason for this is if 7.4.3 sees that there is a `.Tribler/7.4.3` directory, it will not dare to upgrade and overwrite it. So, to retry update procedure to 7.4.3 you have to delete its previous directory yourself and set `last_version` to the version you want to upgrade from (if it is 7.4.x, otherwise delete the file).
