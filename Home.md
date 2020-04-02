@@ -41,7 +41,10 @@ This wiki page contains our main technical documentation, highlights:
 |               Topic and open Github issue                         |   Researcher  |
 | ----------------------------------------------------------------- | ------------- |
 |[Deceptively simple trust model](https://github.com/Tribler/tribler/issues/4481) |Alexander Stannat|
+| P2P 4G - [Universal connectivity using imperfect hardware](https://github.com/Tribler/tribler/issues/4827) | Matt S. |
+|Beyond decentral exchanges: [Single universal global market](https://github.com/Tribler/tribler/issues/5221) | Joost V.|
 |[EuroToken - an open alternative to Facebook Libra](https://github.com/Tribler/tribler/issues/4629) and JPMorgan coin |Wessel Blokzijl|
+|[ArtistCoin - Fairness for artists](https://github.com/Tribler/tribler/issues/5134), audio streaming service without any intermediaries | Tim W.|
 |[Real-time updates to the trust model and visualisation](https://github.com/Tribler/tribler/issues/10) of random walks| Can Umut|
 |Making Trustchain scale to enterprise level [with a large stress testing experiment](https://github.com/Tribler/tribler/issues/4140) |Bulat Nasrulin|
 |IPv8 resilient overlay: [Sybil-resilience through latency-based shadow-banning](https://github.com/Tribler/tribler/issues/2541)|Quinten Stokkink|
@@ -49,9 +52,6 @@ This wiki page contains our main technical documentation, highlights:
 |Youtube-like scale: [Gigachannels with 1 billion magnet links](https://github.com/Tribler/tribler/issues/3971) |Vadim|
 | A [live token economy](https://github.com/Tribler/tribler/issues/3337) and distributed [marketplace for bandwidth tokens](https://github.com/Tribler/tribler/issues/2559) |Martijn de Vos|
 |Distributed Apps: [autonomous code execution using IPv8 plugins](https://github.com/Tribler/tribler/issues/2943) |Mitchell Olsthoorn|
-| Financial Engineering: [decentralised non-profit payment services](https://github.com/Tribler/tribler/issues/4044) |Jetse Brouwer|
-|[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/2571); anon compatible|Ewout Bongers|
-|Walker infrastructure with [48 NAT boxes and automated NAT puncturing](https://github.com/Tribler/tribler/issues/2754) |Remko Naber|
 |self-sovereign identity+trust: [overview](https://github.com/Tribler/tribler/issues/2682), [biometric validation](https://github.com/Tribler/tribler/issues/2812), boosted [privacy](https://github.com/Tribler/tribler/issues/3013), and [voting pass](https://github.com/Tribler/tribler/issues/2918) |8 students|
 |Low-level debugging of [Tor-like tunnels](https://github.com/Tribler/tribler/issues/2620) and [performance in general](https://github.com/Tribler/tribler/issues/2548)|Vadim|
 
@@ -60,13 +60,17 @@ Speculative projects with long-term focus: [prediction market for climate change
 
 |               Project: Waiting for new developers                |   Prior Dev   |
 | ----------------------------------------------------------------- | ------------- |
+| Financial Engineering: [decentralised non-profit payment services](https://github.com/Tribler/tribler/issues/4044) |Jetse Brouwer|
+|[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/2571); anon compatible|Ewout Bongers|
+|Walker infrastructure with [48 NAT boxes and automated NAT puncturing](https://github.com/Tribler/tribler/issues/2754) |Remko Naber|
 |[Autonomous self-replicating code](https://github.com/Tribler/tribler/issues/2925) buy servers with Bitcoins |4 students|
 | Prototype projects "Blockchain Engineering" Master course around [threshold encryption, trustchain, self-sovereign ID, etc](https://github.com/Tribler/tribler/issues?q=is%3Aissue++label%3A%22MSc+course+work%22) |45 master students|
 |[Bottom-up consensus model with full scalability](https://github.com/Tribler/tribler/issues/2457) using checkpointing |Kelong Cong|
 |PageRank-like trust model with [Sybil-attack resilience](https://github.com/Tribler/tribler/issues/1844)| Pim Otte |
 |[Towards global consensus on trust](https://github.com/Tribler/tribler/issues/3357) within the Tribler micro-economy | Jan-Gerrit Harms |
 |Decentral market primitives: [market order and execution engine fairness](https://github.com/Tribler/tribler/issues/3486) | Marc Juchli  |
-|Decentral market: [privacy for traders and spam-resilience](https://github.com/Tribler/tribler/issues/2887) |Bas Vijzendoorn|
+|Decentral market: [privacy for traders and spam-resilience](https://github.com/Tribler/tribler/issues/2887) |Bas van
+ Ijzendoorn|
 |[Secure hardware storage](https://github.com/Tribler/tribler/issues/3064) of keys using PUF hardware| Ade Ade Setyawan Sajim |
 |Blockchain: [self-reinforcing trust](https://github.com/Tribler/tribler/issues/2533) with collection of credit records | Pim Veldhuisen |
 |[Fast anonymous streaming](https://github.com/Tribler/tribler/issues/1882) with Tor-like onion routing| Quinten Stokkink |
