@@ -4,6 +4,8 @@ Broad and for systems research in general:
 Specifically on distributed ledgers or networking:
 - January 6, 2020, [IFIP Networking 2020](https://networking.ifip.org/2020/)
 
+Journal: "[Peer-to-Peer Networking and Applications](https://www.springer.com/journal/12083)" by Springer
+
 Prior events:
 - January 10 2019, https://www.usenix.org/conference/atc19/call-for-papers
 - May 16 2019, [DISC 2019](http://www.disc-conference.org/wp/disc2019/call-for-papers/)
