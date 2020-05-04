@@ -7,6 +7,7 @@ Specifically on distributed ledgers or networking:
 Journal: "[Peer-to-Peer Networking and Applications](https://www.springer.com/journal/12083)" by Springer
 
 Prior events:
+- March 1, 2020, [ACM Collective Intelligence Conference Series](https://ci2020.weebly.com/calls.html) (crowdsourcing focus and systems)
 - January 10 2019, https://www.usenix.org/conference/atc19/call-for-papers
 - May 16 2019, [DISC 2019](http://www.disc-conference.org/wp/disc2019/call-for-papers/)
 - May 31 2019, https://www.usenix.org/conference/nsdi19/call-for-papers
