@@ -1,3 +1,43 @@
+### Conferences
+| Conference | Notes / Key words / Relevance | Deadline |
+| --- | --- | --- |
+|[ICDCS](https://waset.org/distributed-computing-systems-conference-in-february-2021-in-bangkok)| Distributed algorithms, distributed systems, blockchains | 15.06.2020 |
+| [ISAAC](http://apsec2012.comp.polyu.edu.hk/isaac-cfp.html) | General algorithms, including distributed | 29.06.2020 |
+|[CoNEXT](https://conferences2.sigcomm.org/co-next/2020/#!/cfp)| Network architectures, content distribution |29.06.2020|
+| [ICDCN](http://www.icdcn2021.net/cfp.html) | General distributed computing | 03.07.2020 |
+| [Siam SODA](https://www.siam.org/conferences/cm/conference/soda21) | Algorithmic aspects of CS, discrete algorithms, distributed computing, networks | 13.07.2020 |
+|[SIGMETRICS](http://www.sigmetrics.org/sigmetrics2020/call_for_papers.html)| Quantitative measurements, evaluations of systems/algorithms | 31.07.2020 / 16.10.2020 / 29.01.2021 |
+|[SSS](http://www.cse.msu.edu/~sandeep/SSS2020/Cfp.html)| Self-stabilization, distributed data structures, P2P networks | 03.08.2020 |
+|[IEEE INFOCOM](https://www.comsoc.org/conferences-events/ieee-international-conference-computer-communications-2021) | Computer communications, networking, P2P networks |15.08.2020 |
+|[IEEE NCA](https://www.ieee-nca.org/2020/index.php?p=20_Call_for_Papers.md)| Network computing, including blockchains | 07.09.2020 |
+|[Usenix NSDI](https://www.usenix.org/conference/nsdi21/call-for-papers)|General networked systems|10.09.2020|
+|[OPODIS](http://www.wikicfp.com/cfp/program?id=2273)| General distributed systems: distributed algorithms, computing, blockchains | ~ ??.09.2020 |
+|[STOC](http://acm-stoc.org/stoc2021/)| Theory, distributed algorithms | ~ ??.11.2020 |
+|[EuroSys](https://twitter.com/EuroSys_conf?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor)| General computer systems, distributed systems | ~ ??.11.2020|
+|[Usenix ATC](https://www.usenix.org/conferences/byname/131)| Systems | ~ ??.01.2021 |
+|[ACM HPDC](http://www.wikicfp.com/cfp/program?id=1226)| High-performance Distributed computing, networks | ~ ??.01.2021|
+|[IFIP Networking](https://networking.ifip.org/2021/)| Network architectures, modelling, analysis | ~ ??.01.2021|
+| [ICALP](http://acm-stoc.org/stoc2021/) | Theory, distributed computing | ~ ??.02.2021 |
+|[DISCOTEC - DAIS](http://www.wikicfp.com/cfp/program?id=1226) | Distributed applications, blockchains |~ ??.02.2021|
+|[SIGCOMM](https://sigcomm.org/events/sigcomm-conference)| Networks, networked systems | ~ ??.02.2021|
+|[EUROPAR](https://2020.euro-par.org/calls/)| General distributed computing  | ~ ??.02.2021|
+|[ACM SPAA](https://2020.euro-par.org/calls/)| Distributed algorithms, data structures | ~ ??.02.2021 |
+|[PODC](https://www.podc.org/podc2021/)| Theory, distributed computing, blockchains | ~ ??.02.2021 |
+|[DEBS](https://2021.debs.org/)| Distributed computing, ledgers, blockchains | ~ ??.03.2021|
+|[~~ICCCN~~](http://icccn.org/icccn20/call-for-papers/index.html)| Computer networks (design and implementation) | ~~20.03.2020~~|
+| [~~FOCS~~](https://focs2020.cs.duke.edu/) | Theory, distributed computing | ~~14.04.2020~~ |
+| [~~ESA~~](http://algo2020.di.unipi.it/ESA2020/index.html) | Theory, algorithms, distributed computing | ~~29.04.2020~~ |
+|[~~ISPDC~~](https://ispdc2020.ipipan.waw.pl/)| Distributed architectures, applications and algorithms |~~11.05.2020~~|
+|[~~DISC~~](http://www.disc-conference.org/wp/disc2020/)| Theory, distributed computing, blockchain protocols, game-theoretic approaches | ~~14.05.2020~~ |
+| [~~SAGT~~](https://www.uni-augsburg.de/de/fakultaet/mntf/math/prof/opt/team/harks/sagt2020/) | Game theory, trust/reputation systems | ~~19.05.2020~~ |
+|[~~OSDI~~](https://www.usenix.org/conference/osdi20/call-for-papers)| Operating systems, distributed systems |~~27.05.2020~~| 
+|[~~IEEE Globecom~~](https://globecom2020.ieee-globecom.org/authors/call-symposium-papers)| General networking systems | ~~29.05.2020~~ |
+|[~~SRDS~~](https://srds-conference.org/call-papers.html) | Distributed systems | ~~29.05.2020~~|
+|[~~Middleware~~](https://2020.middleware-conference.org/call-for-research-papers.html)| Systems, networking, P2P, blockchains | ~~03.06.2020~~ |
+
+
+### History:
+
 Broad and for systems research in general:
 - March 6, 2020 [COINS](http://coinsconf.com/wp-content/uploads/2019/10/Call-for-Papers_Blockchain.pdf) (IoT conference, might be a target for TrustChain re-sell?)
 
