@@ -38,14 +38,9 @@ The detailed byte-accurate specification of our enhanced Tor-subset is as follow
 ![anonymous_protocol_stack_byte_format](https://cloud.githubusercontent.com/assets/325224/3162903/05bb4800-eb3a-11e3-9f69-5e078c21c94a.png)
 
 ### Packet Encryption
-Received packets are always partially encrypted. The packet header is unencrypted
-and consist only of the circuit identifier. The packet content is always encrypted.
-The way the recipient of a packet decrypts the packet content depends on what
-the recipient knows about the circuit on which the packet was received. Public key
-encryption is done using Elliptic Curve Elgamal encryption. Diffie Hellman data g
-mod G and g mod G are calculated randomly per hop per circuit with g = 2 and
-G = the 2048 bit prime defined in RFC3526[24]. AES encryption and decryption is
-done with the first 128 bits of the SHA-1 hash of the shared DH secret.
+Every time a circuit is extended with an additional node, the creator of the circuit and the node with which the circuit is to be extended randomly generate a new keypair. Next, both nodes exchange CREATE/CREATED messages which are used to inform one another about their respective public keys. Once this process has completed, a shared secret is agreed upon through the use of Curve25519 Elliptic Curve Diffie–Hellman.
+
+After having established a shared secret, all subsequent packets will be partially encrypted using AES-GCM-128. The packet header is unencrypted and consists only of the circuit identifier. The packet content is always encrypted. For each message, its contents are encrypted as a separate GCM stream. To prevent IV reuse, IVs are constructed from a counter and a fixed part determined during key agreement. Upstream and downstream traffic use different keys.
 There are five different ways to decrypt an incoming packet which depend on
 the circuit identifier and position of the node in the circuit:
 
@@ -104,7 +99,6 @@ We build upon the excellent work by the Tor community. Decentralization unfortun
 ### ToDo list
 
 1. For now we do not use padding on every message
-1. For testing we still rely on easy ECB mode. This _really_ needs to move to something fancy and be resilient to packet loss. We have some initial opportunistic counter-mode plus session key implemented test code.
 1. Incentive compatibility. Use our robust reputations to prevent freeriding
 1. Sybil attack countermeasures
 1. use DTLS for point-to-point link encryption
