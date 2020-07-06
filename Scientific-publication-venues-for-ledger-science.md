@@ -9,7 +9,7 @@
 |[Usenix NSDI](https://www.usenix.org/conference/nsdi21/call-for-papers)|General networked systems|10.09.2020|
 |[OPODIS](http://www.wikicfp.com/cfp/program?id=2273)| General distributed systems: distributed algorithms, computing, blockchains | ~ ??.09.2020 |
 |[STOC](http://acm-stoc.org/stoc2021/)| Theory, distributed algorithms | 06.11.2020 |
-|[EuroSys](https://twitter.com/EuroSys_conf?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor)| General computer systems, distributed systems | ~ ??.11.2020|
+|[EuroSys](https://2021.eurosys.org)| General computer systems, distributed systems | ~ ??.11.2020|
 |[Usenix ATC](https://www.usenix.org/conferences/byname/131)| Systems | ~ ??.01.2021 |
 |[ACM HPDC](http://www.wikicfp.com/cfp/program?id=1226)| High-performance Distributed computing, networks | ~ ??.01.2021|
 |[IFIP Networking](https://networking.ifip.org/2021/)| Network architectures, modelling, analysis | ~ ??.01.2021|
