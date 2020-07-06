@@ -1,10 +1,6 @@
 ### Conferences
 | Conference | Notes / Key words / Relevance | Deadline |
 | --- | --- | --- |
-|[ICDCS](https://waset.org/distributed-computing-systems-conference-in-february-2021-in-bangkok)| Distributed algorithms, distributed systems, blockchains | 15.06.2020 |
-| [ISAAC](http://apsec2012.comp.polyu.edu.hk/isaac-cfp.html) | General algorithms, including distributed | 29.06.2020 |
-|[CoNEXT](https://conferences2.sigcomm.org/co-next/2020/#!/cfp)| Network architectures, content distribution |29.06.2020|
-| [ICDCN](http://www.icdcn2021.net/cfp.html) | General distributed computing | 03.07.2020 |
 | [Siam SODA](https://www.siam.org/conferences/cm/conference/soda21) | Algorithmic aspects of CS, discrete algorithms, distributed computing, networks | 13.07.2020 |
 |[SIGMETRICS](http://www.sigmetrics.org/sigmetrics2020/call_for_papers.html)| Quantitative measurements, evaluations of systems/algorithms | 31.07.2020 / 16.10.2020 / 29.01.2021 |
 |[SSS](http://www.cse.msu.edu/~sandeep/SSS2020/Cfp.html)| Self-stabilization, distributed data structures, P2P networks | 03.08.2020 |
@@ -34,6 +30,10 @@
 |[~~IEEE Globecom~~](https://globecom2020.ieee-globecom.org/authors/call-symposium-papers)| General networking systems | ~~29.05.2020~~ |
 |[~~SRDS~~](https://srds-conference.org/call-papers.html) | Distributed systems | ~~29.05.2020~~|
 |[~~Middleware~~](https://2020.middleware-conference.org/call-for-research-papers.html)| Systems, networking, P2P, blockchains | ~~03.06.2020~~ |
+|[~~ICDCS~~](https://waset.org/distributed-computing-systems-conference-in-february-2021-in-bangkok)| Distributed algorithms, distributed systems, blockchains | ~~15.06.2020~~ |
+| [~~ISAAC~~](http://apsec2012.comp.polyu.edu.hk/isaac-cfp.html) | General algorithms, including distributed | ~~29.06.2020~~ |
+|[~~CoNEXT~~](https://conferences2.sigcomm.org/co-next/2020/#!/cfp)| Network architectures, content distribution |~~29.06.2020~~|
+| [~~ICDCN~~](http://www.icdcn2021.net/cfp.html) | General distributed computing | ~~03.07.2020~~ |
 
 
 ### History:
