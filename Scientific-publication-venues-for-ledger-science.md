@@ -8,12 +8,12 @@
 |[OPODIS](https://opodis2020.unistra.fr/)| General distributed systems: distributed algorithms, computing, blockchains | 05.09.2020 |
 |[IEEE NCA](https://www.ieee-nca.org/2020/index.php?p=20_Call_for_Papers.md)| Network computing, including blockchains | 07.09.2020 |
 |[Usenix NSDI](https://www.usenix.org/conference/nsdi21/call-for-papers)|General networked systems|10.09.2020|
+|[EuroSys](https://2021.eurosys.org/cfp.html#cfp)| General computer systems, distributed systems | 09.10.2020|
 |[STOC](http://acm-stoc.org/stoc2021/)| Theory, distributed algorithms | 06.11.2020 |
-|[EuroSys](https://2021.eurosys.org)| General computer systems, distributed systems | ~ ??.11.2020|
 |[Usenix ATC](https://www.usenix.org/conferences/byname/131)| Systems | ~ ??.01.2021 |
 |[ACM HPDC](http://www.wikicfp.com/cfp/program?id=1226)| High-performance Distributed computing, networks | ~ ??.01.2021|
-|[IFIP Networking](https://networking.ifip.org/2021/)| Network architectures, modelling, analysis | ~ ??.01.2021|
-| [ICALP](http://acm-stoc.org/stoc2021/) | Theory, distributed computing | ~ ??.02.2021 |
+|[IFIP Networking](https://networking.ifip.org/2021/)| Network architectures, modelling, analysis | 07.01.2021|
+|[ICALP](http://acm-stoc.org/stoc2021/) | Theory, distributed computing | ~ ??.02.2021 |
 |[DISCOTEC - DAIS](http://www.wikicfp.com/cfp/program?id=1226) | Distributed applications, blockchains |~ ??.02.2021|
 |[SIGCOMM](https://sigcomm.org/events/sigcomm-conference)| Networks, networked systems | ~ ??.02.2021|
 |[EUROPAR](https://2020.euro-par.org/calls/)| General distributed computing  | ~ ??.02.2021|
