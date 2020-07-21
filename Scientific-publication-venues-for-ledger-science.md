@@ -7,7 +7,7 @@
 |[IEEE INFOCOM](https://www.comsoc.org/conferences-events/ieee-international-conference-computer-communications-2021) | Computer communications, networking, P2P networks |15.08.2020 |
 |[IEEE NCA](https://www.ieee-nca.org/2020/index.php?p=20_Call_for_Papers.md)| Network computing, including blockchains | 07.09.2020 |
 |[Usenix NSDI](https://www.usenix.org/conference/nsdi21/call-for-papers)|General networked systems|10.09.2020|
-|[OPODIS](http://www.wikicfp.com/cfp/program?id=2273)| General distributed systems: distributed algorithms, computing, blockchains | ~ ??.09.2020 |
+|[OPODIS](https://opodis2020.unistra.fr/)| General distributed systems: distributed algorithms, computing, blockchains | 05.09.2020 |
 |[STOC](http://acm-stoc.org/stoc2021/)| Theory, distributed algorithms | 06.11.2020 |
 |[EuroSys](https://2021.eurosys.org)| General computer systems, distributed systems | ~ ??.11.2020|
 |[Usenix ATC](https://www.usenix.org/conferences/byname/131)| Systems | ~ ??.01.2021 |
