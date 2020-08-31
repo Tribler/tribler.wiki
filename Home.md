@@ -107,7 +107,7 @@ Bittorrent swarms without any server back in 2010 (see [our old Google Tech Talk
 ![trust browser](https://user-images.githubusercontent.com/15870543/27395330-b5621bce-56af-11e7-9ee8-60edb4b0e091.png)
 
 Further reading:
-- Our work from 2004, [2-year in-depth measurement and analysis of Bittorrent (.pdf 25 pages)](http://www.pds.ewi.tudelft.nl/pubs/papers/report200407.pdf), largest measurement to date.  Covers eight months of the BitTorrent/Suprnova.org file sharing ecosystem. In particular, we show measurement results of the popularity and the availability of BitTorrent, of its download performance, of the content lifetime, and of the structure of the community responsible for verifying uploaded content. 
+- Our work from 2004, [2-year in-depth measurement and analysis of Bittorrent (.pdf 25 pages)](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.76.3107&rep=rep1&type=pdf), largest measurement to date.  Covers eight months of the BitTorrent/Suprnova.org file sharing ecosystem. In particular, we show measurement results of the popularity and the availability of BitTorrent, of its download performance, of the content lifetime, and of the structure of the community responsible for verifying uploaded content. 
 
 
 
