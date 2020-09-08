@@ -1,20 +1,19 @@
 ### Conferences
 | Conference | Notes / Key words / Relevance | Deadline |
 | --- | --- | --- |
-|[SIGMETRICS](http://www.sigmetrics.org/sigmetrics2020/call_for_papers.html)| Quantitative measurements, evaluations of systems/algorithms | 31.07.2020 / 16.10.2020 / 29.01.2021 |
-|[SSS](http://www.cse.msu.edu/~sandeep/SSS2020/Cfp.html)| Self-stabilization, distributed data structures, P2P networks | 03.08.2020 |
-|[IEEE INFOCOM](https://www.comsoc.org/conferences-events/ieee-international-conference-computer-communications-2021) | Computer communications, networking, P2P networks |15.08.2020 |
-|[OPODIS](https://opodis2020.unistra.fr/)| General distributed systems: distributed algorithms, computing, blockchains | 05.09.2020 |
-|[IEEE NCA](https://www.ieee-nca.org/2020/index.php?p=20_Call_for_Papers.md)| Network computing, including blockchains | 07.09.2020 |
 |[Usenix NSDI](https://www.usenix.org/conference/nsdi21/call-for-papers)|General networked systems|10.09.2020|
+|[ICISSP](http://www.icissp.org/CallForPapers.aspx)|Identity and Trust Management, Distributed Ledgers and Blockchain Technologies and Applications| 14.09.2020 |
+|[DICG](https://dicg2020.github.io) | Our workshop, Distributed algorithms, Trust and reputation systems, Decentralization | 25.09.2020|
 |[P2P Financial Systems](https://www.p2pfisy.com/call-for-papers/) | Economics, financial systems | 25.09.2020|
 |[EuroSys](https://2021.eurosys.org/cfp.html#cfp)| General computer systems, distributed systems | 09.10.2020|
+|[AAMAS](https://aamas2021.soton.ac.uk/calls/papers/)| Multi-agent Systems, Markets, Auctions and Non-Cooperative Game Theory, Social Choice | 09.10.2020 |
+|[SIGMETRICS](http://www.sigmetrics.org/sigmetrics2020/call_for_papers.html)| Quantitative measurements, evaluations of systems/algorithms | 16.10.2020 / 29.01.2021 |
 |[STOC](http://acm-stoc.org/stoc2021/)| Theory, distributed algorithms | 06.11.2020 |
 |[Usenix ATC](https://www.usenix.org/conferences/byname/131)| Systems | ~ ??.01.2021 |
 |[ACM HPDC](http://www.wikicfp.com/cfp/program?id=1226)| High-performance Distributed computing, networks | ~ ??.01.2021|
 |[IFIP Networking](https://networking.ifip.org/2021/)| Network architectures, modelling, analysis | 07.01.2021|
-|[ICALP](http://acm-stoc.org/stoc2021/) | Theory, distributed computing | ~ ??.02.2021 |
-|[DISCOTEC - DAIS](http://www.wikicfp.com/cfp/program?id=1226) | Distributed applications, blockchains |~ ??.02.2021|
+|[ICALP](http://acm-stoc.org/stoc2021/) | Theory, distributed computing | 12.02.2020 |
+|[DISCOTEC - DAIS](http://www.discotec.org) | Distributed applications, blockchains |~ ??.02.2021|
 |[SIGCOMM](https://sigcomm.org/events/sigcomm-conference)| Networks, networked systems | ~ ??.02.2021|
 |[EUROPAR](https://2020.euro-par.org/calls/)| General distributed computing  | ~ ??.02.2021|
 |[ACM SPAA](https://2020.euro-par.org/calls/)| Distributed algorithms, data structures | ~ ??.02.2021 |
@@ -35,6 +34,11 @@
 |[~~CoNEXT~~](https://conferences2.sigcomm.org/co-next/2020/#!/cfp)| Network architectures, content distribution |~~29.06.2020~~|
 | [~~ICDCN~~](http://www.icdcn2021.net/cfp.html) | General distributed computing | ~~03.07.2020~~ |
 | [~~Siam SODA~~](https://www.siam.org/conferences/cm/conference/soda21) | Algorithmic aspects of CS, discrete algorithms, distributed computing, networks | ~~13.07.2020~~ |
+|[~~SSS~~](http://www.cse.msu.edu/~sandeep/SSS2020/Cfp.html)| Self-stabilization, distributed data structures, P2P networks | ~~03.08.2020~~ |
+|[~~IEEE INFOCOM~~](https://www.comsoc.org/conferences-events/ieee-international-conference-computer-communications-2021) | Computer communications, networking, P2P networks |15.08.2020 |
+|[~~OPODIS~~](https://opodis2020.unistra.fr/)| General distributed systems: distributed algorithms, computing, blockchains | ~~05.09.2020~~ |
+|[~~IEEE NCA~~](https://www.ieee-nca.org/2020/index.php?p=20_Call_for_Papers.md)| Network computing, including blockchains | ~~07.09.2020~~ |
+
 
 ### History:
 
