@@ -3,7 +3,7 @@
 | --- | --- | --- |
 |[Usenix NSDI](https://www.usenix.org/conference/nsdi21/call-for-papers)|General networked systems|10.09.2020|
 |[ICISSP](http://www.icissp.org/CallForPapers.aspx)|Identity and Trust Management, Distributed Ledgers and Blockchain Technologies and Applications| 14.09.2020 |
-|[DICG](https://dicg2020.github.io) | Our workshop, Distributed algorithms, Trust and reputation systems, Decentralization | 25.09.2020|
+|[DICG](https://dicg2020.github.io) | Our workshop, Distributed algorithms, Trust and reputation systems, Decentralization | 21.09.2020|
 |[P2P Financial Systems](https://www.p2pfisy.com/call-for-papers/) | Economics, financial systems | 25.09.2020|
 |[EuroSys](https://2021.eurosys.org/cfp.html#cfp)| General computer systems, distributed systems | 09.10.2020|
 |[AAMAS](https://aamas2021.soton.ac.uk/calls/papers/)| Multi-agent Systems, Markets, Auctions and Non-Cooperative Game Theory, Social Choice | 09.10.2020 |
