@@ -99,7 +99,7 @@ a single platform with a natural monopoly.
 
 For the past 18 years we have build and deployed platforms to create trust.
 Before Wikipedia and Youtube existed we studied the mechanisms behind trust and user-generated content on a small scale.
-Several years before Wikipedia emerged we [deployed a music encyclopedia with unconstrained write access](http://www.ds.ewi.tudelft.nl/~pouwelse/open_info_pools.pdf), it never became popular because we focused too much on software, instead community growth.
+Several years before Wikipedia emerged we [deployed a music encyclopedia with unconstrained write access](https://static.usenix.org/events/usenix2000/freenix/full_papers/pouwelse/pouwelse.pdf), it never became popular because we focused too much on software, instead community growth.
 
 Today we keep a narrow focus and continuously expand Tribler with trustworthy
 decentralized technology. We launched sub-second keyword search for
