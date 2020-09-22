@@ -8,6 +8,7 @@
 |[EuroSys](https://2021.eurosys.org/cfp.html#cfp)| General computer systems, distributed systems | 09.10.2020|
 |[AAMAS](https://aamas2021.soton.ac.uk/calls/papers/)| Multi-agent Systems, Markets, Auctions and Non-Cooperative Game Theory, Social Choice | 09.10.2020 |
 |[SIGMETRICS](http://www.sigmetrics.org/sigmetrics2020/call_for_papers.html)| Quantitative measurements, evaluations of systems/algorithms | 16.10.2020 / 29.01.2021 |
+|[Special Issue on Blockchain for Peer-to-Peer Computing](https://www.springer.com/journal/12083/updates/17751820)| Blockchain, peer-to-peer systems | 30.10.2020 |
 |[STOC](http://acm-stoc.org/stoc2021/)| Theory, distributed algorithms | 06.11.2020 |
 |[Usenix ATC](https://www.usenix.org/conferences/byname/131)| Systems | ~ ??.01.2021 |
 |[ACM HPDC](http://www.wikicfp.com/cfp/program?id=1226)| High-performance Distributed computing, networks | ~ ??.01.2021|
