@@ -61,7 +61,11 @@ Our third component is an allocation mechanism, that determines who gets access 
 
 ## Security Analysis
 
-We now describe different attacks on ecosystem and elaborate on possible solutions for each attack.
+We now describe different attacks on our ecosystem and elaborate on possible solutions for each attack.
+
+### Uncontrolled Token Minting
+
+### Whitewashing Attack
 
 ### Sybil Attack
 
