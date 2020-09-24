@@ -37,11 +37,11 @@ In our ecosystem, each user earns _bandwidth tokens_ by forwarding traffic as a 
 
 ![payouts](https://user-images.githubusercontent.com/1707075/94150362-52b03900-fe79-11ea-8f64-d958f4349b7f.png)
 
-When the circuit is destroyed, the downloader accounts a transfer of 250MB to the first relay node using \ModelName{} (MB is the unit of this bandwidth token).
+When the circuit is destroyed, the downloader accounts a transfer of 250MB to the first relay node using TrustChain (MB is the unit of this bandwidth token).
 The first relay node then transfers 150MB to the next relay node, earning 100MB.
 The rationale behind our payout scheme is that we reward relay and exit nodes for performing the cryptographic operations on the forwarded data.
 Relays that do not forward the payout to the next hop will be blacklisted by the previous hop, lowering their opportunity to earn bandwidth tokens.
-Each micro-record in a personal ledger contains the token amount transferred in that interaction, and the current token balance of the user.
+Each record in a personal ledger contains the token amount transferred in that interaction, and the current token balance of the user.
 
 TODO: The above text should be replaced by the Bami mechanism, which is more scalable, secure and mature than TrustChain.
 
