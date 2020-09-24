@@ -31,6 +31,18 @@ Our ecosystem consists of four mechanisms, as given in the figure below.
 ### Accounting Mechanism
 The first component that we introduce is an accounting mechanism, used to securely record community contributions on a distributed ledger. Our primitive ledger, named TrustChain, is capable of tamper-proof recording of events and has superior scalability compared to state-of-the-art blockchain ledgers. Instead of maintaining a fully shared log of records, TrustChain equips each user with its own individual ledger, fully maintained by that user themself. Individual ledgers are cryptographically linked when two users interact. We specifically avoid the need for network-wide consensus, since such a mechanism is unable to scale to Internet-level communities. Instead, bilateral agreement is reached between interacting participants. At the time of writing, TrustChain has recorded [over 141 million transactions](http://explorer.tribler.org), created by over 80.000 unique participants. TrustChain is currently being used as a primitive component for decentralized applications, including self-sovereign identity and secure payments between strangers.
 
+#### Accounting Bandwidth Traffic with TrustChain
+
+In our ecosystem, each user earns _bandwidth tokens_ by forwarding traffic as a relay or exit node. When downloading content, the user compensates the used relay and exit nodes. In the figure below, we show how a downloader pays tokens to others nodes after downloading a 50 Megabyte file over a two-hop circuit.
+
+![payouts](https://user-images.githubusercontent.com/1707075/94150362-52b03900-fe79-11ea-8f64-d958f4349b7f.png)
+
+When the circuit is destroyed, the downloader accounts a transfer of 250MB to the first relay node using \ModelName{} (MB is the unit of this bandwidth token).
+The first relay node then transfers 150MB to the next relay node, earning 100MB.
+The rationale behind our payout scheme is that we reward relay and exit nodes for performing the cryptographic operations on the forwarded data.
+Relays that do not forward the payout to the next hop will be blacklisted by the previous hop, lowering their opportunity to earn bandwidth tokens.
+Each micro-record in a personal ledger contains the token amount transferred in that interaction, and the current token balance of the user.
+
 TODO: The above text should be replaced by the Bami mechanism, which is more scalable, secure and mature than TrustChain.
 
 ### Reputation Mechanism
