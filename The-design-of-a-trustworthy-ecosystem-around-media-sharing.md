@@ -28,7 +28,13 @@ No centralised components - TODO
 
 ## Ecosystem Overview
 
-TODO
+Our ecosystem consists of four mechanisms, as given in the figure below.
+
+The first component that we introduce is an accounting mechanism, used to securely record community contributions on a distributed ledger. Our primitive ledger, named TrustChain, is capable of tamper-proof recording of events and has superior scalability compared to state-of-the-art blockchain ledgers. Instead of maintaining a fully shared log of records, TrustChain equips each user with its own individual ledger, fully maintained by that user themself. Individual ledgers are cryptographically linked when two users interact. We specifically avoid the need for network-wide consensus, since such a mechanism is unable to scale to Internet-level communities. Instead, bilateral agreement is reached between interacting participants. At the time of writing, TrustChain has recorded [over 141 million transactions](http://explorer.tribler.org), created by over 80.000 unique participants. TrustChain is currently being used as a primitive component for decentralized applications, including self-sovereign identity and secure payments between strangers.
+
+We leverage our accounting mechanism and devise decentralized reputation mechanisms that estimate the trustworthiness of agents in a digital community. Trust is a cardinal requirement for sustainable management of a common good since the reputation of individual and others heavily influence the incentives of agents to show good behaviour. We present three decentralized reputation algorithms with different trade-offs between accuracy, Sybil-resistance and computational efficiency: NetFlow, PimRank and AlexanderRank. We evaluate these algorithms using real-world interaction traces.
+
+Our third component is allocation policies, that determines who gets access to a shared resource. These decisions are driven using trust scores computed by reputation algorithms. Allocation is at the core of commons management since improper allocation policies will still lead to a collapse of the community. Our allocation policies do not require mediation by a centralized authority; instead, community members work together to ensure fair and efficient allocation amongst all members.
 
 ## Security Analysis
 
