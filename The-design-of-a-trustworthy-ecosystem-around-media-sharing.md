@@ -29,7 +29,9 @@ Our ecosystem consists of four mechanisms, as given in the figure below.
 ![system](https://user-images.githubusercontent.com/1707075/94149841-b1c17e00-fe78-11ea-9699-0cc31ed75de0.png)
 
 ### Accounting Mechanism
-The first component that we introduce is an accounting mechanism, used to securely record community contributions on a distributed ledger. Our primitive ledger, named TrustChain, is capable of tamper-proof recording of events and has superior scalability compared to state-of-the-art blockchain ledgers. Instead of maintaining a fully shared log of records, TrustChain equips each user with its own individual ledger, fully maintained by that user themself. Individual ledgers are cryptographically linked when two users interact. We specifically avoid the need for network-wide consensus, since such a mechanism is unable to scale to Internet-level communities. Instead, bilateral agreement is reached between interacting participants. At the time of writing, TrustChain has recorded [over 141 million transactions](http://explorer.tribler.org), created by over 80.000 unique participants. TrustChain is currently being used as a primitive component for decentralized applications, including self-sovereign identity and secure payments between strangers.
+The first component that we introduce is an accounting mechanism, used to securely record community contributions and consumptions, referred to as _interactions_, on a distributed ledger. These interactions describe the bandwidth downloaded from or uploaded to other users. A new interaction is made when a circuit is destroyed.
+
+This component is currently implemented and integrated in Tribler. Our primitive ledger, named TrustChain, is capable of tamper-proof recording of events and has superior scalability compared to state-of-the-art blockchain ledgers. Instead of maintaining a fully shared log of records, TrustChain equips each user with its own individual ledger, fully maintained by that user themself. Individual ledgers are cryptographically linked when two users interact. We specifically avoid the need for network-wide consensus, since such a mechanism is unable to scale to Internet-level communities. Instead, bilateral agreement is reached between interacting participants. At the time of writing, TrustChain has recorded [over 141 million transactions](http://explorer.tribler.org), created by over 80.000 unique participants. TrustChain is currently being used as a primitive component for decentralized applications, including self-sovereign identity and secure payments between strangers.
 
 #### Accounting Bandwidth Traffic with TrustChain
 
@@ -40,8 +42,10 @@ In our ecosystem, each user earns _bandwidth tokens_ by forwarding traffic as a 
 When the circuit is destroyed, the downloader accounts a transfer of 250MB to the first relay node using TrustChain (MB is the unit of this bandwidth token).
 The first relay node then transfers 150MB to the next relay node, earning 100MB.
 The rationale behind our payout scheme is that we reward relay and exit nodes for performing the cryptographic operations on the forwarded data.
+Currently, we only perform a payout when the circuit has at least transferred 1MB of data.
 Relays that do not forward the payout to the next hop will be blacklisted by the previous hop, lowering their opportunity to earn bandwidth tokens.
-Each record in a personal ledger contains the token amount transferred in that interaction, and the current token balance of the user.
+Each record in a personal ledger contains the token amount transferred in that interaction, and the total bandwidth uploaded and downloaded by that user.
+By requesting the last record in the personal ledger of a user, we can quickly determine the total amount of data uploaded and downloaded.
 
 TODO: The above text should be replaced by the Bami mechanism, which is more scalable, secure and mature than TrustChain.
 
