@@ -30,6 +30,8 @@ No centralised components - TODO
 
 Our ecosystem consists of four mechanisms, as given in the figure below.
 
+![system](https://user-images.githubusercontent.com/1707075/94149841-b1c17e00-fe78-11ea-9699-0cc31ed75de0.png)
+
 ### Accounting Mechanism
 The first component that we introduce is an accounting mechanism, used to securely record community contributions on a distributed ledger. Our primitive ledger, named TrustChain, is capable of tamper-proof recording of events and has superior scalability compared to state-of-the-art blockchain ledgers. Instead of maintaining a fully shared log of records, TrustChain equips each user with its own individual ledger, fully maintained by that user themself. Individual ledgers are cryptographically linked when two users interact. We specifically avoid the need for network-wide consensus, since such a mechanism is unable to scale to Internet-level communities. Instead, bilateral agreement is reached between interacting participants. At the time of writing, TrustChain has recorded [over 141 million transactions](http://explorer.tribler.org), created by over 80.000 unique participants. TrustChain is currently being used as a primitive component for decentralized applications, including self-sovereign identity and secure payments between strangers.
 
