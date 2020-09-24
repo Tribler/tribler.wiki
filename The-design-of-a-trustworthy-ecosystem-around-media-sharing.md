@@ -1,7 +1,3 @@
-The design of a trustworthy ecosystem around media sharing
-
-TLDR:
-
 In this living document, we describe the design of a trustworthy ecosystem around media sharing in Tribler. This ecosystem addresses a key problem in Tribler: free-riding on bandwidth. Specifically, many users that use Tribler to fetch their media content only leech resources from the network, without contributing anything back. Our ecosystem rewards structural good behaviour while punishing free-riding behaviour. We will describe the required components, associated research questions, and implementation challenges.
 
 The design described in the document is written for an integration in Tribler, our academic testbed for research in decentralized technologies. Even though the ideas in this document most likely also apply to other systems, we try to keep the current design focussed and self-contained. The described ecosysystem is an amalgamation of existing ideas and components that work together to address free-riding behaviour at scale. I tried to integrate as much of the existing lab research as possible.
