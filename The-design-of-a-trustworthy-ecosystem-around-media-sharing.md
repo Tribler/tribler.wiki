@@ -58,7 +58,9 @@ One might argue that a user can take into consideration the edges in the work gr
 Tribler currently has no integrated reputation mechanism. In the past, we used [BarterCast](https://ieeexplore.ieee.org/iel5/5136864/5160846/05160954.pdf) to prevent free-riding in our BitTorrent network, however, BarterCast has been removed. It is important to select a reputation algorithm that is (1) computationally efficient, and (2) Sybil-resistant. We require computational efficiency to minimise the impact of Tribler on user hardware. We cannot make assumptions on the computational capabilities of consumer hardware.
 
 ### Allocation Mechanism
-Our third component is an allocation mechanism, that determines who gets access to a shared resource. These local decisions are driven using trust scores computed by reputation algorithms. Allocation is at the core of commons management since improper allocation policies will still lead to a collapse of the community. Our allocation policies do not require mediation by a centralized authority; instead, community members work together to ensure fair and efficient allocation amongst all members.
+Our third component is an allocation mechanism, that determines who gets access to a shared resource. These local decisions are driven using trust scores computed by reputation algorithms. Allocation is at the core of commons management since improper allocation policies will still lead to a collapse of the community. Our allocation policies do not require mediation by a centralised authority; instead, community members work together to ensure fair and efficient allocation amongst all members.
+
+We currently have an allocation mechanism implemented in Tribler. This works as follows. Each relay and exit nodes has a pre-defined number of slots and each circuit consumes a single slot. This slot-based approach biases the assignment of slots to users with a higher trustworthiness in the community. We distinguish between _random slots_ and _competitive slots_. When a circuit initiation request by some user `i` arrives at a relay or exit node, Tribler first checks if a random slot is available. If so, it allocates a random slot to the pending circuit. Otherwise, Tribler will compute the trustworthiness score of circuit requester `i`. 
 
 ## Security Analysis
 
@@ -73,6 +75,10 @@ We are well-aware of the threats that Sybils pose to our network integrity. Addr
 ### Whitewashing Attack
 
 A particular attack occurs when a user re-enters the network under a new identity after having leeched significant resources from the network. Similar to the Sybil Attack, this is a threat when the cost of creating a new identity is negligible. Our proposed solution is to implement a _stranger policy_ that somehow takes into consideration the "age" of an identity. For example, an identity with 100MB uploaded and 100MB downloaded has overall performed more work for the community than an identity with 0MB uploaded and 0MB downloaded.
+
+### Linkability through Accounting
+
+There is a trade-off between anonymity and accountability. Since we are accounting bandwidth traffic through our circuits, an adversary might be able to link a downloader and an exit node by careful analysis of the interaction graph. To address this issue, we plan on using aggregated, deferred payouts as introduced by [Palmieri et al](https://research.tudelft.nl/en/publications/paying-the-guard-an-entry-guard-based-payment-system-for-tor).
 
 ## Milestones
 
