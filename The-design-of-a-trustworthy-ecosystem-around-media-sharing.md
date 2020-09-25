@@ -16,11 +16,9 @@ In summary, we want to reward good behaviour (providing anonymous bandwidth to t
 
 Given our problem description, we now state three design requirements for our ecosystem.
 
-Incentivise structural good behaviour - TODO
-
-Minimal user intervention - TODO
-
-No centralised components - TODO
+- **Incentivise structural good behaviour**: Our main objective is to reward users that structurally contribute to the community by operating an exit or relay node. Users that free-ride on bandwidth, specifically, users that exclusively open Tribler to finish downloads, should be punished. This rewarding scheme should incentivise users to keep Tribler running.
+- **Minimal impact on users**: The described ecosystem must have minimal impact on how Tribler behaves. Specifically, Tribler should still be straightforward to use and users should not be required to spend hours tweaking different settings. Our mechanism should work _out-of-the-box_.
+- **No centralised components**: The design of our ecosystem must avoid any components under centralised control. This aligns with our lab's relentless focus on decentralisation. Centralised mechanisms allow for abuse and manipulation by the operator.
 
 ## Ecosystem Overview
 
