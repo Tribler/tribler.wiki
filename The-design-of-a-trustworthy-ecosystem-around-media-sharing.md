@@ -68,6 +68,8 @@ The above allocation mechanism ensures that users with higher trustworthiness sc
 
 The final mechanism we describe is a market mechanism. For the moment being, we consider this component optional and the key components are currently the accounting, reputation, and allocation mechanism. The market mechanism enables users to buy interactions from other users in the work graph. This provides an alternative method for users to bootstrap their trustworthiness in the network, and to recover from the negative consequences of free-riding. The details on many economic primitives, e.g., how to price these interactions, should still be determined.
 
+This component can be fulfilled by [AnyDex](https://github.com/tribler/anydex-core), our decentralized exchange which is already integrated in Tribler, but disabled by default. This market mechanism is fully decentralized and leverages TrustChain to store orders and to account all conducted trades. The order matchmaking protocol is also fully decentralized. On the market, users offer to counter-sign an interaction that transfers bandwidth from the selling user to the buying user. A single trade is broken down in multiple, smaller trades. This is called _incremental settlement_ and lowers the value at stake. Full details on the protocol can be found [here](https://arxiv.org/pdf/2004.05046).
+
 ## Security Analysis
 
 We now describe different attacks on our ecosystem and elaborate on possible solutions for each attack.
