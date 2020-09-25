@@ -48,9 +48,12 @@ Currently, we only perform a payout when the circuit has at least transferred 1M
 Relays that do not forward the payout to the next hop will be blacklisted by the previous hop, lowering their opportunity to earn bandwidth tokens.
 Each record in a personal ledger contains the token amount transferred in that interaction, and the total bandwidth uploaded and downloaded by that user.
 By requesting the last record in the personal ledger of a user, we can quickly determine the total amount of data uploaded and downloaded.
+The continuous recording of interactions result in a global, interconnected DAG, which is called the _work graph_.
 
 ### Reputation Mechanism
-The second component is a reputation mechanism that estimates the trustworthiness of agents in a digital community. Trust is a cardinal requirement for sustainable management of a common good since the reputation of individual and others heavily influence the incentives of agents to show good behaviour. We envision that each user locally computes trustworthiness scores, based on the discovered records in the global DAG. The output of the reputation mechanism is a trustworthiness ranking. The reputation mechanism requires a reputation _algorithm_, for example, (modifications of) PageRank or max-flow.
+The second component is a reputation mechanism that estimates the trustworthiness of agents in a digital community. Trust is a cardinal requirement for sustainable management of a common good since the reputation of individual and others heavily influence the incentives of agents to show good behaviour. We envision that each user locally computes trustworthiness scores, based on the discovered records in the work graph. The work graph contains directed edges between users, specifying who did how much work. The output of the reputation mechanism is a trustworthiness ranking. The reputation mechanism requires a reputation _algorithm_, for example, (modifications of) PageRank or max-flow.
+
+One might argue that a user can take into consideration the edges in the work graph _as is_, without needing a reputation mechanism. By computing the net contributions of each peer (total upload minus total download), a ranking can be derived. However, this basic approach is vulnerable to the Sybil Attack where a user records fake interactions with their fake identities (further described later). One solution to address the recording of fake interactions is by devising a _Proof-of-Bandwidth_ where the occurrence of each bandwidth interaction can be proven by the involved parties. [TorCoin], for example, utilises cryptographic primitives to prove that some traffic has gone over a particular Tor circuit. However, their mechanism requires centralised assignment of circuits over relay and exit nodes. How to devise a fully decentralised Proof-of-Bandwidth is an open research question. Since we currently have no defence against the Sybil Attack, and recording fake interactions, we therefore require a reputation mechanism.
 
 Tribler currently has no integrated reputation mechanism. In the past, we used [BarterCast](https://ieeexplore.ieee.org/iel5/5136864/5160846/05160954.pdf) to prevent free-riding in our BitTorrent network, however, BarterCast has been removed. It is important to select a reputation algorithm that is (1) computationally efficient, and (2) Sybil-resistant. We require computational efficiency to minimise the impact of Tribler on user hardware. We cannot make assumptions on the computational capabilities of consumer hardware.
 
@@ -61,13 +64,11 @@ Our third component is an allocation mechanism, that determines who gets access 
 
 We now describe different attacks on our ecosystem and elaborate on possible solutions for each attack.
 
-### Uncontrolled Token Minting
-
 ### Whitewashing Attack
 
 ### Sybil Attack
 
-The Sybil Attack is one of the most challenging attacks in open decentralized systems. It involves an adversary that operates multiple, fake identities in order to subvert the network. This attack mostly happens when the cost of creating a new identity is negligible. Within Tribler, a peer can mount a Sybil Attack to leech resources from the network.
+The Sybil Attack is one of the most challenging attacks in open decentralized systems. It involves an adversary that operates multiple, fake identities in order to subvert the network. This attack mostly happens when the cost of creating a new identity is negligible. Within Tribler, a peer can mount a Sybil Attack to leech resources from the network, possibly with many different identities. For example, Sybils can create fake edges in the work graph between themselves with the aim to boost their standing in the network.
 
 We are well-aware of the threats that Sybils pose to our network integrity. Addressing the Sybil Attack is a cardinal research direction of our lab. Existing proposals to address Sybil Attacks at the network layer include the adoption of a Proof-of-(useful)-Work, leveraging [self-sovereign identities](https://github.com/Tribler/tribler/issues/2682), [exploiting geographic proximity](https://github.com/Tribler/tribler/issues/4481) and building a latency-diverse neighbourhood in the overlay. In addition, the adopted reputation mechanism should address Sybils in some form. We require adequate protection against Sybils at different layers in our stack. This includes defence mechanisms in both the network layer and in the adopted reputation mechanisms.
 
@@ -76,4 +77,5 @@ We are well-aware of the threats that Sybils pose to our network integrity. Addr
 TODO
 
 ## Scientific Challenges
+- What reputation mechanism would be most suitable to use in the described ecosystem?
 - What is the effect of partial/imperfect accounting? We cannot assume that every user possesses the most recent version of the global work graph at any time. Therefore, the adopted reputation mechanism must be able to deal with partial information, e.g., a user might be not know some contributions/consumptions.
