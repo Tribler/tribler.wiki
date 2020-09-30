@@ -88,6 +88,10 @@ A particular attack occurs when a user re-enters the network under a new identit
 
 There is a trade-off between anonymity and accountability. Since we are accounting bandwidth traffic through our circuits, an adversary might be able to link a downloader and an exit node by careful analysis of the interaction graph. To address this issue, we plan on using aggregated, deferred payouts as introduced by [Palmieri et al](https://research.tudelft.nl/en/publications/paying-the-guard-an-entry-guard-based-payment-system-for-tor).
 
+### Self-reporting of Balances
+
+Currently, a user itself reports its token balance to an exit/relay node, by sending the latest record in the personal ledger. This approach is vulnerable to lying since a user can send any record to the exit/relay node that requested its balance. Furthermore, the exit/relay node cannot be sure that the received record is the current latest in the personal ledger of the user requesting services. The BAMI accounting mechanism is capable of preventing this attack through secure audits. With BAMI, a relay/exit node can join the community around a specific peer and request the latest state from other users.
+
 ## Milestones
 
 TODO
