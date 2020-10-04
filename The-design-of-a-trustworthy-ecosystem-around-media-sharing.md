@@ -92,9 +92,15 @@ There is a trade-off between anonymity and accountability. Since we are accounti
 
 Currently, a user itself reports its token balance to an exit/relay node, by sending the latest record in the personal ledger. This approach is vulnerable to lying since a user can send any record to the exit/relay node that requested its balance. Furthermore, the exit/relay node cannot be sure that the received record is the current latest in the personal ledger of the user requesting services. The BAMI accounting mechanism is capable of preventing this attack through secure audits. With BAMI, a relay/exit node can join the community around a specific peer and request the latest state from other users.
 
-## Milestones
+## Roadmap
 
-TODO
+We next describe the implementation roadmap for the discussed designs. A related roadmap, concerning improvements of the content ecosystem in Tribler, can be found [here](https://github.com/Tribler/tribler/issues/5587).
+
+### Phase I: Integration of the BAMI accounting mechanism in Tribler
+
+During the first phase, we will integrate the BAMI accounting mechanism in Tribler. BAMI provides the necessary components for our accounting mechanism. Through guaranteed eventual consistency and periodic audits by witnesses in the network, we replace TrustChain and leverage BAMI to account bandwidth transfers between users.
+
+TODO finish
 
 ## Scientific Challenges
 - What reputation mechanism would be most suitable to use in the described ecosystem?
