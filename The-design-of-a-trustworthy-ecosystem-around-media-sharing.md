@@ -33,7 +33,7 @@ A basic accounting mechanism is currently implemented and integrated in Tribler.
 
 TrustChain orients around fraud _detection_ instead of _prevention_. Whereas attempt to prevent fraudulent behaviour (e.g., double spending), this comes at a significant performance loss and a requirement for transaction fees to reward the effort of miners. This makes blockchain technology unsuitable for accounting purposes. Fraud in TrustChain is optimistically detected through the exchange of random records, and by checking the validity of incoming records against known records. Each record is non-reputable since the digital signature of the creator is included. This way, an adversarial user that has secretly forked its personal ledger can be exposed with minimal computational effort and bandwidth overhead. We provide full details on our fraud detection mechanism in an upcoming article.
 
-TODO: Mention Bami, elaborate on the differences between Bami and TrustChain. Why is Bami a better fit for Tribler?
+TODO: Introduce Bami, elaborate on the differences between Bami and TrustChain. Why is Bami a better fit for Tribler?
 
 #### Accounting Bandwidth Traffic with TrustChain
 
@@ -91,6 +91,10 @@ There is a trade-off between anonymity and accountability. Since we are accounti
 ### Self-reporting of Balances
 
 Currently, a user itself reports its token balance to an exit/relay node, by sending the latest record in the personal ledger. This approach is vulnerable to lying since a user can send any record to the exit/relay node that requested its balance. Furthermore, the exit/relay node cannot be sure that the received record is the current latest in the personal ledger of the user requesting services. The BAMI accounting mechanism is capable of preventing this attack through secure audits. With BAMI, a relay/exit node can join the community around a specific peer and request the latest state from other users.
+
+### Unlimited transaction spam
+
+Another attack happens when a user wishes to record many transactions within a short time period using BAMI. This spam attack can eventually deplete computer resources of the affected users, e.g., the interaction partners. BAMI ignores the transactions of users that are suspected to conduct such a spam attack.
 
 ## Roadmap
 
