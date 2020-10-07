@@ -52,6 +52,7 @@ This wiki page contains our main technical documentation, highlights:
 | A [live token economy](https://github.com/Tribler/tribler/issues/3337) and distributed [marketplace for bandwidth tokens](https://github.com/Tribler/tribler/issues/2559) |Martijn de Vos|
 |Low-level debugging of [Tor-like tunnels](https://github.com/Tribler/tribler/issues/2620) and [performance in general](https://github.com/Tribler/tribler/issues/2548)|Vadim|
 |[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/2571); anon compatible|Ewout Bongers|
+|[Gossiping torrent popularity to scale to millions of torrents](https://github.com/Tribler/tribler/issues/4256)|Sandip, Alexander and Andrei|
 
 Open projects for new TUDelft master thesis students: Tor-like streaming, self-sovereign identity and authentication on Android, relevance ranking of search results (+swarm popularity), perfect metadata through distributed crowdsourcing, self-reinforcing trust, and perfect network connectivity using NAT/Firewall traversal.
 Speculative projects with long-term focus: [prediction market for climate change](https://github.com/Tribler/tribler/issues/2882). A [market designed against](https://www.google.nl/search?q=anti+hft) frontrunners and high-frequency trading abusers in general.
