@@ -33,7 +33,7 @@ A basic accounting mechanism is currently implemented and integrated in Tribler.
 
 TrustChain orients around fraud _detection_ instead of _prevention_. Whereas attempt to prevent fraudulent behaviour (e.g., double spending), this comes at a significant performance loss and a requirement for transaction fees to reward the effort of miners. This makes blockchain technology unsuitable for accounting purposes. Fraud in TrustChain is optimistically detected through the exchange of random records, and by checking the validity of incoming records against known records. Each record is non-reputable since the digital signature of the creator is included. This way, an adversarial user that has secretly forked its personal ledger can be exposed with minimal computational effort and bandwidth overhead. We provide full details on our fraud detection mechanism in an upcoming article.
 
-TODO: Introduce Bami, elaborate on the differences between Bami and TrustChain. Why is Bami a better fit for Tribler?
+TODO: key insight: the accounting mechanism does not need much security; many security concerns are addressed by the reputation mechanism already.
 
 #### Accounting Bandwidth Traffic with TrustChain
 
