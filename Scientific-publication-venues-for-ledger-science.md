@@ -49,7 +49,7 @@ Broad and for systems research in general:
 Specifically on distributed ledgers or networking:
 - January 6, 2020, [IFIP Networking 2020](https://networking.ifip.org/2020/)
 
-Journal: 
+### Journals
 - [IEEE Network](https://www.comsoc.org/publications/magazines/ieee-network/cfp) by IEEE (_very_ high impact venue)
 - [IEEE Transactions on Dependable and Secure Computing](https://www.computer.org/csdl/journal/tq) by IEEE
 - [Concurrency and computation: Practice and experience](https://onlinelibrary.wiley.com/journal/15320634) by Wiley
