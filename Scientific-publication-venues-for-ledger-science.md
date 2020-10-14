@@ -51,6 +51,7 @@ Specifically on distributed ledgers or networking:
 
 ### Journals
 - [IEEE Network](https://www.comsoc.org/publications/magazines/ieee-network/cfp) by IEEE (_very_ high impact venue)
+- [Computer Networks](https://www.journals.elsevier.com/computer-networks) by Elsevier
 - [IEEE Transactions on Dependable and Secure Computing](https://www.computer.org/csdl/journal/tq) by IEEE
 - [Concurrency and computation: Practice and experience](https://onlinelibrary.wiley.com/journal/15320634) by Wiley
 - [Future Generation Computer Systems](https://www.journals.elsevier.com/future-generation-computer-systems/special-issues) by Elsevier
