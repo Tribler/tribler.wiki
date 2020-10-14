@@ -50,6 +50,10 @@ Specifically on distributed ledgers or networking:
 - January 6, 2020, [IFIP Networking 2020](https://networking.ifip.org/2020/)
 
 Journal: 
+- [IEEE Network](https://www.comsoc.org/publications/magazines/ieee-network/cfp) by IEEE (_very_ high impact venue)
+- [IEEE Transactions on Dependable and Secure Computing](https://www.computer.org/csdl/journal/tq) by IEEE
+- [Concurrency and computation: Practice and experience](https://onlinelibrary.wiley.com/journal/15320634) by Wiley
+- [Future Generation Computer Systems](https://www.journals.elsevier.com/future-generation-computer-systems/special-issues) by Elsevier
 - [Journal of Parallel and Distributed Computing](https://www.journals.elsevier.com/journal-of-parallel-and-distributed-computing) by Elsevier
 - [ACM Journal of Parallel and Distributed Computing](https://dl.acm.org/journal/jpdc)
 - [Distributed Computing](https://www.springer.com/journal/446/) (too low impact?)
