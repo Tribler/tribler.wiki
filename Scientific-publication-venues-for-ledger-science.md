@@ -41,14 +41,6 @@
 |[~~IEEE NCA~~](https://www.ieee-nca.org/2020/index.php?p=20_Call_for_Papers.md)| Network computing, including blockchains | ~~07.09.2020~~ |
 
 
-### History:
-
-Broad and for systems research in general:
-- March 6, 2020 [COINS](http://coinsconf.com/wp-content/uploads/2019/10/Call-for-Papers_Blockchain.pdf) (IoT conference, might be a target for TrustChain re-sell?)
-
-Specifically on distributed ledgers or networking:
-- January 6, 2020, [IFIP Networking 2020](https://networking.ifip.org/2020/)
-
 ### Journals
 - [IEEE Network](https://www.comsoc.org/publications/magazines/ieee-network/cfp) by IEEE (_very_ high impact venue)
 - [Computer Networks](https://www.journals.elsevier.com/computer-networks) by Elsevier
@@ -65,6 +57,14 @@ Specifically on distributed ledgers or networking:
 Journal special issues(OLD):
  - November 15 2018, [Pervasive and Mobile Computing: Special issue on Blockchain Technology and Applications](https://www.journals.elsevier.com/pervasive-and-mobile-computing/call-for-papers/special-issue-on-blockchain-technology-and-applications)
 More CFP: http://www.wikicfp.com/cfp/call?conference=blockchain
+
+### History:
+
+Broad and for systems research in general:
+- March 6, 2020 [COINS](http://coinsconf.com/wp-content/uploads/2019/10/Call-for-Papers_Blockchain.pdf) (IoT conference, might be a target for TrustChain re-sell?)
+
+Specifically on distributed ledgers or networking:
+- January 6, 2020, [IFIP Networking 2020](https://networking.ifip.org/2020/)
 
 Prior events:
 - March 1, 2020, [ACM Collective Intelligence Conference Series](https://ci2020.weebly.com/calls.html) (crowdsourcing focus and systems)
