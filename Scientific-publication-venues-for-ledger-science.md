@@ -49,7 +49,17 @@ Broad and for systems research in general:
 Specifically on distributed ledgers or networking:
 - January 6, 2020, [IFIP Networking 2020](https://networking.ifip.org/2020/)
 
-Journal: "[Peer-to-Peer Networking and Applications](https://www.springer.com/journal/12083)" by Springer
+Journal: 
+- [Journal of Parallel and Distributed Computing](https://www.journals.elsevier.com/journal-of-parallel-and-distributed-computing) by Elsevier
+- [ACM Journal of Parallel and Distributed Computing](https://dl.acm.org/journal/jpdc)
+- [Distributed Computing](https://www.springer.com/journal/446/) (too low impact?)
+- [Peer-to-Peer Networking and Applications](https://www.springer.com/journal/12083) by Springer (insufficient quality for TUDelft)
+- [Data Intelligence](https://www.mitpressjournals.org/toc/dint/current) by MIT press (interdisciplinary community of interest around open data)
+- [Artificial Life](https://www.mitpressjournals.org/toc/artl/current) by MIT press (Collective behaviors of swarms)
+
+Journal special issues(OLD):
+ - November 15 2018, [Pervasive and Mobile Computing: Special issue on Blockchain Technology and Applications](https://www.journals.elsevier.com/pervasive-and-mobile-computing/call-for-papers/special-issue-on-blockchain-technology-and-applications)
+More CFP: http://www.wikicfp.com/cfp/call?conference=blockchain
 
 Prior events:
 - March 1, 2020, [ACM Collective Intelligence Conference Series](https://ci2020.weebly.com/calls.html) (crowdsourcing focus and systems)
@@ -72,7 +82,3 @@ Prior events:
 - December 7 2018, [2019 IEEE International Conference on Blockchain and Cryptocurrency (ICBC 2019)](http://icbc2019.ieee-icbc.org/)
 - January 12, 2019, [IEEE ICDCS 2019](https://theory.utdallas.edu/ICDCS2019/)
 - January 15, 2019, [Tokenomics 2019](http://www.tokenomics2019.org/tokenomics/infoauthors/callforpapers)
-
-Journal special issues:
- - November 15 2018, [Pervasive and Mobile Computing: Special issue on Blockchain Technology and Applications](https://www.journals.elsevier.com/pervasive-and-mobile-computing/call-for-papers/special-issue-on-blockchain-technology-and-applications)
-More CFP: http://www.wikicfp.com/cfp/call?conference=blockchain
