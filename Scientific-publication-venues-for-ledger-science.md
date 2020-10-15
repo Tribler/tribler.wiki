@@ -45,6 +45,8 @@
 - [IEEE Network](https://www.comsoc.org/publications/magazines/ieee-network/cfp) by IEEE (_very_ high impact venue)
 - [Computer Networks](https://www.journals.elsevier.com/computer-networks) by Elsevier
 - [IEEE Transactions on Dependable and Secure Computing](https://www.computer.org/csdl/journal/tq) by IEEE
+- [IEEE Transactions on Multimedia](https://signalprocessingsociety.org/publications-resources/ieee-transactions-multimedia) by IEEE (mostly video coding, also crowdsourcing, swarming, trust)
+- [IEEE Transactions on Communications](https://www.comsoc.org/publications/journals/ieee-tcom) by IEEE (low-level radio up to overlays)
 - [Concurrency and computation: Practice and experience](https://onlinelibrary.wiley.com/journal/15320634) by Wiley
 - [Future Generation Computer Systems](https://www.journals.elsevier.com/future-generation-computer-systems/special-issues) by Elsevier
 - [Journal of Parallel and Distributed Computing](https://www.journals.elsevier.com/journal-of-parallel-and-distributed-computing) by Elsevier
