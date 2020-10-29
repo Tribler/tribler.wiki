@@ -57,6 +57,10 @@
 - [Data Intelligence](https://www.mitpressjournals.org/toc/dint/current) by MIT press (interdisciplinary community of interest around open data)
 - [Artificial Life](https://www.mitpressjournals.org/toc/artl/current) by MIT press (Collective behaviors of swarms)
 
+Emerging Journals:
+- https://cryptoeconomicsystems.pubpub.org/spring20-journalcfp  MIT Press affiliation
+- http://ledgerjournal.org/ojs/ledger/about/editorialTeam (almost looks too good, scam check needed)
+
 Journal special issues(OLD):
  - November 15 2018, [Pervasive and Mobile Computing: Special issue on Blockchain Technology and Applications](https://www.journals.elsevier.com/pervasive-and-mobile-computing/call-for-papers/special-issue-on-blockchain-technology-and-applications)
 More CFP: http://www.wikicfp.com/cfp/call?conference=blockchain
