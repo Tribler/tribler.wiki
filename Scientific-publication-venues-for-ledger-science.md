@@ -6,13 +6,13 @@
 |[ACM HPDC](http://www.wikicfp.com/cfp/program?id=1226)| High-performance Distributed computing, networks | 24.01.2021|
 |[SIGCOMM](https://sigcomm.org/events/sigcomm-conference)| Networks, networked systems | 27.01.2021|
 |[DISCOTEC - DAIS](http://www.discotec.org/2021/) | Distributed applications, blockchains |05.02.2021|
+|[ACM SPAA](https://spaa.acm.org)| Distributed algorithms, data structures | 11.02.2021 |
 |[ICALP](http://easyconferences.eu/icalp2021/cfp/) | Theory, distributed computing | 12.02.2020 |
 |[EUROPAR](https://2021.euro-par.org/calls/)| General distributed computing  | 12.02.2021|
-|[ACM SPAA](https://spaa.acm.org)| Distributed algorithms, data structures | 11.02.2021 |
 |[PODC](https://www.podc.org/podc2021/)| Theory, distributed computing, blockchains | 15.02.2021 |
+|[ICCCN](http://icccn.org/icccn21/call-for-papers/index.html)| Computer networks (design and implementation) | 19.02.2021|
 |[DEBS](https://2021.debs.org/)| Distributed computing, ledgers, blockchains | 05.03.2021|
-|[~~ICCCN~~](http://icccn.org/icccn20/call-for-papers/index.html)| Computer networks (design and implementation) | ~~20.03.2020~~|
-| [~~FOCS~~](https://focs2020.cs.duke.edu/) | Theory, distributed computing | ~~14.04.2020~~ |
+| [FOCS](#) | Theory, distributed computing | 14.04.2021?? |
 | [~~ESA~~](http://algo2020.di.unipi.it/ESA2020/index.html) | Theory, algorithms, distributed computing | ~~29.04.2020~~ |
 |[~~ISPDC~~](https://ispdc2020.ipipan.waw.pl/)| Distributed architectures, applications and algorithms |~~11.05.2020~~|
 |[~~DISC~~](http://www.disc-conference.org/wp/disc2020/)| Theory, distributed computing, blockchain protocols, game-theoretic approaches | ~~14.05.2020~~ |
