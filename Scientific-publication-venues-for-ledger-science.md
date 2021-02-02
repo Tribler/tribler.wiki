@@ -1,10 +1,6 @@
 ### Conferences
 | Conference | Notes / Key words / Relevance | Deadline |
 | --- | --- | --- |
-|[Usenix ATC](https://www.usenix.org/conferences/byname/131)| Systems | 12.01.2021 |
-|[IFIP Networking](https://networking.ifip.org/2021/)| Network architectures, modelling, analysis | 21.01.2021|
-|[ACM HPDC](http://www.wikicfp.com/cfp/program?id=1226)| High-performance Distributed computing, networks | 24.01.2021|
-|[SIGCOMM](https://sigcomm.org/events/sigcomm-conference)| Networks, networked systems | 27.01.2021|
 |[DISCOTEC - DAIS](http://www.discotec.org/2021/) | Distributed applications, blockchains |05.02.2021|
 |[ACM SPAA](https://spaa.acm.org)| Distributed algorithms, data structures | 11.02.2021 |
 |[ICALP](http://easyconferences.eu/icalp2021/cfp/) | Theory, distributed computing | 12.02.2020 |
@@ -41,6 +37,10 @@
 |[SIGMETRICS](http://www.sigmetrics.org/sigmetrics2020/call_for_papers.html)| Quantitative measurements, evaluations of systems/algorithms | 16.10.2020 / 29.01.2021 |
 |[Special Issue on Blockchain for Peer-to-Peer Computing](https://www.springer.com/journal/12083/updates/17751820)| Blockchain, peer-to-peer systems | 30.10.2020 |
 |[STOC](http://acm-stoc.org/stoc2021/)| Theory, distributed algorithms | 06.11.2020 |
+|[Usenix ATC](https://www.usenix.org/conferences/byname/131)| Systems | 12.01.2021 |
+|[IFIP Networking](https://networking.ifip.org/2021/)| Network architectures, modelling, analysis | 21.01.2021|
+|[ACM HPDC](http://www.wikicfp.com/cfp/program?id=1226)| High-performance Distributed computing, networks | 24.01.2021|
+|[SIGCOMM](https://sigcomm.org/events/sigcomm-conference)| Networks, networked systems | 27.01.2021|
 
 
 ### Journals (with impact factor)
