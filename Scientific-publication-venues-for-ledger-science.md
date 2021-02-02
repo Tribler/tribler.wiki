@@ -8,6 +8,7 @@
 |[PODC](https://www.podc.org/podc2021/)| Theory, distributed computing, blockchains | 15.02.2021 |
 |[ICCCN](http://icccn.org/icccn21/call-for-papers/index.html)| Computer networks (design and implementation) | 19.02.2021|
 |[DEBS](https://2021.debs.org/)| Distributed computing, ledgers, blockchains | 05.03.2021|
+|[SYSTOR](http://www.systor.org/2021/cfp.html)| Systems, storage, fault tolerance, trust | 05.03.2021|
 |[IEEE DAPPS 2021](https://ieeedapps.net)| Distributed ledgers, blockchains, decentralized identity, token economy | 27.04.2021|
 | [FOCS](#) | Theory, distributed computing | 14.04.2021?? |
 | [Middleware 2021](https://middleware-conf.github.io/2021/call-for-research-papers/) | Systems, networking, P2P, blockchains | 22.05.2021 |
