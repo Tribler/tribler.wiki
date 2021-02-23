@@ -10,9 +10,9 @@
 |[DEBS](https://2021.debs.org/)| Distributed computing, ledgers, blockchains | 05.03.2021|
 |[SYSTOR](http://www.systor.org/2021/cfp.html)| Systems, storage, fault tolerance, trust | 09.03.2021|
 |[IEEE DAPPS 2021](https://ieeedapps.net)| Distributed ledgers, blockchains, decentralized identity, token economy | 27.04.2021|
-| [FOCS](#) | Theory, distributed computing | 14.04.2021?? |
 | [Middleware 2021](https://middleware-conf.github.io/2021/call-for-research-papers/) | Systems, networking, P2P, blockchains | 22.05.2021 |
 | [ACM Financial Technology'21](https://aft.acm.org/aft21/index.html) | financial infrastructure, cryptocurrencies, applications, blockchains, and exchanges | 27.05.2021 |
+| [FOCS](https://www.cs.yale.edu/homes/vishnoi/focs-2021-cfp.html) | Theory, distributed computing | 03.06.2021 |
 | [~~ESA~~](http://algo2020.di.unipi.it/ESA2020/index.html) | Theory, algorithms, distributed computing | ~~29.04.2020~~ |
 |[~~ISPDC~~](https://ispdc2020.ipipan.waw.pl/)| Distributed architectures, applications and algorithms |~~11.05.2020~~|
 |[~~DISC~~](http://www.disc-conference.org/wp/disc2020/)| Theory, distributed computing, blockchain protocols, game-theoretic approaches | ~~14.05.2020~~ |
