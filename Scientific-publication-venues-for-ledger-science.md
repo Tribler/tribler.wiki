@@ -49,6 +49,7 @@
 - 11.05 [IEEE Communications Magazine](https://www.comsoc.org/publications/magazines/ieee-communications-magazine) by IEEE
 - [IEEE Network](https://www.comsoc.org/publications/magazines/ieee-network/cfp) by IEEE (_very_ high impact venue, low-detail magazine style)
 - 3.11 [Computer Networks](https://www.journals.elsevier.com/computer-networks) by Elsevier
+- 5.57 [Journal of Network and Computer Applications](https://www.journals.elsevier.com/journal-of-network-and-computer-applications) by Elsevier
 - [IEEE Transactions on Dependable and Secure Computing](https://www.computer.org/csdl/journal/tq) by IEEE
 - [IEEE Transactions on Multimedia](https://signalprocessingsociety.org/publications-resources/ieee-transactions-multimedia) by IEEE (mostly video coding, also crowdsourcing, swarming, trust)
 - [IEEE Transactions on Communications](https://www.comsoc.org/publications/journals/ieee-tcom) by IEEE (low-level radio up to overlays)
