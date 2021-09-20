@@ -1,6 +1,16 @@
 ### Conferences
 | Conference | Notes / Key words / Relevance | Deadline |
 | --- | --- | --- |
+|[DICG](https://dicg2020.github.io) | Our workshop, Distributed algorithms, Trust and reputation systems, Decentralization | 21.09.2020|
+|[P2P Financial Systems](https://www.p2pfisy.com/call-for-papers/) | Economics, financial systems, DeFi | 25.09.2021|
+|[AAMAS](https://2022.eurosys.org/calls/call-for-papers/)| Multi-agent Systems, Markets, Auctions and Non-Cooperative Game Theory, Social Choice | 01.10.2021 |
+|[EuroSys](https://2022.eurosys.org/calls/call-for-papers/)| General computer systems, distributed systems | 09.10.2021|
+|[SIGMETRICS](http://www.sigmetrics.org/sigmetrics2020/call_for_papers.html)| Quantitative measurements, evaluations of systems/algorithms | 13.10.2021 / 26.01.2022 |
+|[STOC](http://acm-stoc.org/stoc2022/)| Theory, distributed algorithms | 04.11.2021 |
+|[Usenix ATC](https://www.usenix.org/conference/atc22/call-for-papers)| Systems | 06.01.2022 |
+|[IFIP Networking]()| Network architectures, modelling, analysis | 21.01.2022?|
+|[ACM HPDC](http://www.wikicfp.com/cfp/program?id=1226)| High-performance Distributed computing, networks | 24.01.2021??|
+|[SIGCOMM](https://sigcomm.org/events/sigcomm-conference)| Networks, networked systems | 27.01.2021??|
 |[DISCOTEC - DAIS](http://www.discotec.org/2021/) | Distributed applications, blockchains |05.02.2021|
 |[ACM SPAA](https://spaa.acm.org)| Distributed algorithms, data structures | 11.02.2021 |
 |[ICALP](http://easyconferences.eu/icalp2021/cfp/) | Theory, distributed computing | 12.02.2020 |
@@ -32,17 +42,6 @@
 |[~~IEEE NCA~~](https://www.ieee-nca.org/2020/index.php?p=20_Call_for_Papers.md)| Network computing, including blockchains | ~~07.09.2020~~ |
 |[Usenix NSDI](https://www.usenix.org/conference/nsdi21/call-for-papers)|General networked systems|10.09.2020|
 |[ICISSP](http://www.icissp.org/CallForPapers.aspx)|Identity and Trust Management, Distributed Ledgers and Blockchain Technologies and Applications| 14.09.2020 |
-|[DICG](https://dicg2020.github.io) | Our workshop, Distributed algorithms, Trust and reputation systems, Decentralization | 21.09.2020|
-|[P2P Financial Systems](https://www.p2pfisy.com/call-for-papers/) | Economics, financial systems | 25.09.2020|
-|[EuroSys](https://2021.eurosys.org/cfp.html#cfp)| General computer systems, distributed systems | 09.10.2020|
-|[AAMAS](https://aamas2021.soton.ac.uk/calls/papers/)| Multi-agent Systems, Markets, Auctions and Non-Cooperative Game Theory, Social Choice | 09.10.2020 |
-|[SIGMETRICS](http://www.sigmetrics.org/sigmetrics2020/call_for_papers.html)| Quantitative measurements, evaluations of systems/algorithms | 16.10.2020 / 29.01.2021 |
-|[Special Issue on Blockchain for Peer-to-Peer Computing](https://www.springer.com/journal/12083/updates/17751820)| Blockchain, peer-to-peer systems | 30.10.2020 |
-|[STOC](http://acm-stoc.org/stoc2021/)| Theory, distributed algorithms | 06.11.2020 |
-|[Usenix ATC](https://www.usenix.org/conferences/byname/131)| Systems | 12.01.2021 |
-|[IFIP Networking](https://networking.ifip.org/2021/)| Network architectures, modelling, analysis | 21.01.2021|
-|[ACM HPDC](http://www.wikicfp.com/cfp/program?id=1226)| High-performance Distributed computing, networks | 24.01.2021|
-|[SIGCOMM](https://sigcomm.org/events/sigcomm-conference)| Networks, networked systems | 27.01.2021|
 
 
 ### Journals (with impact factor)
