@@ -81,6 +81,7 @@ Specifically on distributed ledgers or networking:
 - January 6, 2020, [IFIP Networking 2020](https://networking.ifip.org/2020/)
 
 Prior events:
+- August 8, 2021, [IEEE International Conference on Collaboration and Internet Computing](http://jenkins-ci.tribler.org)
 - March 1, 2020, [ACM Collective Intelligence Conference Series](https://ci2020.weebly.com/calls.html) (crowdsourcing focus and systems)
 - January 10 2019, https://www.usenix.org/conference/atc19/call-for-papers
 - May 16 2019, [DISC 2019](http://www.disc-conference.org/wp/disc2019/call-for-papers/)
