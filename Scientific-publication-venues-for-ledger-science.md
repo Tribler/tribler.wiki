@@ -68,6 +68,9 @@ Emerging Journals:
 - https://cryptoeconomicsystems.pubpub.org/spring20-journalcfp  MIT Press affiliation
 - http://ledgerjournal.org/ojs/ledger/about/editorialTeam (almost looks too good, scam check needed)
 
+ToDo: machine learning; MLSys conf., EuroMLSys workshop, DistributedML workshop, and JSys journal.
+
+ToDo: Web3; ??
 
 Journal special issues(OLD):
  - November 15 2018, [Pervasive and Mobile Computing: Special issue on Blockchain Technology and Applications](https://www.journals.elsevier.com/pervasive-and-mobile-computing/call-for-papers/special-issue-on-blockchain-technology-and-applications)
