@@ -1,6 +1,7 @@
 ### Conferences
 | Conference | Notes / Key words / Relevance | Deadline |
 | --- | --- | --- |
+| [SRDS 2023](https://srds-conference.org/index.html) | International Symposium on Reliable _Distributed Systems_. Also ML | 22.04.2023 |
 |[DICG](https://dicg2020.github.io) | Our workshop, Distributed algorithms, Trust and reputation systems, Decentralization | 21.09.2020|
 |[P2P Financial Systems](https://www.p2pfisy.com/call-for-papers/) | Economics, financial systems, DeFi | 25.09.2021|
 |[AAMAS](https://2022.eurosys.org/calls/call-for-papers/)| Multi-agent Systems, Markets, Auctions and Non-Cooperative Game Theory, Social Choice | 01.10.2021 |
