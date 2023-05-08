@@ -17,3 +17,8 @@ Early work from [2005 by Delft provides a simple and realistic experimental appr
 ### EU-ID: passport-grade Self-sovereign identity for Europe
 
 ###
+
+# 10 ECTS Literature survey at Tribler lab
+
+See example: https://arxiv.org/search/?query=pouwelse+survey&searchtype=all&source=header
+Approach: read 30+ papers, put them in a table, call this a taxonomy, write code, make screenshot, include this, DONE.
