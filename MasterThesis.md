@@ -2,7 +2,7 @@
 
 :warning: You need to share our love for running code and operational systems. :warning: 
 
-The Tribler lab takes inspiration from Linux, Wikipedia, Bittorrent, and Bitcoin. These technologies disrupted existing industries and brought change to the world. You thesis will contribute to something similar. All thesis projects are exploratory _research_ projects 45 ECTS master thesis.
+The Tribler lab takes inspiration from Linux, Wikipedia, Bittorrent, and Bitcoin. These technologies disrupted existing industries and brought change to the world. You thesis will contribute to something similar. All thesis projects are exploratory _research_ projects of 45 ECTS.
 We offer a very wide range of topics: Web3, decentralised learning, blockchains, digital trust, digital identity, digital Euros, personal data vaults, etc. 
 
 [See all ongoing and past master thesis projects on Github](https://github.com/Tribler/tribler/issues?q=label%3A%22type%3A+MSc-Thesis-Work%22).
@@ -22,6 +22,10 @@ The [superapp by Delft](https://github.com/Tribler/trustchain-superapp) is the s
 
 ### Web3 Seedbox Mining for Bitcoin
 You master thesis focus is on the key part of the Web3 technology stack: content storage and dissemination. Pay Bittorrent seeders in Bitcoin for their efforts. Create a self-organising and censorship-free content platform based on free-market principles.
+
+### DAO - the future of the firm
+
+We believe that the DAO is the future of the firm, providing economic activity without boundaries. See [prior work by Delft: our unstoppable DAO](https://dl.acm.org/doi/pdf/10.1145/3565383.3566112). Your task is to further realise this dream of a robot economy or even the [fourth industrial revolution](https://lawjournal.ku.edu/wp-content/uploads/2019/12/V29_JournalOnline_Sulkowski_Web1.pdf). Key goals are collective money and democratic decision making processes.
 
 ### GoldEuro for offline payments
 
