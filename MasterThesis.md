@@ -3,7 +3,10 @@
 :warning: You need to share our love for running code and operational systems. :warning: 
 
 The Tribler lab takes inspiration from Linux, Wikipedia, Bittorrent, and Bitcoin. These technologies disrupted existing industries and brought change to the world. You thesis will contribute to something similar. All thesis projects are exploratory _research_ projects 45 ECTS master thesis.
-We offer a very wide range of topics: Web3, decentralised learning, blockchains, digital trust, digital identity, digital Euros, personal data vaults, etc.
+We offer a very wide range of topics: Web3, decentralised learning, blockchains, digital trust, digital identity, digital Euros, personal data vaults, etc. 
+
+[See all ongoing and past master thesis projects on Github](https://github.com/Tribler/tribler/issues?q=label%3A%22type%3A+MSc-Thesis-Work%22).
+Every master thesis is documented on Github, code is on Github, and all thesis drafts are on Github. Every progress meeting is documented in a few lines, we publish our findings immediately, providing [open notebook science](https://en.wikipedia.org/wiki/Open-notebook_science). Various open topics:
 
 ### Decentralised Machine Learning
 
