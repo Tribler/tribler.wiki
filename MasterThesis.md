@@ -14,6 +14,8 @@ Early work from [2005 by Delft provides a simple and realistic experimental appr
 
 ### GoldEuro for offline payments
 
+You master thesis task is to design and deploy a Euro coin with true gold value. For several years we have building prototypes at Delft for the upcoming digital Euro. See the [latest offline Euro work by a team of master students for 5 ECTS](https://github.com/Tribler/tribler/issues/7296#issuecomment-1519965646). By using a small amount of antique gold it is possible to back a digital stable coin. The GoldEuro is an ownership token for actual physical gold. As such, it is stable, well understood legally, and easy to deploy. Going back to the gold standard has significant implication for payment systems and central banks. Money again has intrinsic value, limiting commercial money creation by banks. With GoldEuro citizens take back power in the global economy.
+
 ### EU-ID: passport-grade Self-sovereign identity for Europe
 
 ###
