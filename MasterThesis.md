@@ -1,16 +1,24 @@
 # Master thesis at Tribler lab
 
-You need to share our love for running code and operational systems.
+:warning: You need to share our love for running code and operational systems. :warning: 
 
-All thesis projects are exploratory _research_ projects 45 ECTS master thesis.
-We offer a very wide range of topics: Web3, decentralised learning, blockchains, digital identity, digital Euros, personal data vaults, digital trust, etc.
+The Tribler lab takes inspiration from Linux, Wikipedia, Bittorrent, and Bitcoin. These technologies disrupted existing industries and brought change to the world. You thesis will contribute to something similar. All thesis projects are exploratory _research_ projects 45 ECTS master thesis.
+We offer a very wide range of topics: Web3, decentralised learning, blockchains, digital trust, digital identity, digital Euros, personal data vaults, etc.
 
 ### Decentralised Machine Learning
 
-PageRank is the defining centralised algorithm of Google. A small field is investigating architectures for decentralised machine learning. One of the initial works in this field is from Delft, [G-Rank: Unsupervised Continuous Learn-to-Rank for Edge Devices in a P2P Network](https://arxiv.org/pdf/2301.12530.pdf). The goal of this master thesis is to understand, improve, and implement the first true decentralised machine learning algorithm.
+PageRank is the defining centralised algorithm of Google. A small field is investigating architectures for decentralised machine learning. One of the initial works in this field is from Delft, [G-Rank: Unsupervised Continuous Learn-to-Rank for Edge Devices in a P2P Network](https://arxiv.org/pdf/2301.12530.pdf). The goal of this master thesis is to understand, improve, and implement the first true decentralised machine learning algorithm. The application of your algorithm is Internet search or something else you prefer.
 
 As a general intro, read the [Wikipedia entry on decentralised search engines](https://en.wikipedia.org/wiki/Distributed_search_engine).
 Early work from [2005 by Delft provides a simple and realistic experimental approach to the problem of media discovery](https://grouplens.org/beyond2005/full/pouwelse.pdf) and recommendation, you are required to understand the basic algorithm of semantic clustering (e.g. taste buddies). [A paper from 2012](https://arxiv.org/pdf/1109.1396.pdf) proposes a model where mobile phones use gossip learning to compute a linear model, without revealing local models and without storing the full data set. Another classic attempt from [2003 onwards is the decentralised YaCy search engine](https://www.esat.kuleuven.be/cosic/publications/article-2459.pdf) with a web crawler, complex hashing, and reverse word index.
+
+
+### Web3 technology stack
+
+The [superapp by Delft](https://github.com/Tribler/trustchain-superapp) is the starting point of a Web3 alternative for Big Tech.
+
+### Web3 Seedbox Mining for Bitcoin
+You master thesis focus is on the key part of the Web3 technology stack: content storage and dissemination. Pay Bittorrent seeders in Bitcoin for their efforts. Create a self-organising and censorship-free content platform based on free-market principles.
 
 ### GoldEuro for offline payments
 
