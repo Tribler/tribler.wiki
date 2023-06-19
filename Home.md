@@ -40,18 +40,10 @@ This wiki page contains our main technical documentation, highlights:
 
 |               Topic and open Github issue                         |   Researcher  |
 | ----------------------------------------------------------------- | ------------- |
-|[Deceptively simple trust model](https://github.com/Tribler/tribler/issues/4481) |Alexander Stannat|
-|Beyond decentral exchanges: [Single universal global market](https://github.com/Tribler/tribler/issues/5221) | Joost V.|
-|[EuroToken - an open alternative to Facebook Libra](https://github.com/Tribler/tribler/issues/4629) and JPMorgan coin |Wessel Blokzijl|
-|[ArtistCoin - Fairness for artists](https://github.com/Tribler/tribler/issues/5134), audio streaming service without any intermediaries | Tim W.|
-|[Real-time updates to the trust model and visualisation](https://github.com/Tribler/tribler/issues/10) of random walks| Can Umut|
+| [5G overlay network for decentralised On-Device Machine Learning](https://github.com/Tribler/tribler/issues/7258) | Orestis Kanaris |
 |Making Trustchain scale to enterprise level [with a large stress testing experiment](https://github.com/Tribler/tribler/issues/4140) |Bulat Nasrulin|
 |IPv8 resilient overlay: [Sybil-resilience through latency-based shadow-banning](https://github.com/Tribler/tribler/issues/2541)|Quinten Stokkink|
 |[Universal wallet](https://github.com/Tribler/tribler/issues/5576) for identity, attestations, and money|Rowdy Chotkan|
-|Youtube-like scale: [Gigachannels with 1 billion magnet links](https://github.com/Tribler/tribler/issues/3971) |Vadim|
-| A [live token economy](https://github.com/Tribler/tribler/issues/3337) and distributed [marketplace for bandwidth tokens](https://github.com/Tribler/tribler/issues/2559) |Martijn de Vos|
-|Low-level debugging of [Tor-like tunnels](https://github.com/Tribler/tribler/issues/2620) and [performance in general](https://github.com/Tribler/tribler/issues/2548)|Vadim|
-|[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/2571); anon compatible|Ewout Bongers|
 |[Gossiping torrent popularity to scale to millions of torrents](https://github.com/Tribler/tribler/issues/4256)|Sandip, Alexander and Andrei|
 
 Open projects for new TUDelft master thesis students: Tor-like streaming, self-sovereign identity and authentication on Android, relevance ranking of search results (+swarm popularity), perfect metadata through distributed crowdsourcing, self-reinforcing trust, and perfect network connectivity using NAT/Firewall traversal.
@@ -59,6 +51,15 @@ Speculative projects with long-term focus: [prediction market for climate change
 
 |               Project: Waiting for new developers                |   Prior Dev   |
 | ----------------------------------------------------------------- | ------------- |
+|[Deceptively simple trust model](https://github.com/Tribler/tribler/issues/4481) |Alexander Stannat|
+|Beyond decentral exchanges: [Single universal global market](https://github.com/Tribler/tribler/issues/5221) | Joost V.|
+|[EuroToken - an open alternative to Facebook Libra](https://github.com/Tribler/tribler/issues/4629) and JPMorgan coin |Wessel Blokzijl|
+|[ArtistCoin - Fairness for artists](https://github.com/Tribler/tribler/issues/5134), audio streaming service without any intermediaries | Tim W.|
+|[Real-time updates to the trust model and visualisation](https://github.com/Tribler/tribler/issues/10) of random walks| Can Umut|
+|Youtube-like scale: [Gigachannels with 1 billion magnet links](https://github.com/Tribler/tribler/issues/3971) |Vadim|
+| A [live token economy](https://github.com/Tribler/tribler/issues/3337) and distributed [marketplace for bandwidth tokens](https://github.com/Tribler/tribler/issues/2559) |Martijn de Vos|
+|Low-level debugging of [Tor-like tunnels](https://github.com/Tribler/tribler/issues/2620) and [performance in general](https://github.com/Tribler/tribler/issues/2548)|Vadim|
+|[Blockchain: detect freeriders, refuse service](https://github.com/Tribler/tribler/issues/2571); anon compatible|Ewout Bongers|
 |self-sovereign identity+trust: [overview](https://github.com/Tribler/tribler/issues/2682), [biometric validation](https://github.com/Tribler/tribler/issues/2812), boosted [privacy](https://github.com/Tribler/tribler/issues/3013), and [voting pass](https://github.com/Tribler/tribler/issues/2918) |8 students|
 |Distributed Apps: [autonomous code execution using IPv8 plugins](https://github.com/Tribler/tribler/issues/2943) |Mitchell Olsthoorn|
 | P2P 4G - [Universal connectivity using imperfect hardware](https://github.com/Tribler/tribler/issues/4827) | Matt S. |
