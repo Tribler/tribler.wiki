@@ -40,6 +40,7 @@ This wiki page contains our main technical documentation, highlights:
 
 |               Topic and open Github issue                         |   Researcher  |
 | ----------------------------------------------------------------- | ------------- |
+| [Web3Recommend: Decentralised Web3 social recommendations with trust and relevance balance](https://github.com/Tribler/tribler/issues/6942) | [Rohan Madhwal](https://github.com/rmadhwal)
 | [exploring LLM as a database](https://github.com/Tribler/tribler/issues/7435) | Xueyuan Chen |
 | [5G overlay network for decentralised On-Device Machine Learning](https://github.com/Tribler/tribler/issues/7258) | Orestis Kanaris |
 |Making Trustchain scale to enterprise level [with a large stress testing experiment](https://github.com/Tribler/tribler/issues/4140) |Bulat Nasrulin|
