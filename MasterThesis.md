@@ -39,3 +39,10 @@ You master thesis task is to design and deploy a Euro coin with true gold value.
 
 See example: https://arxiv.org/search/?query=pouwelse+survey&searchtype=all&source=header
 Approach: read 30+ papers, put them in a table, call this a taxonomy, write code, make screenshot, include this, DONE.
+Template for the TUDelft literature Survey is as follows:
+- Based on arXiv IEEE 2-clumn format in latex
+- Indicate that this is not a classical scientific article, but student project 
+![image](https://github.com/Tribler/tribler/assets/325224/910d841c-6a5e-46f5-a7f8-aeaa9e748f02)
+- First section Introduction
+- Problem Description
+- 
