@@ -45,4 +45,5 @@ Template for the TUDelft literature Survey is as follows:
 ![image](https://github.com/Tribler/tribler/assets/325224/910d841c-6a5e-46f5-a7f8-aeaa9e748f02)
 - First section Introduction
 - Problem Description
-- 
+- One or few section with the focus of the survey
+- Literature survey has always 1 essential taxonomy table. Taxonomy in a single glance. Systematic overview of past years of innovation. Key milestones identified. Scientific grounding, 1 or more scientific article per entry/line/milestone. Table with overview and literature, [see brilliant With Honours](https://arxiv.org/pdf/2301.06938.pdf) example: ![image](https://user-images.githubusercontent.com/325224/214526306-8f85d788-08e0-45da-9695-f92e33f78f98.png)
