@@ -37,6 +37,8 @@ You master thesis task is to design and deploy a Euro coin with true gold value.
 
 # 10 ECTS Literature survey at Tribler lab
 
+[Official TUDelft 10 ECTS course code and description](https://studiegids.tudelft.nl/a101_displayCourse.do?course_id=64362)
+
 See example: https://arxiv.org/search/?query=pouwelse+survey&searchtype=all&source=header
 Approach: read 30+ papers, put them in a table, call this a taxonomy, write code, make screenshot, include this, DONE.
 Template for the TUDelft literature Survey is as follows:
