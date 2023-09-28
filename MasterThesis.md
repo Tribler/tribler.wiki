@@ -49,3 +49,24 @@ Template for the TUDelft literature Survey is as follows:
 - Problem Description
 - One or few section with the focus of the survey
 - Literature survey has always 1 essential taxonomy table. Taxonomy in a single glance. Systematic overview of past years of innovation. Key milestones identified. Scientific grounding, 1 or more scientific article per entry/line/milestone. Table with overview and literature, [see brilliant With Honours](https://arxiv.org/pdf/2301.06938.pdf) example: ![image](https://user-images.githubusercontent.com/325224/214526306-8f85d788-08e0-45da-9695-f92e33f78f98.png)
+
+### TUDelft master thesis timings and schedule
+
+Official [TUDelft Requirements and timing in preparation for the Thesis assessment](https://www.tudelft.nl/en/student/eemcs-student-portal/education/graduation-msc/assessment/requirements-timing)
+
+- First steps
+  - Get "green light" from the Thesis Advisor
+  - Set the date for the defence
+- 40 working days before the planned assessment (defence)
+  - Hand in final version of the thesis report (to Thesis Advisor).
+-30 working days before the planned assessment
+  - Submit the examination application via the [‘Final Examination Form’](https://filelist.tudelft.nl/Studentenportal/Faculteitspecifiek/EWI/Studeren/Formulieren/MSc%20formulieren/AM/Final%20Examination%20Form%20MSc%20programmes%20EEMCS%20v21042023.docx), signed by the responsible professor. The Board of Examiners checks fulfilment of all requirements. For SET you will find the Final Examination Form [here](https://www.tudelft.nl/en/student/eemcs-student-portal/education/forms/msc-forms).
+Make a reservation for a room/lecture hall.
+- (At least) 20 working days before the planned assessment
+  - Send the final report to the members of the Thesis Committee and invite the Thesis Committee for the Assessment. Supply a digital or printed copy of the final Thesis report to the members of the Thesis Committee.
+- 10 working days before the planned assessment
+  - The Thesis Committee sends her remarks to you and the thesis advisor. 
+  - You send a clear announcement of the Thesis defence to the Thesis Committee members, to the staff of the department of the chosen specialisation with the title of the thesis, the place of the defence, the date and time, the committee, and the abstract of his project (250 words). If you wish, you may also invite family and friends.
+- (At least) 5 working days before the planned assessment
+  - You incorporate the remarks into the Thesis report. 
+  - You upload a pdf of the final version of the Thesis report in the electronic [TU Delft repository](https://repository.tudelft.nl/).
