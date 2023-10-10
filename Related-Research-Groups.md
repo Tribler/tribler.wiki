@@ -21,5 +21,6 @@ This page lists other research labs - mostly in Europe - that are involved with 
 | Umeå University | [Autonomous Distributed Systems Lab](https://www.umu.se/en/research/groups/autonomous-distributed-systems-lab/) | [Erik Elmroth](https://scholar.google.nl/citations?user=1V16cckAAAAJ) | 47 |
 | University of Neuchâtel| [Complex Systems](http://www.unine.ch/iiun/home/chaires-de-recherche/systemes-complexes.html) | [Pascal Felber](https://scholar.google.nl/citations?user=Rl7te6EAAAAJ) | 54 |
 | University of Pisa | [Pisa Distributed Ledger Laboratory](https://sites.google.com/unipi.it/pisadltlaboratory) | [Laura Ricci](https://scholar.google.nl/citations?user=ODbzAR4AAAAJ) | 29 |
+| University of Zaragoza | [Distributed Information Systems (SID)](http://sid.cps.unizar.es/) | [Eduardo Mena](https://scholar.google.nl/citations?user=nrYfN2AAAAAJ) | 31 |
 
 **DISCLAIMER: None of the information on this page is guaranteed to be correct! All listed information is best-effort only!**
