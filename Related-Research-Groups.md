@@ -8,6 +8,7 @@ This page lists other research labs - throughout the world - that are involved w
 
 | University | Group/Project | Responsible Professor(s) |
 | --- | --- | --- |
+| Cambridge | [Systems Research Group](https://www.cl.cam.ac.uk/research/srg/) | Richard Mortier |
 | EPFL | [Distributed Information Systems Laboratory](https://www.epfl.ch/labs/lsir/) | Karl Aberer |
 | ETH Zurich | [Distributed Computing Group](https://disco.ethz.ch/) | Roger Wattenhofer |
 | KTH Royal Institute of Technology | [Distributed Computing at KTH (DC@KTH)](https://dcatkth.github.io/) | Seif Haridi |
