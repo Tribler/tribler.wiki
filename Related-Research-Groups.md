@@ -11,6 +11,7 @@ This page lists other research labs - mostly in Europe - that are involved with 
 | KTH Royal Institute of Technology | [Distributed Computing at KTH (DC@KTH)](https://dcatkth.github.io/) | [Seif Haridi](https://scholar.google.nl/citations?user=p4TZRwMAAAAJ) (retired) | 42 |
 | KU Leuven | [DistriNet Research Unit](https://distrinet.cs.kuleuven.be/) | [Wouter Joosen](https://scholar.google.com/citations?user=OvjooqcAAAAJ) | 59 |
 | Politecnico di Torino | [GRAphics and INtelligent Systems (GRAINS)](https://www.dauin.polito.it/research/research_groups/grains_graphics_and_intelligent_systems) | [Fabrizio Lamberti](https://scholar.google.nl/citations?user=w-x8r1QAAAAJ) (retired?) | 32 |
+| RWTH Aachen University | [Communication and Distributed Systems](https://www.comsys.rwth-aachen.de/home) | [Klaus Wehrle](https://scholar.google.nl/citations?user=3jzgrIcAAAAJ) | 50 |
 | Sapienza University of Rome | [Distributed Systems](https://www.diag.uniroma1.it/gruppi-di-ricerca/18322) | [Silvia Bonomi](https://scholar.google.nl/citations?user=s-szb04AAAAJ) | 17 |
 | Technical University of Catalonia | [Distributed Systems Group](https://dsg.ac.upc.edu/) | [Felix Freitag](https://scholar.google.nl/citations?user=6wJ4ZdQAAAAJ) | 23 |
 | Technical University of Munich | [Chair of Distributed Systems and Operating Systems](https://dse.in.tum.de/) | [Pramod Bhatotia](https://scholar.google.com/citations?user=_nr10fgAAAAJ) | 28 |
