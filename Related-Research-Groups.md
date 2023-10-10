@@ -8,10 +8,14 @@ This page lists other research labs - mostly in Europe - that are involved with 
 | Cambridge | [Systems Research Group](https://www.cl.cam.ac.uk/research/srg/) | [Richard Mortier](https://scholar.google.nl/citations?user=9LJgRFAAAAAJ) | 45 |
 | EPFL | [Distributed Information Systems Laboratory](https://www.epfl.ch/labs/lsir/) | [Karl Aberer](https://scholar.google.nl/citations?user=ifU81ikAAAAJ) | 74 |
 | ETH Zurich | [Distributed Computing Group](https://disco.ethz.ch/) | [Roger Wattenhofer](https://scholar.google.nl/citations?user=EG3VPm4AAAAJ) | 91 |
-| KTH Royal Institute of Technology | [Distributed Computing at KTH (DC@KTH)](https://dcatkth.github.io/) | [Seif Haridi](https://scholar.google.nl/citations?user=p4TZRwMAAAAJ) (retired) | 42 |
+| KTH Royal Institute of Technology | [Distributed Computing at KTH (DC@KTH)](https://dcatkth.github.io/) | [Seif Haridi](https://scholar.google.nl/citations?user=p4TZRwMAAAAJ) | 42 |
 | KU Leuven | [DistriNet Research Unit](https://distrinet.cs.kuleuven.be/) | [Wouter Joosen](https://scholar.google.com/citations?user=OvjooqcAAAAJ) | 59 |
 | Sapienza University of Rome | [Distributed Systems](https://www.diag.uniroma1.it/gruppi-di-ricerca/18322) | [Silvia Bonomi](https://scholar.google.nl/citations?user=s-szb04AAAAJ) | 17 |
+| Technical University of Catalonia | [Distributed Systems Group](https://dsg.ac.upc.edu/) | [Felix Freitag](https://scholar.google.nl/citations?user=6wJ4ZdQAAAAJ) | 23 |
+| Technical University of Munich | [Chair of Distributed Systems and Operating Systems](https://dse.in.tum.de/) | [Pramod Bhatotia](https://scholar.google.com/citations?user=_nr10fgAAAAJ) | 28 |
 | TU Berlin | [Internet Architecture and Management](https://www.tu.berlin/en/eninet) | [Stefan Schmid](https://scholar.google.nl/citations?user=o3Mh4FwAAAAJ) | 51 |
+| TU Darmstadt | [Distributed and Networked Systems Lab (Systems@TUDa)](https://www.informatik.tu-darmstadt.de/systems/systems_tuda/index.en.jsp) | [Zsolt István](https://scholar.google.nl/citations?user=lYvE47UAAAAJ) | 15 |
+| TU Wien | [Distributed Systems Group](https://dsg.tuwien.ac.at/) | [Schahram Dustdar](https://scholar.google.nl/citations?user=0n5S6uUAAAAJ) | 91 |
 | Umeå University | [Autonomous Distributed Systems Lab](https://www.umu.se/en/research/groups/autonomous-distributed-systems-lab/) | [Erik Elmroth](https://scholar.google.nl/citations?user=1V16cckAAAAJ) | 47 |
 | University of Neuchâtel| [Complex Systems](http://www.unine.ch/iiun/home/chaires-de-recherche/systemes-complexes.html) | [Pascal Felber](https://scholar.google.nl/citations?user=Rl7te6EAAAAJ) | 54 |
 
