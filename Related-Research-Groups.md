@@ -1,9 +1,9 @@
 
 # Related Research Groups in Distributed Systems
 
-This page lists other research labs - mostly in Europe - that are involved with Distributed Systems. (_This page is a work in progress: check back later!_)
+This page lists other research labs - mostly in Europe - that are involved with Distributed Systems and close to our own work. (_This page is a work in progress: check back later!_)
 
-| University | Group/Project | Responsible Professor(s) | H-index |
+| University | Group/Project | Professor | H-index |
 | --- | --- | --- | --- |
 | Cambridge | [Systems Research Group](https://www.cl.cam.ac.uk/research/srg/) | [Richard Mortier](https://scholar.google.nl/citations?user=9LJgRFAAAAAJ) | 45 |
 | EPFL | [Distributed Information Systems Laboratory](https://www.epfl.ch/labs/lsir/) | [Karl Aberer](https://scholar.google.nl/citations?user=ifU81ikAAAAJ) | 74 |
