@@ -8,6 +8,7 @@ This page lists other research labs - mostly in Europe - that are involved with 
 | Cambridge | [Systems Research Group](https://www.cl.cam.ac.uk/research/srg/) | [Richard Mortier](https://scholar.google.nl/citations?user=9LJgRFAAAAAJ) | 45 |
 | EPFL | [Distributed Information Systems Laboratory](https://www.epfl.ch/labs/lsir/) | [Karl Aberer](https://scholar.google.nl/citations?user=ifU81ikAAAAJ) | 74 |
 | ETH Zurich | [Distributed Computing Group](https://disco.ethz.ch/) | [Roger Wattenhofer](https://scholar.google.nl/citations?user=EG3VPm4AAAAJ) | 91 |
+| Free University Amsterdam | [@Large Research](https://atlarge-research.com/) | [Alexandru Iosup](https://scholar.google.nl/citations?user=7wwQ7twAAAAJ) | 52 |
 | KTH Royal Institute of Technology | [Distributed Computing at KTH (DC@KTH)](https://dcatkth.github.io/) | [Seif Haridi](https://scholar.google.nl/citations?user=p4TZRwMAAAAJ) (retired) | 42 |
 | KU Leuven | [DistriNet Research Unit](https://distrinet.cs.kuleuven.be/) | [Wouter Joosen](https://scholar.google.com/citations?user=OvjooqcAAAAJ) | 59 |
 | Politecnico di Torino | [GRAphics and INtelligent Systems (GRAINS)](https://www.dauin.polito.it/research/research_groups/grains_graphics_and_intelligent_systems) | [Fabrizio Lamberti](https://scholar.google.nl/citations?user=w-x8r1QAAAAJ) (retired?) | 32 |
