@@ -1,7 +1,7 @@
 
 # Related Research Groups in Distributed Systems
 
-This page lists other research labs - mostly in Europe - that are involved with Distributed Systems and close to our own work. (_This page is a work in progress: check back later!_)
+This page lists other research labs - mostly in Europe - that are involved with Distributed Systems and close to our own work.
 
 | University | Group/Project | (Full) Professor | H-index |
 | --- | --- | --- | --- |
