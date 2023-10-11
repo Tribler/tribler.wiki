@@ -25,9 +25,11 @@ This page lists other research labs - mostly in Europe - that are involved with 
 | TU Darmstadt | [Distributed and Networked Systems Lab (Systems@TUDa)](https://www.informatik.tu-darmstadt.de/systems/systems_tuda/index.en.jsp) | [Zsolt István](https://scholar.google.nl/citations?user=lYvE47UAAAAJ) | 15 |
 | TU Wien | [Distributed Systems Group](https://dsg.tuwien.ac.at/) | [Schahram Dustdar](https://scholar.google.nl/citations?user=0n5S6uUAAAAJ) | 91 |
 | Umeå University | [Autonomous Distributed Systems Lab](https://www.umu.se/en/research/groups/autonomous-distributed-systems-lab/) | [Erik Elmroth](https://scholar.google.nl/citations?user=1V16cckAAAAJ) | 47 |
+| University of Athens | [Distributed Systems Research](http://ds.di.uoa.gr/) | [Mema Roussopoulos](https://scholar.google.nl/citations?user=qLsQy6wAAAAJ) | 27 |
 | University of Bologna | [Networks, middleware, distributed and mobile systems (DISI)](https://disi.unibo.it/en/research/research-areas/networks-middleware-distributed-and-mobile-systems) | [Özalp Babaoğlu](https://scholar.google.com/citations?user=r3bG1AUAAAAJ) | 43 |
 | University of Neuchâtel| [Complex Systems](http://www.unine.ch/iiun/home/chaires-de-recherche/systemes-complexes.html) | [Pascal Felber](https://scholar.google.nl/citations?user=Rl7te6EAAAAJ) | 54 |
 | University of Pisa | [Pisa Distributed Ledger Laboratory](https://sites.google.com/unipi.it/pisadltlaboratory) | [Laura Ricci](https://scholar.google.nl/citations?user=ODbzAR4AAAAJ) | 29 |
+| University of Stavanger | [Relab: Reliable Systems Lab](https://www.uis.no/en/relab-reliable-systems-lab) | [Hein Meling](https://scholar.google.nl/citations?user=zL_r5hgAAAAJ) | 18 |
 | University of Surrey | [Distributed and Networked Systems](https://www.surrey.ac.uk/department-computer-science/research/distributed-and-networked-systems-group) | [Gregory Chockler](https://scholar.google.nl/citations?user=k27EkqMAAAAJ) | 28 |
 | University of Szeged | [Computer Algorithms and Artificial Intelligence](https://www.inf.u-szeged.hu/en/algmi) | [Márk Jelasity](https://scholar.google.com/citations?user=ScDJx68AAAAJ) | 40 |
 | University of Toronto | [Computer Engineering Research Group](https://www.eecg.utoronto.ca/) | [Andreas Veneris](https://scholar.google.com/citations?user=ItQhxCkAAAAJ) | 29 |
