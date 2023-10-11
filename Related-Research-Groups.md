@@ -3,7 +3,7 @@
 
 This page lists other research labs - mostly in Europe - that are involved with Distributed Systems and close to our own work. (_This page is a work in progress: check back later!_)
 
-| University | Group/Project | Professor | H-index |
+| University | Group/Project | (Full) Professor | H-index |
 | --- | --- | --- | --- |
 | Cambridge | [Systems Research Group](https://www.cl.cam.ac.uk/research/srg/) | [Richard Mortier](https://scholar.google.nl/citations?user=9LJgRFAAAAAJ) | 45 |
 | Cornell University | [Systems and Networking](https://www.cs.cornell.edu/Research/systems/) | [Robbert van Renesse](https://scholar.google.com/citations?user=uJbM58UAAAAJ) | 69 |
