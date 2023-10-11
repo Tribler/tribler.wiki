@@ -27,6 +27,7 @@ This page lists other research labs - mostly in Europe - that are involved with 
 | University of Neuchâtel| [Complex Systems](http://www.unine.ch/iiun/home/chaires-de-recherche/systemes-complexes.html) | [Pascal Felber](https://scholar.google.nl/citations?user=Rl7te6EAAAAJ) | 54 |
 | University of Pisa | [Pisa Distributed Ledger Laboratory](https://sites.google.com/unipi.it/pisadltlaboratory) | [Laura Ricci](https://scholar.google.nl/citations?user=ODbzAR4AAAAJ) | 29 |
 | University of Surrey | [Distributed and Networked Systems](https://www.surrey.ac.uk/department-computer-science/research/distributed-and-networked-systems-group) | [Gregory Chockler](https://scholar.google.nl/citations?user=k27EkqMAAAAJ) | 28 |
+| University of Szeged | [Computer Algorithms and Artificial Intelligence](https://www.inf.u-szeged.hu/en/algmi) | [Márk Jelasity](https://scholar.google.com/citations?user=ScDJx68AAAAJ) | 40 |
 | University of Toronto | [Computer Engineering Research Group](https://www.eecg.utoronto.ca/) | [Andreas Veneris](https://scholar.google.com/citations?user=ItQhxCkAAAAJ) | 29 |
 | University of Toronto | [Computer Engineering Research Group](https://www.eecg.utoronto.ca/) | [Hans-Arno Jacobsen](https://scholar.google.com/citations?user=85bt-X0AAAAJ) | 56 |
 | University of Trento | _no or unknown related group_ | [Alberto Montresor](https://scholar.google.com/citations?user=1Z5aqBAAAAAJ) | 43 |
