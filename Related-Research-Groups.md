@@ -32,7 +32,7 @@ This page lists other research labs - mostly in Europe - that are involved with 
 | University of Szeged | [Computer Algorithms and Artificial Intelligence](https://www.inf.u-szeged.hu/en/algmi) | [Márk Jelasity](https://scholar.google.com/citations?user=ScDJx68AAAAJ) | 40 |
 | University of Toronto | [Computer Engineering Research Group](https://www.eecg.utoronto.ca/) | [Andreas Veneris](https://scholar.google.com/citations?user=ItQhxCkAAAAJ) | 29 |
 | University of Toronto | [Computer Engineering Research Group](https://www.eecg.utoronto.ca/) | [Hans-Arno Jacobsen](https://scholar.google.com/citations?user=85bt-X0AAAAJ) | 56 |
-| University of Trento | _no or unknown related group_ | [Alberto Montresor](https://scholar.google.com/citations?user=1Z5aqBAAAAAJ) | 43 |
+| University of Trento | [Information Engineering and Computer Science Department](https://www.disi.unitn.it/) | [Alberto Montresor](https://scholar.google.com/citations?user=1Z5aqBAAAAAJ) | 43 |
 | University of Zaragoza | [Distributed Information Systems (SID)](http://sid.cps.unizar.es/) | [Eduardo Mena](https://scholar.google.nl/citations?user=nrYfN2AAAAAJ) | 31 |
 | University of Zürich | [Blockchain & Distributed Ledger Technologies](https://www.ifi.uzh.ch/en/bdlt.html) | [Claudio J. Tessone](https://scholar.google.com/citations?user=RAGOVXgAAAAJ) | 33 |
 
