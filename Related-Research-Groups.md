@@ -6,6 +6,7 @@ This page lists other research labs - mostly in Europe - that are involved with 
 | University | Group/Project | Professor | H-index |
 | --- | --- | --- | --- |
 | Cambridge | [Systems Research Group](https://www.cl.cam.ac.uk/research/srg/) | [Richard Mortier](https://scholar.google.nl/citations?user=9LJgRFAAAAAJ) | 45 |
+| Cornell University | [Systems and Networking](https://www.cs.cornell.edu/Research/systems/) | [Robbert van Renesse](https://scholar.google.com/citations?user=uJbM58UAAAAJ) | 69 |
 | EPFL | [Distributed Information Systems Laboratory](https://www.epfl.ch/labs/lsir/) | [Anne-Marie Kermarrec](https://scholar.google.com/citations?user=aIAy-qcAAAAJ) | 57 |
 | EPFL | [Distributed Information Systems Laboratory](https://www.epfl.ch/labs/lsir/) | [Karl Aberer](https://scholar.google.nl/citations?user=ifU81ikAAAAJ) | 74 |
 | ETH Zurich | [Distributed Computing Group](https://disco.ethz.ch/) | [Roger Wattenhofer](https://scholar.google.nl/citations?user=EG3VPm4AAAAJ) | 91 |
