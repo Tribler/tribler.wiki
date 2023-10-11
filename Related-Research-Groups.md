@@ -6,6 +6,7 @@ This page lists other research labs - mostly in Europe - that are involved with 
 | University | Group/Project | Professor | H-index |
 | --- | --- | --- | --- |
 | Cambridge | [Systems Research Group](https://www.cl.cam.ac.uk/research/srg/) | [Richard Mortier](https://scholar.google.nl/citations?user=9LJgRFAAAAAJ) | 45 |
+| EPFL | [Distributed Information Systems Laboratory](https://www.epfl.ch/labs/lsir/) | [Anne-Marie Kermarrec](https://scholar.google.com/citations?user=aIAy-qcAAAAJ) | 57 |
 | EPFL | [Distributed Information Systems Laboratory](https://www.epfl.ch/labs/lsir/) | [Karl Aberer](https://scholar.google.nl/citations?user=ifU81ikAAAAJ) | 74 |
 | ETH Zurich | [Distributed Computing Group](https://disco.ethz.ch/) | [Roger Wattenhofer](https://scholar.google.nl/citations?user=EG3VPm4AAAAJ) | 91 |
 | Free University Amsterdam | [@Large Research](https://atlarge-research.com/) | [Alexandru Iosup](https://scholar.google.nl/citations?user=7wwQ7twAAAAJ) | 52 |
@@ -24,6 +25,10 @@ This page lists other research labs - mostly in Europe - that are involved with 
 | University of Neuchâtel| [Complex Systems](http://www.unine.ch/iiun/home/chaires-de-recherche/systemes-complexes.html) | [Pascal Felber](https://scholar.google.nl/citations?user=Rl7te6EAAAAJ) | 54 |
 | University of Pisa | [Pisa Distributed Ledger Laboratory](https://sites.google.com/unipi.it/pisadltlaboratory) | [Laura Ricci](https://scholar.google.nl/citations?user=ODbzAR4AAAAJ) | 29 |
 | University of Surrey | [Distributed and Networked Systems](https://www.surrey.ac.uk/department-computer-science/research/distributed-and-networked-systems-group) | [Gregory Chockler](https://scholar.google.nl/citations?user=k27EkqMAAAAJ) | 28 |
+| University of Toronto | [Computer Engineering Research Group](https://www.eecg.utoronto.ca/) | [Andreas Veneris](https://scholar.google.com/citations?user=ItQhxCkAAAAJ) | 29 |
+| University of Toronto | [Computer Engineering Research Group](https://www.eecg.utoronto.ca/) | [Hans-Arno Jacobsen](https://scholar.google.com/citations?user=85bt-X0AAAAJ) | 56 |
+| University of Trento | _no or unknown related group_ | [Alberto Montresor](https://scholar.google.com/citations?user=1Z5aqBAAAAAJ) | 43 |
 | University of Zaragoza | [Distributed Information Systems (SID)](http://sid.cps.unizar.es/) | [Eduardo Mena](https://scholar.google.nl/citations?user=nrYfN2AAAAAJ) | 31 |
+| University of Zürich | [Blockchain & Distributed Ledger Technologies](https://www.ifi.uzh.ch/en/bdlt.html) | [Claudio J. Tessone](https://scholar.google.com/citations?user=RAGOVXgAAAAJ) | 33 |
 
 **DISCLAIMER: None of the information on this page is guaranteed to be correct! All listed information is best-effort only!**
