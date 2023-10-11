@@ -14,6 +14,7 @@ This page lists other research labs - mostly in Europe - that are involved with 
 | KTH Royal Institute of Technology | [Distributed Computing at KTH (DC@KTH)](https://dcatkth.github.io/) | [Seif Haridi](https://scholar.google.nl/citations?user=p4TZRwMAAAAJ) (retired) | 42 |
 | KU Leuven | [DistriNet Research Unit](https://distrinet.cs.kuleuven.be/) | [Wouter Joosen](https://scholar.google.com/citations?user=OvjooqcAAAAJ) | 59 |
 | Politecnico di Torino | [GRAphics and INtelligent Systems (GRAINS)](https://www.dauin.polito.it/research/research_groups/grains_graphics_and_intelligent_systems) | [Fabrizio Lamberti](https://scholar.google.nl/citations?user=w-x8r1QAAAAJ) (retired?) | 32 |
+| Rennes University | [Inria](https://www.inria.fr/en/inria-centre-rennes-university) | [François Taïani](https://scholar.google.com/citations?user=lFSWSaYAAAAJ) | 23 |
 | RWTH Aachen University | [Communication and Distributed Systems](https://www.comsys.rwth-aachen.de/home) | [Klaus Wehrle](https://scholar.google.nl/citations?user=3jzgrIcAAAAJ) | 50 |
 | Sapienza University of Rome | [Distributed Systems](https://www.diag.uniroma1.it/gruppi-di-ricerca/18322) | [Silvia Bonomi](https://scholar.google.nl/citations?user=s-szb04AAAAJ) | 17 |
 | Technical University of Catalonia | [Distributed Systems Group](https://dsg.ac.upc.edu/) | [Felix Freitag](https://scholar.google.nl/citations?user=6wJ4ZdQAAAAJ) | 23 |
@@ -22,6 +23,7 @@ This page lists other research labs - mostly in Europe - that are involved with 
 | TU Darmstadt | [Distributed and Networked Systems Lab (Systems@TUDa)](https://www.informatik.tu-darmstadt.de/systems/systems_tuda/index.en.jsp) | [Zsolt István](https://scholar.google.nl/citations?user=lYvE47UAAAAJ) | 15 |
 | TU Wien | [Distributed Systems Group](https://dsg.tuwien.ac.at/) | [Schahram Dustdar](https://scholar.google.nl/citations?user=0n5S6uUAAAAJ) | 91 |
 | Umeå University | [Autonomous Distributed Systems Lab](https://www.umu.se/en/research/groups/autonomous-distributed-systems-lab/) | [Erik Elmroth](https://scholar.google.nl/citations?user=1V16cckAAAAJ) | 47 |
+| University of Bologna | _no or unknown related group_ | [Özalp Babaoğlu](https://scholar.google.com/citations?user=r3bG1AUAAAAJ) | 43 |
 | University of Neuchâtel| [Complex Systems](http://www.unine.ch/iiun/home/chaires-de-recherche/systemes-complexes.html) | [Pascal Felber](https://scholar.google.nl/citations?user=Rl7te6EAAAAJ) | 54 |
 | University of Pisa | [Pisa Distributed Ledger Laboratory](https://sites.google.com/unipi.it/pisadltlaboratory) | [Laura Ricci](https://scholar.google.nl/citations?user=ODbzAR4AAAAJ) | 29 |
 | University of Surrey | [Distributed and Networked Systems](https://www.surrey.ac.uk/department-computer-science/research/distributed-and-networked-systems-group) | [Gregory Chockler](https://scholar.google.nl/citations?user=k27EkqMAAAAJ) | 28 |
