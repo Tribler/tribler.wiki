@@ -174,7 +174,7 @@ Trustchain records transactions in a tamper-proof and scalable manner.
 It does not require mining and does not try to solve the double spending problem. 
 Our primitive 2007 ledger pre-dates Bitcoin, additionally our 2012 DAG-based approach pre-dates IOTA and the Texas DAG patents.
 
-We are fans of Bitcoin, but also showed in [an early analysis](http://www.pds.ewi.tudelft.nl/~victor/bitcoin.html) the flaws in this concept.
+We are fans of Bitcoin, but also showed in [an early analysis](https://web.archive.org/web/20141218123940/http://www.pds.ewi.tudelft.nl/~victor/bitcoin.html) the flaws in this concept.
 Our approach to digital signatures is the essential difference which sets us apart from others.
 Mono-signatures form the foundation of all other projects we have seen in the past decade.
 Meaning, in systems such as Bitcoin a transaction is already valid with a single signature.
@@ -201,8 +201,8 @@ Further reading:
 - [Scientific 2010 publication on BarterCast ledger (.pdf 8 pages)](http://www.asci.tudelft.nl/media/proceedings_asci_conference_2010/asci2010_submission_14.pdf). 
 - Our [original BarterCast protocol](http://www.pds.ewi.tudelft.nl/~epema/Papers/2009/HotP2P2009.pdf) publication 2009.
 - The [DropEdge enhancement was proposed to BarterCast together with Harvard and Berkeley scientists (.pdf 42 pages)](http://www.ifi.uzh.ch/ce/publications/Accounting_Mechanisms.pdf) which makes the ledger harder to attack. 
-- [Reducing the storage cost of our ledger and reputation system](http://www.pds.ewi.tudelft.nl/fileadmin/pds/homepages/chiluka/networking2012.pdf) form 2012. 
-- Key Internet deployment evaluation: [A Network Science Perspective of a Distributed Reputation Mechanism (.pdf 9 pages)](http://www.pds.twi.tudelft.nl/~pouwelse/A_network_science_perspective_of_a_distributed_reputation_mechanism.pdf), from 2013.
+- [Reducing the storage cost of our ledger and reputation system](https://link.springer.com/content/pdf/10.1007/978-3-642-30054-7_19.pdf) form 2012. 
+- Key Internet deployment evaluation: [A Network Science Perspective of a Distributed Reputation Mechanism (.pdf 9 pages)](https://ieeexplore.ieee.org/document/6663517), from 2013.
 
 
 ## Our methodology: keep focus and dream big
@@ -260,7 +260,7 @@ See a simple messaging client written with just a few lines of code as [a simple
 The detailed wire protocol specification:
 [introduction-request-1](https://github.com/Tribler/dispersy/blob/devel/docs/wire_protocol.rst#dispersy-introduction-request)
 
-[Dispersy is a fully decentralized system for synchronization (.pdf)](http://www.ds.ewi.tudelft.nl/fileadmin/pds/reports/2013/PDS-2013-002.pdf), capable of running in challenged network environments. Key features of Dispersy are stateless synchronization using Bloomfilters, decentralized NAT traversal, and data bundle selection algorithms that allow the system to scale over 100,000 bundles in the presence of high churn and high-load scenario's.
+[Dispersy is a fully decentralized system for synchronization (.pdf)](https://d2k0ddhflgrk1i.cloudfront.net/EWI/Over%20de%20faculteit/Afdelingen/Software%20Technology/Distributed%20Systems/Technical%20Reports/2013/PDS-2013-002.pdf), capable of running in challenged network environments. Key features of Dispersy are stateless synchronization using Bloomfilters, decentralized NAT traversal, and data bundle selection algorithms that allow the system to scale over 100,000 bundles in the presence of high churn and high-load scenario's.
 
 Dispersy uses a simple database schema, with the _sync_ table containing the data bundles to synchronise across peers in the _packet_ field.
 ![dispersy1](https://cloud.githubusercontent.com/assets/325224/3511069/a4b9d182-06ac-11e4-827b-69c71374492a.png)
@@ -284,12 +284,9 @@ Your Stealth app need to be able to virally spread and be able to bypass an gove
 
 Peer-to-Peer (P2P) networks work on the presumption that all nodes in the network are connectable. However, NAT boxes and firewalls prevent connections to many nodes on the Internet. 
 We created a method to puncture NATs which does not require a server. Our method is therefore a simple no-server-needed alternative to the complex STUN, TURN and [ICE](http://tools.ietf.org/html/rfc5245) approaches.
-[We conducted one of the largest measurements of NAT/Firewall behavior and puncture efficiency in the wild](http://pds.twi.tudelft.nl/reports/2010/PDS-2010-007.pdf). Our method is a UDP hole-punching technique. We measured the success rate using volunteers running Tribler. Number of users in our trials are 907 and 1531 people. Our results show that UDP hole punching is an effective method to increase the connectability of peers on the Internet: approximately 64% of all peers are behind a NAT box or firewall. More than 80% of hole punching attempts between these peers succeed.
+[We conducted one of the largest measurements of NAT/Firewall behavior and puncture efficiency in the wild](https://dl.ifip.org/db/conf/networking/networking2011-2/HalkesP11.pdf). Our method is a UDP hole-punching technique. We measured the success rate using volunteers running Tribler. Number of users in our trials are 907 and 1531 people. Our results show that UDP hole punching is an effective method to increase the connectability of peers on the Internet: approximately 64% of all peers are behind a NAT box or firewall. More than 80% of hole punching attempts between these peers succeed.
 
 [Brief description of our UDP puncture method in IETF draft](http://tools.ietf.org/html/draft-ietf-ppsp-peer-protocol-03#section-3.10.2)
-
-Jenkins test of NAT puncturing in Dispersy:
-http://jenkins.tribler.org/job/Experiment_NAT_1H/2/
 
 [Lengthy thesis work on UDP puncturing from 2005](http://kayapo.tribler.org/trac/raw-attachment/wiki/NATtraversal/remko_1035363_Onderzoekstaak_-_Final_Version.pdf)
 
