@@ -52,7 +52,7 @@ Template for the TUDelft literature Survey is as follows:
 
 ### TUDelft master thesis timings and schedule
 
-Official [TUDelft Requirements and timing in preparation for the Thesis assessment](https://www.tudelft.nl/en/student/eemcs-student-portal/education/graduation-msc/assessment/requirements-timing)
+Official [TUDelft Requirements and timing in preparation for the Thesis assessment](https://www.tudelft.nl/en/student/eemcs-student-portal/education/graduation-msc/degree-audit/requirements-timing)
 
 - First steps
   - Get "green light" from the Thesis Advisor
