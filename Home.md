@@ -40,9 +40,14 @@ This wiki page contains our main technical documentation, highlights:
 
 |               Topic and open Github issue                         |   Researcher  |
 | ----------------------------------------------------------------- | ------------- |
-| [Web3Recommend: Decentralised Web3 social recommendations with trust and relevance balance](https://github.com/Tribler/tribler/issues/6942) | [Rohan Madhwal](https://github.com/rmadhwal)
-| [exploring LLM as a database](https://github.com/Tribler/tribler/issues/7435) | Xueyuan Chen |
+| [On-device decentralised AI](https://github.com/Tribler/tribler/issues/7586) - phd level | Petru |
+| [Trustworthy data for generative AI](https://github.com/Tribler/tribler/issues/7290) - phd level | Marcel |
 | [5G overlay network for decentralised On-Device Machine Learning](https://github.com/Tribler/tribler/issues/7258) | Orestis Kanaris |
+| [True decentralised on-device machine learning](https://github.com/Tribler/tribler/issues/7254) | Quinten |
+| [exploring LLM as a database](https://github.com/Tribler/tribler/issues/7435) | Xueyuan Chen |
+| [Offline digital Euro: a first design and implementation](https://github.com/Tribler/tribler/issues/7431) | Leon |
+| [passport-grade digital identity with DDoS protection using IP reputation](https://github.com/Tribler/tribler/issues/7481) | Adrian |
+| [Web3Recommend: Decentralised Web3 social recommendations with trust and relevance balance](https://github.com/Tribler/tribler/issues/6942) | [Rohan Madhwal](https://github.com/rmadhwal)
 |Making Trustchain scale to enterprise level [with a large stress testing experiment](https://github.com/Tribler/tribler/issues/4140) |Bulat Nasrulin|
 |IPv8 resilient overlay: [Sybil-resilience through latency-based shadow-banning](https://github.com/Tribler/tribler/issues/2541)|Quinten Stokkink|
 |[Universal wallet](https://github.com/Tribler/tribler/issues/5576) for identity, attestations, and money|Rowdy Chotkan|
