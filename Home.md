@@ -202,6 +202,7 @@ Note the investment yields of "struck gold" and "poor" in the right column.
 
 
 Further reading:
+- [2024 decentralised AI demo](https://huggingface.co/spaces/tribler/de-dsi), critically relies on a trust framework
 - [Trustchain IETF Draft Internet Standards proposal](https://tools.ietf.org/html/draft-pouwelse-trustchain-00)
 - [Scientific 2010 publication on BarterCast ledger (.pdf 8 pages)](http://www.asci.tudelft.nl/media/proceedings_asci_conference_2010/asci2010_submission_14.pdf). 
 - Our [original BarterCast protocol](http://www.pds.ewi.tudelft.nl/~epema/Papers/2009/HotP2P2009.pdf) publication 2009.
