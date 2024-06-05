@@ -38,4 +38,13 @@ This page lists other research labs - mostly in Europe - that are involved with 
 | University of Zaragoza | [Distributed Information Systems (SID)](http://sid.cps.unizar.es/) | [Eduardo Mena](https://scholar.google.nl/citations?user=nrYfN2AAAAAJ) | 31 |
 | University of Zürich | [Blockchain & Distributed Ledger Technologies](https://www.ifi.uzh.ch/en/bdlt.html) | [Claudio J. Tessone](https://scholar.google.com/citations?user=RAGOVXgAAAAJ) | 33 |
 
+### Top Professors still doing digital trust research
+
+- [Helen Nissenbaum, Cornell](https://nissenbaum.tech.cornell.edu/main_cv.html#pub)
+  - "[E. Balsa, H. Nissenbaum, S. Park (2022) "Cryptography, Trust, and Privacy: It's Complicated," 2nd ACM Symposium on Computer Science and Law.](https://nissenbaum.tech.cornell.edu/papers/Cryptography_Trust_Privacy_Complicated.pdf). _general discussion on trust model and 2 use-cases without code_.
+  - https://nissenbaum.tech.cornell.edu/papers/Algorithmic_Displacement_of_Social_Trust.pdf
+- https://trust.mit.edu/ one of the last active labs in this area
+- Wendy Seltzer, involved with [DSNP decentralised social graph](https://dsnp.org/blog/2024/05/23/announcing-governance-v1.html)
+- Ruben Verborgh, trusted personal data vaults, [newsletters from Solid stopped in 2021](https://solidproject.org/newsletter/2021-10-14)
+
 **DISCLAIMER: None of the information on this page is guaranteed to be correct! All listed information is best-effort only!**
