@@ -54,6 +54,7 @@ Completed projects. Any TUDelft student can mix and combine these ideas for thes
 |[Towards Sybil Resilience in Decentralized Learning](https://github.com/Tribler/tribler/issues/7027) | Thomas Werthenbach |
 |[True decentralised on-device machine learning](https://github.com/Tribler/tribler/issues/7254) | Quinten |
 |[Web3Recommend: Decentralised Web3 social recommendations with trust and relevance balance](https://github.com/Tribler/tribler/issues/6942) | [Rohan Madhwal](https://github.com/rmadhwal) |
+|[G-Rank: Unsupervised Continuous Learn-to-Rank for Edge Devices in a P2P Network](https://github.com/Tribler/tribler/issues/5313) | Andrew Gold|
 |[exploring LLM as a database](https://github.com/Tribler/tribler/issues/7435) | Xueyuan Chen |
 |[Offline digital Euro: a first design and implementation](https://github.com/Tribler/tribler/issues/7431) | Leon |
 |[Performance Analysis of an Offline Digital Euro Prototype](https://github.com/Tribler/tribler/issues/6306) | Robert |
