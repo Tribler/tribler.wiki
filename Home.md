@@ -47,7 +47,7 @@ We use GitHub issues to organize our current scientific endeavors.
 |[Universal wallet](https://github.com/Tribler/tribler/issues/5576) for identity, attestations, and money|Rowdy Chotkan|
 |[Gossiping torrent popularity to scale to millions of torrents](https://github.com/Tribler/tribler/issues/4256)|Sandip, Alexander and Andrei|
 
-Open projects for new TUDelft master thesis students.
+Completed projects. Any TUDelft student can mix and combine these ideas for thesis.
 
 |               Project: Waiting for new developers                |   Prior Dev   |
 | ----------------------------------------------------------------- | ------------- |
