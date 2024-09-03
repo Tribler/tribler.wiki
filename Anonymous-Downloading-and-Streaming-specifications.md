@@ -82,13 +82,9 @@ Stress testing using 8-hops (thus 8 layers of encryption) on 21 March 2014. We s
 
 Tribler V6.3 release includes an anonymous test download via roughly 8 onion circuits of 3-hops each. A total of 50MByte is downloaded to test the encryption efficiency, download speed and robustness of our approach.
 
-For the big release of Tribler V7.0 we will offer generic anonymous downloading and streaming of any content. Last February'14 we already got this operational in principle. However, more trials and testing is needed to ensure is will scale to potentially over a million of users. 
-![tribler_6 3pre_anonymous_downloading_checkbox_27feb2-014](https://cloud.githubusercontent.com/assets/325224/3163061/a42043dc-eb3b-11e3-837b-22b632e68252.png)
+Starting with the Tribler V7.0 release, we offer generic anonymous downloading and streaming of any content. 
 
-We use [our Jenkin server](http://Jenkins.tribler.org) to conduct automatic testing.
-The current code is able to obtain 5 MByte/sec throughput when all encryption is disabled. With encryption enabled on modest hardware this is reduced to .5 MByte/sec. A clear point for improvement.
-![automatic code testing on the DAS4 computer cluster](http://jenkins.tribler.org/job/Experiment_AnonTunnel_gumby/206/label=das4_delft/artifact/output//speeds.png)
-A new Beta feature is making the encryption-layer tolerant to [packet loss](http://jenkins.tribler.org/job/Experiment_AnonTunnel_Packetloss_gumby/). 
+![tribler_6 3pre_anonymous_downloading_checkbox_27feb2-014](https://cloud.githubusercontent.com/assets/325224/3163061/a42043dc-eb3b-11e3-837b-22b632e68252.png)
 
 ### Known weaknesses 
 
@@ -98,7 +94,7 @@ We build upon the excellent work by the Tor community. Decentralization unfortun
 
 ### ToDo list
 
-1. For now we do not use padding on every message
-1. Incentive compatibility. Use our robust reputations to prevent freeriding
-1. Sybil attack countermeasures
-1. use DTLS for point-to-point link encryption
+- For now we do not use padding on every message
+- Incentive compatibility. Use our robust reputations to prevent freeriding
+- Sybil attack countermeasures
+- use DTLS for point-to-point link encryption
