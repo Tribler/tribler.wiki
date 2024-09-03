@@ -302,6 +302,8 @@ Further reading:
 
 ## Tribler history
 
+* 2024: Release of Tribler 8 (T.B.A.)
+* 2023: A Rust-backend is used for a ten-fold increase in anonymous download speed
 * 2019: Release of Gigachannels and Python3 compatibility
 * 2018: Release of Tribler 7
 * 2017: Release of IPv8 digital identity framework, successor of Dispersy
@@ -315,8 +317,10 @@ Further reading:
 * 2010: [Splash](https://repository.tudelft.nl/islandora/object/uuid:52b586ea-6144-4b4e-a5a1-b05255ce493a/datastream/OBJ) framework for data synchronization tested
 * 2010: Wikipedia.org uses our technology for live trial
 * 2009: Large HD streaming trial with BBC
+* 2009: Release of Tribler 5 
 * 2008: Social network without servers and "easy" invites
 * 2007: Our distributed ledger launched in the wild
-* 2006: Tribler 1<sup>st</sup> release
+* 2007: Release of Tribler 4
+* 2006: Tribler 1<sup>st</sup> release, Tribler 3 releases the same year
 * 2005: First Tribler code = social Bittorrent
 * 2004: Slashdot for first time with largest Bittorrent study
