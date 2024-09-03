@@ -6,14 +6,13 @@
 
 ![Tribler Search V7.0](https://forum.tribler.org/uploads/default/original/1X/5647cea951c888736c2f4c78e012096700805088.png)
 
-Tribler is a Bittorrent-compatible alternative to Youtube.
+Tribler is a Bittorrent-compatible alternative to YouTube.
 It is designed to protect your privacy, build a web-of-trust, be attack-resilient, and
 reward content creators directly.
 We are building a micro-economy without banks, without advertisers,
 and without any government.
 Together [with Harvard University](http://news.harvard.edu/gazette/story/2007/08/creating-a-computer-currency/), the Tribler team deployed one of the first
 fully distributed ledgers in August 2007, see [BBC News coverge](http://news.bbc.co.uk/2/hi/technology/6971904.stm) and a [New Scientist article](http://www.newscientist.com/article/dn12565-bandwidth-could-be-a-new-global-currency.html).
-In coming years we will further expand our micro-economy based on _bandwidth tokens_.
 We aim to become the key place where audiences find their torrents, creative talents
 get discovered, and artists get financial rewards from their fans.
 Tribler is the place where 100 percent of the money goes to artists and the people that run the infrastructure.
@@ -29,14 +28,12 @@ Technical foundations of Tribler are the Bittorrent protocol,
 an overlay for P2P communication across NAT/firewalls, 
 gradual building of trust in public keys with Bittorrent seeding,
 and our token economy with incentives for Tor-like relaying and hidden seeding.
-For 12 years we have been building a very robust self-organising Peer-to-Peer system. 
+For 19 years we have been building a very robust self-organizing Peer-to-Peer system. 
 Today Tribler is robust: "the only way to take Tribler down is to take The Internet down" (but a single software bug could end everything).
 
 ## Current items under active development ##
 
-This wiki page contains our main technical documentation, highlights:
-- Trustchain: our 10.000 transactions per second ledger
-- Token economy and decentral market
+We use GitHub issues to organize our current scientific endeavors.
 
 |               Topic and open Github issue                         |   Researcher  |
 | ----------------------------------------------------------------- | ------------- |
@@ -105,26 +102,24 @@ Craiglist and eBay showed us in 1995 that trustworthy trade was possible online.
 Uber, Etsy, and AirBnB show that entire industries can be disrupted by
 a single platform with a natural monopoly.
 
-For the past 18 years we have build and deployed platforms to create trust.
-Before Wikipedia and Youtube existed we studied the mechanisms behind trust and user-generated content on a small scale.
+For the past 19 years we have built and deployed platforms to create trust.
+Before Wikipedia and YouTube existed, we studied the mechanisms behind trust and user-generated content on a small scale.
 Several years before Wikipedia emerged we [deployed a music encyclopedia with unconstrained write access](https://static.usenix.org/events/usenix2000/freenix/full_papers/pouwelse/pouwelse.pdf), it never became popular because we focused too much on software, instead community growth.
 
-Today we keep a narrow focus and continuously expand Tribler with trustworthy
+
+Our work from 2004, [a 2-year in-depth measurement and analysis of Bittorrent (.pdf 25 pages)](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.76.3107&rep=rep1&type=pdf), is still largest measurement to date and covers eight months of the BitTorrent/Suprnova.org file sharing ecosystem. In particular, we show measurement results of the popularity and the availability of BitTorrent, of its download performance, of the content lifetime, and of the structure of the community responsible for verifying uploaded content. 
+
+Today, we keep a narrow focus and continuously expand Tribler with trustworthy
 decentralized technology. We launched sub-second keyword search for
 Bittorrent swarms without any server back in 2010 (see [our old Google Tech Talk](https://www.youtube.com/watch?v=ZXWMhreGiAU) on this topic). One of our operational trust browsing prototypes:
 ![trust browser](https://user-images.githubusercontent.com/15870543/27395330-b5621bce-56af-11e7-9ee8-60edb4b0e091.png)
 
-Further reading:
-- Our work from 2004, [2-year in-depth measurement and analysis of Bittorrent (.pdf 25 pages)](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.76.3107&rep=rep1&type=pdf), largest measurement to date.  Covers eight months of the BitTorrent/Suprnova.org file sharing ecosystem. In particular, we show measurement results of the popularity and the availability of BitTorrent, of its download performance, of the content lifetime, and of the structure of the community responsible for verifying uploaded content. 
-
-
-
 ## Tribler features and innovations
 
-Tribler supports torrent search without websites, anonymous downloading, torrent streaming, channels of torrents, and sharing content for tokens. [Overview of Tribler (.html 5 pages)](http://sigmm.org/records/records1201/featured03.html).
+Tribler supports torrent search without websites, anonymous downloading, torrent streaming, channels of torrents, and sharing content for tokens. [Check out our overview of Tribler (.html 5 pages, 2012)](http://sigmm.org/records/records1201/featured03.html).
 All Tribler features are implemented in a completely distributed manner, not relying on any centralized component. 
 Still, Tribler manages to remain fully backwards compatible with BitTorrent. [The 2006 overview of Tribler (.pdf 6 pages)](http://iptps06.cs.ucsb.edu/papers/Pouw-Tribler06.pdf) featuring taste groups, friends, friends-of-friends and faster downloads by donating bandwidth to friends ([protocol spec](http://svn.tribler.org/bt2-design/coop-download/trunk/note.tex) of friend boosting). 
-Note that [the 2006-2009 Tribler protocol specification (.pdf 47 pages)](http://svn.tribler.org/bt2-design/proto-spec-unified/trunk/proto-spec-current.pdf) is now mostly outdated, as we switched to our new synchronization protocol called Dispersy (see below).
+Note that [the 2006-2009 Tribler protocol specification (.pdf 47 pages)](http://svn.tribler.org/bt2-design/proto-spec-unified/trunk/proto-spec-current.pdf) is now mostly outdated, as we switched to a different synchronization protocol called Dispersy (see below, now also outdated).
 
 Trust in social media content is essential for a sustainable ecosystem.
 We introduced channels of Bittorrent swarms [in 2009](https://www.tribler.org/LivePlaylists/) with the Tribler 4.x release.
@@ -147,16 +142,8 @@ See the details in this thesis on
 [Multi-core architecture for anonymous Internet streaming](https://repository.tudelft.nl/islandora/object/uuid%3A3c7f869c-44b9-41f7-8deb-36ba284606cd)
 which includes a performance analysis of running code.
 
-Further reading for developers:
-- [Running Tribler from sources in Eclipse](https://github.com/Tribler/tribler/wiki/Compiling-Tribler-from-sources-under-Eclipse)
-- [Jenkins server for continuous integration, unit tests, installer builders and performance testing](http://jenkins.tribler.org/). You will find a lot of automatic running scripts there for things like correctness, NAT puncture performance and GUI tests.
-- [Tribler development pointers / starting point for new developers](https://github.com/Tribler/tribler/wiki/Tribler-Development-Pointers)
-- [Python source code doc directory](https://github.com/Tribler/tribler/tree/devel/doc)
-- [Tribler can run as a background process with this API](https://github.com/Tribler/tribler/blob/devel/doc/restapi/introduction.rst)
-
 
 ## Our primitive 2007 distributed ledger and Trustchain (2012)
-
 
 We deployed one of the worlds first fully distributed ledgers in August of [2007](http://news.bbc.co.uk/2/hi/technology/6971904.stm). 
 For over a decade we meticulously measured, analysed, improved, and enhanced this live system. 
@@ -245,7 +232,6 @@ We have created our own network using this Tor variant, our code is not compatib
 Work started as a [small trial](https://github.com/Tribler/tribler/issues/119) in December 2013 with anonymous Bittorrent downloading. 
 Essential part of our work is that everybody who downloads anonymously also becomes a relay. 
 This brings the Bittorrent tit-for-tat idea to darknets. 
-With this ongoing work we aim to offer in 2018 with Tribler V7.0 proxied downloading for any Bittorrent swarm.
 
 ![December 2013 trial with TOR-like onion routing for anonymous swarm downloading](https://f.cloud.github.com/assets/1564257/1705374/ee2eb2ea-60dc-11e3-8977-181185416a63.png)
 
@@ -255,36 +241,18 @@ In addition, there are the specifications for the protocols
 for [anonymous downloading](https://github.com/Tribler/tribler/wiki/Anonymous-Downloading-and-Streaming-specifications) and [hidden seeding](https://github.com/Tribler/tribler/wiki/Hidden-Services-Specifications-for-anonymous-seeding) on this wiki.
 
 
-## overlay protocol for synchronization
+## Overlay protocol for synchronization
 
-The current foundation of Tribler is the Dispersy overlay. Dispersy functionality includes: making connections, sending messages, puncturing NAT boxes, and distributed database synchronization. Every 5 seconds Dispersy sends out a message to establish a new connection or re-connect to a known peer.
-Note that [we are transitioning to a new overlay](https://github.com/qstokkink/py-ipv8) for the durations of 2018.
+The current foundation of Tribler is the IPv8 overlay, based on our former Dispersy overlay protocol. Overlay functionality includes: making connections, sending messages, puncturing NAT boxes, and distributed database synchronization.
 
-Overlay communication, peer discovery and content discovery (keyword search) are essential building blocks of a peer-to-peer system. Tribler preserves the content and peers it discovered in the past. Every Tribler client runs a full SQL database engine. Several times per second each Tribler peer sends and receives updates for this database. Our protocol for distributed database synchronization is called Dispersy. 
-See a simple messaging client written with just a few lines of code as [a simple tutorial example](https://github.com/jarradh/DispersyExample); [outdated broken tutorial](https://github.com/Tribler/dispersy/blob/devel/doc/tutorial-part1.org).
-
-The detailed wire protocol specification:
-[introduction-request-1](https://github.com/Tribler/dispersy/blob/devel/docs/wire_protocol.rst#dispersy-introduction-request)
+Overlay communication, peer discovery and content discovery (keyword search) are essential building blocks of a peer-to-peer system. Tribler preserves the content and peers it discovered in the past. Every Tribler client runs a full SQL database engine. Several times per second each Tribler peer sends and receives updates for this database.
 
 [Dispersy is a fully decentralized system for synchronization (.pdf)](https://d2k0ddhflgrk1i.cloudfront.net/EWI/Over%20de%20faculteit/Afdelingen/Software%20Technology/Distributed%20Systems/Technical%20Reports/2013/PDS-2013-002.pdf), capable of running in challenged network environments. Key features of Dispersy are stateless synchronization using Bloomfilters, decentralized NAT traversal, and data bundle selection algorithms that allow the system to scale over 100,000 bundles in the presence of high churn and high-load scenario's.
+Dispersy uses a simple database schema, with the _sync_ table containing the data bundles to synchronize across peers in the _packet_ field.
 
-Dispersy uses a simple database schema, with the _sync_ table containing the data bundles to synchronise across peers in the _packet_ field.
 ![dispersy1](https://cloud.githubusercontent.com/assets/325224/3511069/a4b9d182-06ac-11e4-827b-69c71374492a.png)
 
-## Android port of LibTribler
-
-Android porting teams are working on the [downloading and Tor-like protocol part](https://github.com/rjagerman/AT3) of Tribler and the [overlay, channels and search](https://github.com/wtud/tsap) portions. As of June 2014 there is initial running code. The focus is on stability and creating a mature build environment using Jenkins. See below two actual screenshot of current running code. Download the alpha  .APK here: https://jenkins.tribler.org/job/Build-Tribler_Android-Python/lastBuild/
-
-![LibTribler running as an CML-RPC service on Android](https://raw.githubusercontent.com/wtud/tsap/39add25ce1533be02cf5e544f096d15ee71e0c30/screenshots/home_screen_portrait_readme.png)
-
-![TOR-like tunnels on Android with Bittorrent downloading](https://camo.githubusercontent.com/a18b5cd459e4ba97f4bc3b55e7e92b31d4b20ce7/687474703a2f2f666f72756d2e747269626c65722e6f72672f646f776e6c6f61642f66696c652e7068703f69643d323033)
-
-## Stealth app for Android
-
-The following work is ongoing. We have an [operational Android app](https://github.com/AlexKolpa/AndroidStealth/issues?state=open) that can spread itself via NFC. The app can spread viral via friends, even if it is blocked from a central app store.
-
-Original student assignment: _The aim is to create an Open Source Android smartphone app to help bypass restrictions by non-democratic governments.  The Arab Spring showed the importance of video recording of mass protests. However, possession of a video recording on your phone of human rights violations and mass uprisings brings grave danger. The idea is to make this app “check-point-proof”, meaning that a somewhat knowledgeable person will not detect the presence of the app and will not discover any video content. The app itself should be hidden, you can make a “stealth” app by somehow removing the app icon from your app list (sadly it simply still shows up in the uninstall app list). The app is activated simply by “dialing” a secret telephone number or other method your deem secure. Starting point for your work can be found here: http://stackoverflow.com/questions/5921071/how-to-create-a-stealth-like-android-app.
-Your Stealth app need to be able to virally spread and be able to bypass an government restrictions on the official app store. Include the feature for NFC and direct-wifi transfer of the .apk with an easy on-screen manual and steps. Thus users can pass your app along to their friends._
+IPv8 is Dispersy's successor but it still builds on the overlay primitives first introduced by Dispersy. However, notably, the data synchronization (including Bloomfilters) was removed. This removal makes IPv8 message-handling [roughly 500 times faster](https://github.com/Tribler/tribler/issues/2778#issuecomment-319352796) than its predecessor.
 
 ## NAT Traversal: 80% success rate
 
@@ -296,6 +264,20 @@ We created a method to puncture NATs which does not require a server. Our method
 
 [Lengthy thesis work on UDP puncturing from 2005](http://kayapo.tribler.org/trac/raw-attachment/wiki/NATtraversal/remko_1035363_Onderzoekstaak_-_Final_Version.pdf)
 
+## Android port of LibTribler
+
+Android porting teams are working on the [downloading and Tor-like protocol part](https://github.com/rjagerman/AT3) of Tribler and the [overlay, channels and search](https://github.com/wtud/tsap) portions. As of June 2014 there is initial running code. The focus is on stability and creating a mature build environment using Jenkins.
+
+![LibTribler running as an CML-RPC service on Android](https://raw.githubusercontent.com/wtud/tsap/39add25ce1533be02cf5e544f096d15ee71e0c30/screenshots/home_screen_portrait_readme.png)
+
+![TOR-like tunnels on Android with Bittorrent downloading](https://camo.githubusercontent.com/a18b5cd459e4ba97f4bc3b55e7e92b31d4b20ce7/687474703a2f2f666f72756d2e747269626c65722e6f72672f646f776e6c6f61642f66696c652e7068703f69643d323033)
+
+## Stealth app for Android
+
+The following work is ongoing. We have an [operational Android app](https://github.com/AlexKolpa/AndroidStealth/issues?state=open) that can spread itself via NFC. The app can spread viral via friends, even if it is blocked from a central app store.
+
+Original student assignment: _The aim is to create an Open Source Android smartphone app to help bypass restrictions by non-democratic governments.  The Arab Spring showed the importance of video recording of mass protests. However, possession of a video recording on your phone of human rights violations and mass uprisings brings grave danger. The idea is to make this app “check-point-proof”, meaning that a somewhat knowledgeable person will not detect the presence of the app and will not discover any video content. The app itself should be hidden, you can make a “stealth” app by somehow removing the app icon from your app list (sadly it simply still shows up in the uninstall app list). The app is activated simply by “dialing” a secret telephone number or other method your deem secure. Starting point for your work can be found here: http://stackoverflow.com/questions/5921071/how-to-create-a-stealth-like-android-app.
+Your Stealth app need to be able to virally spread and be able to bypass an government restrictions on the official app store. Include the feature for NFC and direct-wifi transfer of the .apk with an easy on-screen manual and steps. Thus users can pass your app along to their friends._
 
 
 ## Roadmap 2030: a proven alternative model for capitalism
@@ -335,6 +317,6 @@ Further reading:
 * 2009: Large HD streaming trial with BBC
 * 2008: Social network without servers and "easy" invites
 * 2007: Our distributed ledger launched in the wild
-* 2006: Tribler 1st release
+* 2006: Tribler 1<sup>st</sup> release
 * 2005: First Tribler code = social Bittorrent
 * 2004: Slashdot for first time with largest Bittorrent study
