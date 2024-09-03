@@ -40,21 +40,23 @@ We use GitHub issues to organize our current scientific endeavors.
 | [On-device decentralised AI](https://github.com/Tribler/tribler/issues/7586) - phd level | Petru |
 | [Trustworthy data for generative AI](https://github.com/Tribler/tribler/issues/7290) - phd level | Marcel |
 | [5G overlay network for decentralised On-Device Machine Learning](https://github.com/Tribler/tribler/issues/7258) | Orestis Kanaris |
-| [True decentralised on-device machine learning](https://github.com/Tribler/tribler/issues/7254) | Quinten |
-| [exploring LLM as a database](https://github.com/Tribler/tribler/issues/7435) | Xueyuan Chen |
-| [Offline digital Euro: a first design and implementation](https://github.com/Tribler/tribler/issues/7431) | Leon |
+| [strong identity services, passport-grade something, tbd](https://github.com/Tribler/tribler/issues/8062) | Michał Jóźwik |
 | [passport-grade digital identity with DDoS protection using IP reputation](https://github.com/Tribler/tribler/issues/7481) | Adrian |
-| [Web3Recommend: Decentralised Web3 social recommendations with trust and relevance balance](https://github.com/Tribler/tribler/issues/6942) | [Rohan Madhwal](https://github.com/rmadhwal)
 |Making Trustchain scale to enterprise level [with a large stress testing experiment](https://github.com/Tribler/tribler/issues/4140) |Bulat Nasrulin|
 |IPv8 resilient overlay: [Sybil-resilience through latency-based shadow-banning](https://github.com/Tribler/tribler/issues/2541)|Quinten Stokkink|
 |[Universal wallet](https://github.com/Tribler/tribler/issues/5576) for identity, attestations, and money|Rowdy Chotkan|
 |[Gossiping torrent popularity to scale to millions of torrents](https://github.com/Tribler/tribler/issues/4256)|Sandip, Alexander and Andrei|
 
-Open projects for new TUDelft master thesis students: Tor-like streaming, self-sovereign identity and authentication on Android, relevance ranking of search results (+swarm popularity), perfect metadata through distributed crowdsourcing, self-reinforcing trust, and perfect network connectivity using NAT/Firewall traversal.
-Speculative projects with long-term focus: [prediction market for climate change](https://github.com/Tribler/tribler/issues/2882). A [market designed against](https://www.google.nl/search?q=anti+hft) frontrunners and high-frequency trading abusers in general.
+Open projects for new TUDelft master thesis students.
 
 |               Project: Waiting for new developers                |   Prior Dev   |
 | ----------------------------------------------------------------- | ------------- |
+|[Towards Sybil Resilience in Decentralized Learning](https://github.com/Tribler/tribler/issues/7027) | Thomas Werthenbach |
+|[True decentralised on-device machine learning](https://github.com/Tribler/tribler/issues/7254) | Quinten |
+|[Web3Recommend: Decentralised Web3 social recommendations with trust and relevance balance](https://github.com/Tribler/tribler/issues/6942) | [Rohan Madhwal](https://github.com/rmadhwal) |
+|[exploring LLM as a database](https://github.com/Tribler/tribler/issues/7435) | Xueyuan Chen |
+|[Offline digital Euro: a first design and implementation](https://github.com/Tribler/tribler/issues/7431) | Leon |
+|[Performance Analysis of an Offline Digital Euro Prototype](https://github.com/Tribler/tribler/issues/6306) | Robert |
 |[Deceptively simple trust model](https://github.com/Tribler/tribler/issues/4481) |Alexander Stannat|
 |Beyond decentral exchanges: [Single universal global market](https://github.com/Tribler/tribler/issues/5221) | Joost V.|
 |[EuroToken - an open alternative to Facebook Libra](https://github.com/Tribler/tribler/issues/4629) and JPMorgan coin |Wessel Blokzijl|
