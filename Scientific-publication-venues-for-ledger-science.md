@@ -1,6 +1,7 @@
 ### Conferences
 | Conference | Notes / Key words / Relevance | Deadline |
 | --- | --- | --- |
+| [WWW Demo track](https://www2025.thewebconf.org/demo-track) | The Web Conference 2025. Demo submissions must be based on an implemented and tested system. {Web3 deployment in-scope}| 10.12.2024 |
 | [SRDS 2023](https://srds-conference.org/index.html) | International Symposium on Reliable _Distributed Systems_. Also ML | 22.04.2023 |
 |[DICG](https://dicg2020.github.io) | Our workshop, Distributed algorithms, Trust and reputation systems, Decentralization | 21.09.2020|
 |[P2P Financial Systems](https://www.p2pfisy.com/call-for-papers/) | Economics, financial systems, DeFi | 25.09.2021|
