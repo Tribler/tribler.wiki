@@ -1,4 +1,4 @@
-### Decentral learning, trust, privacy, decentralisation, and Web3 venues
+### Decentral learning, trust, privacy, decentralisation, and Web3 venues (2024 lab topics)
 
 | Conference | Notes / Key words / Relevance | Deadline |
 | --- | --- | --- |
