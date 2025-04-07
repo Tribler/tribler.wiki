@@ -1,9 +1,10 @@
 ### Decentral learning, trust, privacy, decentralisation, and Web3 venues (2024 lab topics)
 
-| Conference | Notes / Key words / Relevance | Deadline |
+| Venue | Notes / Key words / Relevance | Deadline |
 | --- | --- | --- |
 | [WWW Demo track](https://www2025.thewebconf.org/demo-track) | The Web Conference 2025. Demo submissions must be based on an implemented and tested system. {Web3 deployment in-scope}| 10.12.2024 |
 | [PETS](https://petsymposium.org/cfp25.php) | privacy-enhancing technologies and the social, cultural, legal, or situational contexts in which they are used. | February 28, 2025 |
+| Expert Systems | impact: 7.5 :zap: Decentralised IR in-scope, [Expert systems with application](https://www.sciencedirect.com/journal/expert-systems-with-applications/about/insights) | 
 
 ### Conferences
 | Conference | Notes / Key words / Relevance | Deadline |
