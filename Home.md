@@ -273,7 +273,7 @@ Android porting teams are working on the [downloading and Tor-like protocol part
 
 ![LibTribler running as an CML-RPC service on Android](https://raw.githubusercontent.com/wtud/tsap/39add25ce1533be02cf5e544f096d15ee71e0c30/screenshots/home_screen_portrait_readme.png)
 
-![TOR-like tunnels on Android with Bittorrent downloading](https://camo.githubusercontent.com/a18b5cd459e4ba97f4bc3b55e7e92b31d4b20ce7/687474703a2f2f666f72756d2e747269626c65722e6f72672f646f776e6c6f61642f66696c652e7068703f69643d323033)
+<!-- ![TOR-like tunnels on Android with Bittorrent downloading](https://camo.githubusercontent.com/a18b5cd459e4ba97f4bc3b55e7e92b31d4b20ce7/687474703a2f2f666f72756d2e747269626c65722e6f72672f646f776e6c6f61642f66696c652e7068703f69643d323033) -->
 
 ## Stealth app for Android
 
