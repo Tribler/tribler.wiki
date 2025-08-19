@@ -2,6 +2,7 @@
 
 | Venue | Notes / Key words / Relevance | Deadline |
 | --- | --- | --- |
+| [Web4Good WWW2026](https://www2026.thewebconf.org/calls/web4good.html) | Focus on vunerable populations, climate, see [2025 edition cfp](https://www2025.thewebconf.org/web4good) | 5 Dec 2024 |
 | [WWW Demo track](https://www2025.thewebconf.org/demo-track) | The Web Conference 2025. Demo submissions must be based on an implemented and tested system. {Web3 deployment in-scope}| 10.12.2024 |
 | [PETS](https://petsymposium.org/cfp25.php) | privacy-enhancing technologies and the social, cultural, legal, or situational contexts in which they are used. | February 28, 2025 |
 | Expert Systems | impact: 7.5 :zap: Decentralised IR in-scope, [Expert systems with application](https://www.sciencedirect.com/journal/expert-systems-with-applications/about/insights) | 
