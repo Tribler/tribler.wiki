@@ -6,6 +6,7 @@
 | [WWW Demo track](https://www2025.thewebconf.org/demo-track) | The Web Conference 2025. Demo submissions must be based on an implemented and tested system. {Web3 deployment in-scope}| 10.12.2024 |
 | [PETS](https://petsymposium.org/cfp25.php) | privacy-enhancing technologies and the social, cultural, legal, or situational contexts in which they are used. | February 28, 2025 |
 | Expert Systems | impact: 7.5 :zap: Decentralised IR in-scope, [Expert systems with application](https://www.sciencedirect.com/journal/expert-systems-with-applications/about/insights) | 
+| LCN | _got many papers in_ 50th Annual IEEE Conference on [Local Computer Networks](https://www.ieeelcn.org/Author_CfP.html) | May 11, 2025 |
 
 ### Conferences
 | Conference | Notes / Key words / Relevance | Deadline |
