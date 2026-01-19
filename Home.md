@@ -305,6 +305,7 @@ Further reading:
 
 ## Tribler history
 
+* 2025: ISPs blacklist Tribler exit nodes
 * 2024: Release of Tribler 8
 * 2023: A Rust-backend is used for a ten-fold increase in anonymous download speed
 * 2019: Release of Gigachannels and Python3 compatibility
