@@ -5,7 +5,7 @@ This table identifies the most prominent research groups in Distributed Systems,
 | University | Research Group | Professor | H-index (2026) |
 | :--- | :--- | :--- | :--- |
 | **TU Wien** | [Distributed Systems Group](https://dsg.tuwien.ac.at/) | [Schahram Dustdar](https://scholar.google.com/citations?user=9S6ra_MAAAAJ) | **105** |
-| **ETH Zurich** | [Distributed Computing Group](https://disco.ethz.ch/) | [Roger Wattenhofer](https://scholar.google.com/citations?user=7m6X_60AAAAJ) | **95** |
+| **ETH Zurich** | [Distributed Computing Group](https://disco.ethz.ch/) | [Roger Wattenhofer](https://scholar.google.com/citations?user=EG3VPm4AAAAJ&hl=en) | **99** |
 | **MPI-SWS** | [Distributed Systems Group](https://www.mpi-sws.org/research-areas/distributed-systems/) | [Peter Druschel](https://scholar.google.com/citations?user=yEa6pYMAAAAJ) | **80** |
 | **Cornell University** | [Systems and Networking](https://www.cs.cornell.edu/projects/systems/) | [Robbert van Renesse](https://scholar.google.com/citations?user=E8T7_8sAAAAJ) | **78** |
 | **EPFL** | [Distributed Information Systems](https://www.epfl.ch/labs/lsir/) | [Karl Aberer](https://scholar.google.com/citations?user=lO8p-L8AAAAJ) | **75** |
