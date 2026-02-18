@@ -3,7 +3,7 @@
 | University | Group/Project | (Full) Professor | H-index |
 | --- | --- | --- | --- |
 | Cambridge | [Systems Research Group](https://www.cl.cam.ac.uk/research/srg/) | [Richard Mortier](https://scholar.google.nl/citations?user=9LJgRFAAAAAJ) | 47 |
-| Cornell University | [Systems and Networking](https://www.cs.cornell.edu/Research/systems/) | [Robbert van Renesse](https://scholar.google.com/citations?user=uJbM58UAAAAJ) | 73 |
+| Cornell University | [Systems and Networking](https://www.cs.cornell.edu/research%202/systems-and-networking) | [Robbert van Renesse](https://scholar.google.com/citations?user=uJbM58UAAAAJ) | 73 |
 | EPFL | [Distributed Information Systems Laboratory](https://www.epfl.ch/labs/lsir/) | [Anne-Marie Kermarrec](https://scholar.google.com/citations?user=aIAy-qcAAAAJ) | 59 |
 | EPFL | [Distributed Information Systems Laboratory](https://www.epfl.ch/labs/lsir/) | [Karl Aberer](https://scholar.google.nl/citations?user=ifU81ikAAAAJ) | 77 |
 | EPFL | [Distributed Computing Laboratory](https://www.epfl.ch/labs/dcl/) | [Rachid Guerraoui](https://scholar.google.com/citations?user=_TR-7CEAAAAJ) | 83 |
