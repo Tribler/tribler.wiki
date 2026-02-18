@@ -6,7 +6,7 @@
 | Cornell University | [Systems and Networking](https://www.cs.cornell.edu/research%202/systems-and-networking) | [Robbert van Renesse](https://scholar.google.com/citations?user=uJbM58UAAAAJ) | 73 |
 | EPFL | [Distributed Information Systems Laboratory](https://www.epfl.ch/labs/lsir/) | [Anne-Marie Kermarrec](https://scholar.google.com/citations?user=aIAy-qcAAAAJ) | 59 |
 | EPFL | [Distributed Information Systems Laboratory](https://www.epfl.ch/labs/lsir/) | [Karl Aberer](https://scholar.google.nl/citations?user=ifU81ikAAAAJ) | 77 |
-| EPFL | [Distributed Computing Laboratory](https://www.epfl.ch/labs/dcl/) | [Rachid Guerraoui](https://scholar.google.com/citations?user=_TR-7CEAAAAJ) | 83 |
+| EPFL | [Distributed Computing Laboratory](https://dcl.epfl.ch/site/) | [Rachid Guerraoui](https://scholar.google.com/citations?user=_TR-7CEAAAAJ) | 83 |
 | ETH Zurich | [Distributed Computing Group](https://disco.ethz.ch/) | [Roger Wattenhofer](https://scholar.google.nl/citations?user=EG3VPm4AAAAJ) | 101 |
 | ETH Zurich | [Systems Group](https://systems.ethz.ch/) | [Gustavo Alonso](https://scholar.google.com/citations?user=fkNjVcIAAAAJ) | ~92 |
 | Free University Amsterdam | [@Large Research](https://atlarge-research.com/) | [Alexandru Iosup](https://scholar.google.nl/citations?user=7wwQ7twAAAAJ) | 58 |
