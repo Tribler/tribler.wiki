@@ -11,7 +11,7 @@
 | MPI-SWS | [Systems Group](https://www.mpi-sws.org/) | [Peter Druschel](https://scholar.google.com/citations?user=z6ME4e8AAAAJ) | 70 |
 | KU Leuven | [DistriNet](https://distrinet.cs.kuleuven.be/) | [Wouter Joosen](https://scholar.google.com/citations?user=OvjooqcAAAAJ) | 67 |
 | University of Toronto | [Computer Engineering Research Group](https://www.eecg.utoronto.ca/) | [Hans-Arno Jacobsen](https://scholar.google.com/citations?user=85bt-X0AAAAJ) | 64 |
-| University of Neuchâtel | [Complex & Distributed Systems](https://members.unine.ch/pascal.felber/index.html) | [Pascal Felber](https://scholar.google.nl/citations?user=Rl7te6EAAAAJ) | 60 |
+| University of Neuchâtel | [Complex & Distributed Systems](https://libra.unine.ch/entities/person/617c1cea-87ba-4ce4-a162-2e3d99f9b9cb) | [Pascal Felber](https://scholar.google.nl/citations?user=Rl7te6EAAAAJ) | 60 |
 | EPFL | [Distributed Information Systems Laboratory](https://www.epfl.ch/labs/lsir/) | [Anne-Marie Kermarrec](https://scholar.google.com/citations?user=aIAy-qcAAAAJ) | 59 |
 | TU Berlin | [Internet Architecture and Management](https://www.tu.berlin/en/eninet) | [Stefan Schmid](https://scholar.google.nl/citations?user=o3Mh4FwAAAAJ) | 59 |
 | Free University Amsterdam | [@Large Research](https://atlarge-research.com/) | [Alexandru Iosup](https://scholar.google.nl/citations?user=7wwQ7twAAAAJ) | 58 |
