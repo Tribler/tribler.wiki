@@ -1,25 +1,25 @@
-# Leading European Systems Research Groups (2026 Verified)
+# Leading European Systems Research Groups (Gemini-generated, Feb 2026)
 
 | University | Research Group | Professor | H-index |
 | :--- | :--- | :--- | :--- |
-| **TU Wien** | [Distributed Systems Group](https://dsg.tuwien.ac.at/) | [Schahram Dustdar](https://scholar.google.com/citations?user=9S6ra_MAAAAJ) | **105** |
-| **ETH Zurich** | [Distributed Computing Group](https://disco.ethz.ch/) | [Roger Wattenhofer](https://scholar.google.com/citations?user=7m6X_60AAAAJ) | **95** |
-| **MPI-SWS** | [Distributed Systems Group](https://www.mpi-sws.org/research-areas/distributed-systems/) | [Peter Druschel](https://scholar.google.com/citations?user=yEa6pYMAAAAJ) | **80** |
-| **Cornell** | [Systems and Networking](https://www.cs.cornell.edu/projects/systems/) | [Robbert van Renesse](https://scholar.google.com/citations?user=E8T7_8sAAAAJ) | **78** |
-| **EPFL** | [Distributed Information Systems](https://www.epfl.ch/labs/lsir/) | [Karl Aberer](https://scholar.google.com/citations?user=lO8p-L8AAAAJ) | **75** |
+| **TU Wien** | [Distributed Systems Group](https://dsg.tuwien.ac.at/) | [Schahram Dustdar](https://scholar.google.com/citations?user=0n5S6uUAAAAJ) | **105** |
+| **ETH Zurich** | [Distributed Computing Group](https://disco.ethz.ch/) | [Roger Wattenhofer](https://scholar.google.com/citations?user=EG3VPm4AAAAJ) | **95** |
+| **MPI-SWS** | [Distributed Systems](https://www.mpi-sws.org/research-areas/distributed-systems/) | [Peter Druschel](https://scholar.google.com/citations?user=yEa6pYMAAAAJ) | **80** |
+| **Cornell** | [Systems and Networking](https://www.cs.cornell.edu/projects/systems/) | [Robbert van Renesse](https://scholar.google.com/citations?user=uJbM58UAAAAJ) | **78** |
+| **EPFL** | [Distributed Information Systems](https://www.epfl.ch/labs/lsir/) | [Karl Aberer](https://scholar.google.com/citations?user=ifU81ikAAAAJ) | **75** |
 | **EPFL** | [Dependable Systems Lab](https://dslab.epfl.ch/) | [George Candea](https://scholar.google.com/citations?user=Yd-SGH8AAAAJ) | **68** |
-| **EPFL** | [Distributed Information Systems](https://www.epfl.ch/labs/lsir/) | [Anne-Marie Kermarrec](https://scholar.google.com/citations?user=O1vV478AAAAJ) | **65** |
+| **EPFL** | [Scalable Computing Systems](https://www.epfl.ch/labs/scads/) | [Anne-Marie Kermarrec](https://scholar.google.com/citations?user=aIAy-qcAAAAJ) | **65** |
 | **U. of Toronto** | [Middleware Systems (MSRG)](https://msrg.utoronto.ca/) | [Hans-Arno Jacobsen](https://scholar.google.com/citations?user=qfF2F-sAAAAJ) | **62** |
 | **KU Leuven** | [DistriNet Research Unit](https://distrinet.cs.kuleuven.be/) | [Wouter Joosen](https://scholar.google.com/citations?user=2UuWv0AAAAAJ) | **61** |
 | **U. of Neuchâtel** | [Complex Systems Group](https://www.unine.ch/iiun/complex_systems) | [Pascal Felber](https://scholar.google.com/citations?user=Rl7te6EAAAAJ) | **58** |
 | **VU Amsterdam** | [@Large Research](https://atlarge-research.com/) | [Alexandru Iosup](https://scholar.google.com/citations?user=7wwQ7twAAAAJ) | **55** |
 | **TU Berlin** | [Internet Architecture](https://www.inet.tu-berlin.de/) | [Stefan Schmid](https://scholar.google.com/citations?user=w9Yq5YAAAAAJ) | **54** |
-| **Umeå University** | [Autonomous Distributed Systems](https://www.umu.se/en/research/groups/autonomous-distributed-systems/) | [Erik Elmroth](https://scholar.google.com/citations?user=1V16cckAAAAJ) | **52** |
-| **EPFL / Tsinghua** | [Scalable Systems Lab](https://dsg.epfl.ch/) | [Dimitris Kostic](https://scholar.google.com/citations?user=tN-1q6QAAAAJ) | **51** |
+| **Umeå University** | [Autonomous Distributed](https://www.umu.se/en/research/groups/autonomous-distributed-systems/) | [Erik Elmroth](https://scholar.google.com/citations?user=1V16cckAAAAJ) | **52** |
+| **EPFL** | [Scalable Systems Lab](https://dsg.epfl.ch/) | [Dimitris Kostic](https://scholar.google.com/citations?user=66gV7SAAAAAJ) | **51** |
 | **Cambridge** | [Systems Research Group](https://www.cl.cam.ac.uk/research/srg/) | [Richard Mortier](https://scholar.google.com/citations?user=9LJgRFAAAAAJ) | **49** |
-| **U. of Bologna** | [Networks & Middleware](https://www.unibo.it/sitoweb/ozalp.babao%C4%9Flu) | [Özalp Babaoğlu](https://scholar.google.com/citations?user=71W0u0MAAAAJ) | **45** |
-| **U. of Trento** | [Distributed Systems](http://disi.unitn.it/~montreso/) | [Alberto Montresor](https://scholar.google.com/citations?user=1Z5aqBAAAAAJ) | **44** |
-| **TU Delft** | [Parallel & Distributed Systems](https://pds.ewi.tudelft.nl/) | [Lydia Y. Chen](https://scholar.google.com/citations?user=SjN7h8EAAAAJ) | **43** |
+| **U. of Bologna** | [Networks & Middleware](http://www.cs.unibo.it/babaoglu/) | [Özalp Babaoğlu](https://scholar.google.com/citations?user=71W0u0MAAAAJ) | **45** |
+| **U. of Trento** | [Distributed Systems](https://cricca.disi.unitn.it/montresor/) | [Alberto Montresor](https://scholar.google.com/citations?user=1Z5aqBAAAAAJ) | **44** |
+| **TU Delft** | [Distributed Learning Systems](https://lydiaychen.com/) | [Lydia Y. Chen](https://scholar.google.com/citations?user=SjN7h8EAAAAJ) | **43** |
 | **U. of Szeged** | [Distributed Systems](http://www.inf.u-szeged.hu/~jelasity/) | [Márk Jelasity](https://scholar.google.com/citations?user=ScDJx68AAAAJ) | **42** |
 | **FAU Erlangen** | [Distributed Systems & OS](https://www4.cs.fau.de/) | [Rüdiger Kapitza](https://scholar.google.com/citations?user=S_M1H54AAAAJ) | **41** |
 | **LIRIS / CNRS** | [Distributed Systems & Privacy](https://liris.cnrs.fr/equipe/drp) | [Sonia Ben Mokhtar](https://scholar.google.com/citations?user=F-E5_nEAAAAJ) | **39** |
@@ -27,15 +27,14 @@
 | **KTH Royal Inst.** | [Distributed Computing](https://www.kth.se/cs/dcs) | [Seif Haridi](https://scholar.google.com/citations?user=7v_7j0sAAAAJ) | **38** |
 | **IST Lisbon** | [Distributed Systems Group](https://www.gsd.inesc-id.pt/) | [Rodrigo Rodrigues](https://scholar.google.com/citations?user=uR7D7fAAAAAJ) | **37** |
 | **U. of Pisa** | [Pisa Distributed Ledger Lab](http://www.di.unipi.it/~ricci/) | [Laura Ricci](https://scholar.google.com/citations?user=ODbzAR4AAAAJ) | **34** |
-| **U. of Toronto** | [Computer Engineering](https://www.ece.utoronto.ca/faculty/veneris/) | [Andreas Veneris](https://scholar.google.com/citations?user=M_I1U60AAAAJ) | **33** |
+| **U. of Toronto** | [Computer Engineering](https://www.ece.utoronto.ca/faculty/veneris/) | [Andreas Veneris](https://scholar.google.com/citations?user=ItQhxCkAAAAJ) | **33** |
 | **U. of Zaragoza** | [Distributed Information Systems](http://sid.unizar.es/) | [Eduardo Mena](https://scholar.google.com/citations?user=84XvO2EAAAAJ) | **32** |
 | **TU Munich** | [Chair of Distributed Systems](https://dse.in.tum.de/) | [Pramod Bhatotia](https://scholar.google.com/citations?user=eG2E7_UAAAAJ) | **31** |
-| **Koç University** | [Distributed Systems Lab](http://dcl.ku.edu.tr/) | [Öznur Özkasap](https://scholar.google.com/citations?user=C1t0M6wAAAAJ) | **31** |
+| **Koç University** | [Distributed Systems Lab](http://dcl.ku.edu.tr/) | [Öznur Özkasap](https://scholar.google.com/citations?user=v2WiJeIAAAAJ) | **31** |
 | **U. of Surrey** | [Distributed & Networked Systems](https://www.surrey.ac.uk/people/gregory-chockler) | [Gregory Chockler](https://scholar.google.com/citations?user=1SjD7mMAAAAJ) | **29** |
 | **U. of Athens** | [Distributed Systems Lab](https://cgi.di.uoa.gr/~mema/) | [Mema Roussopoulos](https://scholar.google.com/citations?user=uP5P7-MAAAAJ) | **28** |
 | **U. of Stavanger** | [Relab: Reliable Systems Lab](https://www.ux.uis.no/~meling/) | [Hein Meling](https://scholar.google.com/citations?user=zL_r5hgAAAAJ) | **22** |
 | **TU Darmstadt** | [Distributed & Networked Systems](https://www.de-net.software/) | [Zsolt István](https://scholar.google.com/citations?user=9_P7f7cAAAAJ) | **19** |
-
 
 # Related Research Groups in Distributed Systems (old manual, non-AI approach)
 
