@@ -29,7 +29,7 @@
 | University of Trento | [DISI](https://www.disi.unitn.it/) | [Alberto Montresor](https://scholar.google.com/citations?user=1Z5aqBAAAAAJ) | 44 |
 | University of Zürich | [Blockchain & DLT](https://www.ifi.uzh.ch/en/bdlt.html) | [Claudio J. Tessone](https://scholar.google.com/citations?user=RAGOVXgAAAAJ) | 33 |
 | MPI-SWS | [Systems Group](https://www.mpi-sws.org/) | [Peter Druschel](https://scholar.google.com/citations?user=z6ME4e8AAAAJ) | 70 |
-| USI Lugano | [Distributed Systems Lab](https://www.inf.usi.ch/en/faculty/pedone/) | [Fernando Pedone](https://scholar.google.com/citations?user=BexX9vYAAAAJ) | 42 |
+| USI Lugano | [Distributed Systems Lab](https://www.inf.usi.ch/faculty/pedone/) | [Fernando Pedone](https://scholar.google.com/citations?user=BexX9vYAAAAJ) | 42 |
 | Sorbonne University | [DELYS – LIP6](https://www.lip6.fr/recherche/team.php?acronyme=DELYS) | [Marc Shapiro](https://scholar.google.com/citations?user=mqSQZ0EAAAAJ) | 43 |
 
 
