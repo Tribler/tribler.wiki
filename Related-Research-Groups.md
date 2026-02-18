@@ -21,7 +21,7 @@
 | TU Wien | [Distributed Systems Group](https://dsg.tuwien.ac.at/) | [Schahram Dustdar](https://scholar.google.nl/citations?user=0n5S6uUAAAAJ) | 105 |
 | Umeå University | [Autonomous Distributed Systems Lab](https://www.umu.se/en/research/groups/autonomous-distributed-systems-lab/) | [Erik Elmroth](https://scholar.google.nl/citations?user=1V16cckAAAAJ) | 52 |
 | University of Bologna | [DISI](https://disi.unibo.it/en/research/research-areas/networks-middleware-distributed-and-mobile-systems) | [Özalp Babaoğlu](https://scholar.google.com/citations?user=r3bG1AUAAAAJ) | 43 |
-| University of Neuchâtel | [Complex Systems](http://www.unine.ch/iiun/home/chaires-de-recherche/systemes-complexes.html) | [Pascal Felber](https://scholar.google.nl/citations?user=Rl7te6EAAAAJ) | 60 |
+| University of Neuchâtel | [Complex Systems (?)](http://www.unine.ch/iiun/home/chaires-de-recherche/systemes-complexes.html) | [Pascal Felber](https://scholar.google.nl/citations?user=Rl7te6EAAAAJ) | 60 |
 | University of Pisa | [Pisa Distributed Ledger Laboratory](https://sites.google.com/unipi.it/pisadltlaboratory) | [Laura Ricci](https://scholar.google.nl/citations?user=ODbzAR4AAAAJ) | 34 |
 | University of Surrey | [Distributed and Networked Systems](https://www.surrey.ac.uk/department-computer-science/research/distributed-and-networked-systems-group) | [Gregory Chockler](https://scholar.google.nl/citations?user=k27EkqMAAAAJ) | 29 |
 | University of Szeged | [Computer Algorithms and AI](https://www.inf.u-szeged.hu/en/algmi) | [Márk Jelasity](https://scholar.google.com/citations?user=ScDJx68AAAAJ) | 42 |
